@@ -177,18 +177,20 @@ You can convert your own HTML logs from dps.report or other sources using the pr
 Example:
 
 ```json
-  {
-    "name": "Power Daredevil Dagger Only",  # mandatory
-    "url": "https://snowcrows.com/builds/raids/thief/power-daredevil-dagger-only",  # mandatory
-    "benchmark_type": "dps",
-    "profession": "thief",
-    "elite_spec": "daredevil",
-    "build_type": "power",
-    "url_name": "power-daredevil-dagger-only",  # mandatory
-    "overall_dps": 44282,
-    "dps_report": "https://www.dps.report/IU15-20260415-060409_golem",  # mandatory
-    "html_file_path": "/builds/raids/thief/power-daredevil-dagger-only"  # mandatory
-  },
+[
+    {
+        "name": "AlacToadEvoker",
+        "url": "https://snowcrows.com/builds/raids/elementalist/condition-alacrity-evoker-pistol-warhorn",
+        "benchmark_type": "alac",
+        "profession": "elementalist",
+        "elite_spec": "evoker",
+        "build_type": "condi",
+        "url_name": "condition-alacrity-evoker-pistol-warhorn",
+        "overall_dps": 40000,
+        "dps_report": "https://dps.report/opVW-20260605-150808_golem",
+        "html_file_path": "/builds/raids/elementalist/condition-alacrity-evoker-pistol-warhorn"
+    }
+]
 ```
 
 3. **Download HTML Logs**:

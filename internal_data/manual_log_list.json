@@ -1,2 +1,14 @@
-{
-}
+[
+    {
+        "name": "AlacToadEvoker",
+        "url": "https://snowcrows.com/builds/raids/elementalist/condition-alacrity-evoker-pistol-warhorn",
+        "benchmark_type": "alac",
+        "profession": "elementalist",
+        "elite_spec": "evoker",
+        "build_type": "condi",
+        "url_name": "condition-alacrity-evoker-pistol-warhorn",
+        "overall_dps": 40000,
+        "dps_report": "https://dps.report/opVW-20260605-150808_golem",
+        "html_file_path": "/builds/raids/elementalist/condition-alacrity-evoker-pistol-warhorn"
+    }
+]
