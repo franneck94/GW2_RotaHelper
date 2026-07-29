@@ -1,5 +1,7 @@
 #pragma once
 
+#include <windows.h>
+
 #include <algorithm>
 #include <map>
 #include <string>
@@ -502,7 +504,9 @@ std::string custom_keys_to_string(Keys key)
     case Keys::EQUAL:
         return "=";
     case Keys::ZIRUMFLEX:
-        return "^";
+        if (PRIMARYLANGID(LOWORD(GetKeyboardLayout(0))) == LANG_GERMAN)
+            return "^";
+        return "`";
     case Keys::TAB:
         return "Tab";
     case Keys::F1:
