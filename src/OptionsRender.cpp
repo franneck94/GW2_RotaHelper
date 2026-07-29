@@ -24,6 +24,7 @@
 #include "Rotation.h"
 #include "Settings.h"
 #include "Shared.h"
+#include "KeyboardCapture.h"
 #include "SkillData.h"
 #include "Textures.h"
 #include "Types.h"
@@ -1089,9 +1090,10 @@ void OptionsRenderType::render_debug_data()
 
     ImGui::Separator();
     ImGui::Text("Currently Pressed Keys:");
-    if (!Globals::CurrentlyPressedKeys.empty())
+    const auto currently_pressed_keys = KeyboardCapture::GetInstance().GetDownKeysSnapshot();
+    if (!currently_pressed_keys.empty())
     {
-        for (const auto &key_code : Globals::CurrentlyPressedKeys)
+        for (const auto &key_code : currently_pressed_keys)
             ImGui::Text("%s", windows_key_to_string(static_cast<WindowsKeys>(key_code)).c_str());
     }
 }

@@ -111,6 +111,7 @@ void KeyboardCapture::ProcessKeyMessage(int virtual_key, bool is_pressed)
 
         if (m_PressQueue.size() >= MAX_PRESS_QUEUE)
             m_PressQueue.erase(m_PressQueue.begin());
+
         m_PressQueue.push_back({
             .virtual_key = static_cast<uint32_t>(virtual_key),
             .shift = is_down(VK_SHIFT) || is_down(VK_LSHIFT) || is_down(VK_RSHIFT) || virtual_key == VK_SHIFT ||
