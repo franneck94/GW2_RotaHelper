@@ -14,7 +14,7 @@
 #define LOWER_VERSION_RANGE "4.4.0.0"
 #define UPPER_VERSION_RANGE "4.8.0.0"
 
-#define BUILD_DATE "2026-07-29"
+#define BUILD_DATE "2026-12-20"
 #define BUILD_STR std::string{BUILD_DATE}
 
 #endif // VERSION_H
