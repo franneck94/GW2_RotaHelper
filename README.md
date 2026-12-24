@@ -12,6 +12,7 @@ Depending on which skill the user activates, the GUI will proceed onwards in the
 0. **Install Latest VC Redist**: Install from [here](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-supported-redistributable-version)
 1. **Install Nexus**: Install Nexus Addon Manager
 2. **Install ArcDPS**: Install arcdps via the Nexus Addon Library
+   - Optional: Install the RealTime API addon (RTAPI) to detect skills with it instead, see "Detect skills with" in the options
 3. **Install this Addon**: Via the Nexus Addon Library
 
 ## 🎯 User Guide
@@ -217,6 +218,7 @@ Full list of issues: [here](ISSUES.md)
 There are a few skills that either do no direct damage to the golem or only delayed damage, which means they don't trigger through the ArcDPS combat event system. These skills appear greyed out in the rotation helper to indicate they won't advance the rotation automatically.
 
 This limitation is inherent to the ArcDPS public API, which only forwards combat events that deal damage to enemies. Support skills, buffs, and defensive abilities don't generate these events.
+The optional skill detection with the RealTime API (RTAPI) addon has the same limitation.  
 A list of such skills can be found [here](https://github.com/franneck94/GW2_RotaHelper/blob/main/src/SkillData.cpp#L147)
 
 NOTE: Since i have no clue about reverse engineering i cannot do the skill detection by myself. In the future i may add this if i get good, or get some help :)

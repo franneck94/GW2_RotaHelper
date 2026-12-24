@@ -22,6 +22,7 @@
 #include "KeyboardCapture.h"
 #include "MumbleUtils.h"
 #include "Render.h"
+#include "RtapiEvents.h"
 #include "Settings.h"
 #include "Shared.h"
 #include "SkillCasts.h"
@@ -202,6 +203,7 @@ void AddonLoad(AddonAPI_t *aApi)
     RegisterQuickAccessShortcut();
 
     Globals::APIDefs->Events_Subscribe("EV_ARCDPS_COMBATEVENT_LOCAL_RAW", ArcEv::OnCombatLocal);
+    RtapiEv::Initialize();
     SkillCasts::Initialize();
 
     if (Globals::APIDefs && Globals::APIDefs->DataLink_Get)
@@ -227,6 +229,7 @@ void AddonUnload()
 
     Globals::APIDefs->GUI_Deregister(AddonRender);
     Globals::APIDefs->GUI_Deregister(AddonOptions);
+    RtapiEv::Shutdown();
     SkillCasts::Shutdown();
 
     Globals::NexusLink = nullptr;
@@ -291,6 +294,7 @@ void AddonRender()
     if ((!Globals::NexusLink) || (!Globals::NexusLink->IsGameplay))
         return;
 
+    RtapiEv::Update();
     SkillCasts::Update();
     if (!Settings::ShowWindow)
         return;

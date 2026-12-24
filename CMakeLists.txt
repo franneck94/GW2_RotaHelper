@@ -89,6 +89,7 @@ add_library(first_party_libs STATIC
     "src/Render.cpp"
     "src/LogData.cpp"
     "src/ArcEvents.cpp"
+    "src/RtapiEvents.cpp"
     "src/Textures.cpp"
     "src/Rotation.cpp"
     "src/FileUtils.cpp"

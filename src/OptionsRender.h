@@ -18,6 +18,7 @@ public:
     void render_custom_grey_skills_window();
     void render_horizontal_settings();
     void render_options_checkboxes();
+    void render_skill_detection_source();
     void render_debug_window(bool &show_debug_window);
     void render_debug_data();
     void render_text_filter();

@@ -30,6 +30,7 @@ extern const char *WINDOW_SIZE_RIGHT;
 extern const char *PRECAST_SKILLS;
 extern const char *UTILITY_SKILL_SLOTS;
 extern const char *CUSTOM_GREY_SKILLS;
+extern const char *USE_RTAPI_EVENTS;
 extern const char *TRACK_SKILL_CASTS;
 extern const char *SHOW_CANCELLED_SKILLS;
 
@@ -54,6 +55,8 @@ extern bool SkipBenchFileUpdate;
 extern bool BenchUpdateFailedBefore;
 extern bool ShowPreCasts;
 extern bool UseSkillEvents;
+/* detects skills with RTAPI instead of arcdps */
+extern bool UseRtapiEvents;
 extern uint32_t WindowSizeLeft;
 extern uint32_t WindowSizeRight;
 extern std::map<std::string, std::vector<uint32_t>> PrecastSkills;

@@ -16,6 +16,7 @@
 #include "Defines.h"
 #include "FileUtils.h"
 #include "MumbleUtils.h"
+#include "Settings.h"
 #include "Shared.h"
 #include "SkillData.h"
 #include "Types.h"
@@ -195,6 +196,9 @@ bool OnCombat(const char *channel,
         return false;
 #endif
 
+    if (Settings::UseRtapiEvents)
+        return false;
+
     if (channel == nullptr || ev == nullptr || src == nullptr || dst == nullptr || skillname == nullptr)
         return false;
 
@@ -213,6 +217,11 @@ bool OnCombat(const char *channel,
         .EventID = combat_data.id,
     };
 
+    return OnSkillEvent(data);
+}
+
+bool OnSkillEvent(const EvCombatDataPersistent &data)
+{
     if (data.SkillID == SkillID::UNKNOWN_SKILL || !IsAnySkillFromBuild(data))
         return false;
 

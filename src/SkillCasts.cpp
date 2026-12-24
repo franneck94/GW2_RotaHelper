@@ -21,6 +21,7 @@
 #include "CombatLogCastTracker.h"
 #include "MumbleUtils.h"
 #include "RenderUtils.h"
+#include "RtapiEvents.h"
 #include "Settings.h"
 #include "Shared.h"
 #include "SkillCasts.h"
@@ -166,14 +167,6 @@ constexpr auto SUBSCRIPTIONS = std::array{
     EventSubscription{EV_RTAPI_COMBAT_SKILL_ABSORBED, on_avoided},
 };
 
-/* RTAPI can be loaded after this addon. */
-bool is_rtapi_loaded()
-{
-    if (Globals::RTAPIData == nullptr)
-        Globals::RTAPIData = static_cast<RTAPI::RealTimeData *>(Globals::APIDefs->DataLink_Get(DL_RTAPI));
-    return Globals::RTAPIData != nullptr && Globals::RTAPIData->GameBuild != 0;
-}
-
 std::map<std::uint32_t, std::string> load_skill_names()
 {
     std::map<std::uint32_t, std::string> names;
@@ -265,15 +258,23 @@ std::string milliseconds(const std::chrono::milliseconds time)
     return std::format("{} ms", time.count());
 }
 
+std::string cast_time(const SkillCast &cast)
+{
+    if (cast.cast_time.has_value())
+        return milliseconds(*cast.cast_time);
+    return cast.result == SkillCastResult::Running ? milliseconds(cast.duration) : "unknown";
+}
+
 void copy_casts(const std::vector<SkillCast> &casts)
 {
-    auto text = std::string{"Skill ID\tSkill\tSlot\tDuration\tResult\tStatus\tProgress\tTakes Effect After\n"};
+    auto text = std::string{"Skill ID\tSkill\tSlot\tCast Time\tDuration\tResult\tStatus\tProgress\tTakes Effect After\n"};
     for (const auto &cast : casts)
     {
-        text += std::format("{}\t{}\t{}\t{}\t{}\t0x{:X}\t{}\t{}\n",
+        text += std::format("{}\t{}\t{}\t{}\t{}\t{}\t0x{:X}\t{}\t{}\n",
                             cast.skill_id,
                             skill_name(cast.skill_id),
                             slot_name(cast.slot),
+                            cast_time(cast),
                             milliseconds(cast.duration),
                             result_name(cast.result),
                             cast.status,
@@ -319,14 +320,15 @@ void render_casts()
 
     render_tracker_state();
 
-    if (casts.empty() || !ImGui::BeginTable("SkillCasts", 6, TABLE_FLAGS, ImVec2(0.0f, TABLE_HEIGHT)))
+    if (casts.empty() || !ImGui::BeginTable("SkillCasts", 7, TABLE_FLAGS, ImVec2(0.0f, TABLE_HEIGHT)))
         return;
 
     ImGui::TableSetupScrollFreeze(0, 1);
     ImGui::TableSetupColumn("Skill ID", ImGuiTableColumnFlags_WidthFixed);
     ImGui::TableSetupColumn("Skill", ImGuiTableColumnFlags_WidthStretch);
     ImGui::TableSetupColumn("Slot", ImGuiTableColumnFlags_WidthFixed);
-    ImGui::TableSetupColumn("Duration", ImGuiTableColumnFlags_WidthFixed);
+    ImGui::TableSetupColumn("Cast time", ImGuiTableColumnFlags_WidthFixed);
+    ImGui::TableSetupColumn("With aftercast", ImGuiTableColumnFlags_WidthFixed);
     ImGui::TableSetupColumn("Result", ImGuiTableColumnFlags_WidthFixed);
     ImGui::TableSetupColumn("Status", ImGuiTableColumnFlags_WidthFixed);
     ImGui::TableHeadersRow();
@@ -341,6 +343,8 @@ void render_casts()
         ImGui::TableNextColumn();
         ImGui::TextUnformatted(slot_name(cast.slot).c_str());
         ImGui::TableNextColumn();
+        ImGui::TextUnformatted(cast_time(cast).c_str());
+        ImGui::TableNextColumn();
         ImGui::TextUnformatted(milliseconds(cast.duration).c_str());
         ImGui::TableNextColumn();
         ImGui::TextColored(result_color(cast.result), "%s", result_name(cast.result));
@@ -351,7 +355,7 @@ void render_casts()
 }
 
 constexpr auto COMPARISON_COLUMNS =
-    std::array{"Skill ID", "Skill", "Memory", "Memory time", "RTAPI", "RTAPI time", "Start difference"};
+    std::array{"Skill ID", "Skill", "Memory", "Memory cast time", "RTAPI", "RTAPI time", "Start difference"};
 
 std::array<std::string, COMPARISON_COLUMNS.size()> comparison_cells(const CastComparison &row)
 {
@@ -372,7 +376,7 @@ std::array<std::string, COMPARISON_COLUMNS.size()> comparison_cells(const CastCo
         std::to_string(skill_id),
         skill_name(skill_id),
         memory.has_value() ? result_name(memory->result) : "Missing",
-        memory.has_value() ? milliseconds(memory->duration) : "-",
+        memory.has_value() ? cast_time(*memory) : "-",
         combat_log.has_value() ? result_name(combat_log->result) : "Missing",
         has_duration ? milliseconds(combat_log->duration) : "-",
         start_difference,
@@ -441,7 +445,7 @@ void render_comparison()
         std::string{"Skills that keep hitting, like fields on the ground, can show up more than once."},
     });
 
-    if (!is_rtapi_loaded())
+    if (!RtapiEv::IsLoaded())
         ImGui::TextColored(WARNING_COLOR, "The RTAPI addon is not loaded.");
     else if (!rtapi_tracker.KnowsOwnCharacter())
         ImGui::TextColored(RUNNING_COLOR,

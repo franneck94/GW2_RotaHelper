@@ -16,6 +16,7 @@ An increase in the third number indicates bugfixes only.
 
 ## Notes
 
+- Added an option to detect skills with the events of the RealTime API (RTAPI) addon instead of arcdps.
 - Added a popup with all skills you cancelled in the last 60 seconds. Enable "Move UI" to place it.
 - Added a "Skill Casts" window with all your skill casts and a comparison with the RTAPI addon. It was in GW2 HelperBox++ before.
 - Both are only part of debug builds with access to the private GW2_RE submodule.

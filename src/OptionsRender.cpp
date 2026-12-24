@@ -21,6 +21,7 @@
 #include "OptionsRender.h"
 #include "Render.h"
 #include "RenderUtils.h"
+#include "RtapiEvents.h"
 #include "Rotation.h"
 #include "Settings.h"
 #include "Shared.h"
@@ -927,10 +928,12 @@ void OptionsRenderType::render_options_checkboxes()
         Settings::Save(Globals::SettingsPath);
     }
     SetTooltip(std::vector{
-        std::string{"EXPERIMENTAL: In addition to the arcdps events, the addon will try to detect skill activations by "
+        std::string{"EXPERIMENTAL: In addition to the arcdps or RTAPI events, the addon will try to detect skill activations by "
                     "keypresses."},
         std::string{"IMPORTANT: In this beta state only the default skill keybinds are used."},
     });
+
+    render_skill_detection_source();
 
     render_xml_selection();
 
@@ -1021,6 +1024,47 @@ void OptionsRenderType::render_options_checkboxes()
     SkillCasts::RenderOptions();
 }
 
+void OptionsRenderType::render_skill_detection_source()
+{
+    const auto label = "Detect skills with:";
+    ImGui::SetCursorPosX(calculate_centered_position({label, "arcdps", "RTAPI"}));
+    ImGui::TextUnformatted(label);
+
+    ImGui::SameLine();
+    if (ImGui::RadioButton("arcdps", !Settings::UseRtapiEvents))
+    {
+        Settings::UseRtapiEvents = false;
+        Settings::Save(Globals::SettingsPath);
+    }
+    SetTooltip("Default: Uses the combat events of arcdps.");
+
+    ImGui::SameLine();
+    if (ImGui::RadioButton("RTAPI", Settings::UseRtapiEvents))
+    {
+        Settings::UseRtapiEvents = true;
+        Settings::Save(Globals::SettingsPath);
+    }
+    SetTooltip(std::vector{
+        std::string{"EXPERIMENTAL: Uses the combat events of the RealTime API addon instead of arcdps."},
+        std::string{"Like with arcdps, skills are detected when they hit, so skills without a hit are not detected."},
+        std::string{"It does not work in PvP."},
+    });
+
+    if (!Settings::UseRtapiEvents)
+        return;
+
+    auto warning = std::string{};
+    if (!RtapiEv::IsLoaded())
+        warning = "The RealTime API addon is not loaded, no skills are detected.";
+    else if (IsInfight() && !RtapiEv::KnowsOwnCharacter())
+        warning = "RTAPI has not announced your character yet, change the map once.";
+    if (warning.empty())
+        return;
+
+    ImGui::SetCursorPosX(calculate_centered_position({warning}));
+    ImGui::TextColored(ImVec4(1.0f, 0.5f, 0.0f, 1.0f), "%s", warning.c_str());
+}
+
 void OptionsRenderType::render_debug_window(bool &show_debug_window)
 {
     if (ImGui::Begin("Debug Data###GW2RotaHelper_Debug", &show_debug_window))
@@ -1050,7 +1094,7 @@ void OptionsRenderType::render_debug_data()
                 Globals::RenderData.curr_combat_data.SkillName != ""
                     ? Globals::RenderData.curr_combat_data.SkillName.c_str()
                     : "None");
-    ImGui::Text("Last Arc Event Skill Name: %s",
+    ImGui::Text("Last Event Skill Name: %s",
                 Globals::LastArcEventSkillName != "" ? Globals::LastArcEventSkillName.c_str() : "None");
     ImGui::Text("Last Event ID: %u", Globals::RenderData.curr_combat_data.EventID);
     ImGui::Text("Repeated skill: %s", Globals::RenderData.curr_combat_data.RepeatedSkill == true ? "true" : "false");

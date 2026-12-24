@@ -10,6 +10,8 @@
 
 #include "arcdps/ArcDPS.h"
 
+#include "Types.h"
+
 ///----------------------------------------------------------------------------------------------------
 /// ArcEv Namespace
 ///----------------------------------------------------------------------------------------------------
@@ -26,6 +28,9 @@ bool OnCombat(const char *channel,
               char *skillname,
               uint64_t id,
               uint64_t revision);
+
+/* Passes a skill of the own character on to the rotation, if it is a new cast of a known skill. */
+bool OnSkillEvent(const EvCombatDataPersistent &data);
 } // namespace ArcEv
 
 #endif
