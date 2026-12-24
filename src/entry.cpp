@@ -24,6 +24,7 @@
 #include "Render.h"
 #include "Settings.h"
 #include "Shared.h"
+#include "SkillCasts.h"
 #include "TEX_GW2RotaHelperHOVER_data.h"
 #include "TEX_GW2RotaHelperNORMAL_data.h"
 #include "Version.h"
@@ -140,7 +141,7 @@ void AddonLoad(AddonAPI_t *aApi)
 
     Globals::NexusLink = (NexusLinkData_t *)Globals::APIDefs->DataLink_Get("DL_NEXUS_LINK");
     Globals::MumbleData = (Mumble::Data *)Globals::APIDefs->DataLink_Get("DL_MUMBLE_LINK");
-    Globals::RTAPIData = (RTAPI::RealTimeData *)Globals::APIDefs->DataLink_Get("DL_RTAPI");
+    Globals::RTAPIData = (RTAPI::RealTimeData *)Globals::APIDefs->DataLink_Get(DL_RTAPI);
 
     Globals::APIDefs->GUI_Register(RT_Render, AddonRender);
     Globals::APIDefs->GUI_Register(RT_OptionsRender, AddonOptions);
@@ -201,6 +202,7 @@ void AddonLoad(AddonAPI_t *aApi)
     RegisterQuickAccessShortcut();
 
     Globals::APIDefs->Events_Subscribe("EV_ARCDPS_COMBATEVENT_LOCAL_RAW", ArcEv::OnCombatLocal);
+    SkillCasts::Initialize();
 
     if (Globals::APIDefs && Globals::APIDefs->DataLink_Get)
     {
@@ -225,6 +227,7 @@ void AddonUnload()
 
     Globals::APIDefs->GUI_Deregister(AddonRender);
     Globals::APIDefs->GUI_Deregister(AddonOptions);
+    SkillCasts::Shutdown();
 
     Globals::NexusLink = nullptr;
     Globals::RTAPIData = nullptr;
@@ -285,7 +288,11 @@ void AddonRender()
 {
     static auto profession = ProfessionID::UNKNOWN;
 
-    if ((!Globals::NexusLink) || (!Globals::NexusLink->IsGameplay) || (!Settings::ShowWindow))
+    if ((!Globals::NexusLink) || (!Globals::NexusLink->IsGameplay))
+        return;
+
+    SkillCasts::Update();
+    if (!Settings::ShowWindow)
         return;
 
     TriggerParseMumble();
@@ -298,6 +305,7 @@ void AddonRender()
 
     Globals::Render.set_show_window(Settings::ShowWindow);
     Globals::Render.render(pd3dDevice);
+    SkillCasts::Render();
 }
 
 void AddonOptions()

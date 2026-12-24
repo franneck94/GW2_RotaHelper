@@ -30,6 +30,8 @@ extern const char *WINDOW_SIZE_RIGHT;
 extern const char *PRECAST_SKILLS;
 extern const char *UTILITY_SKILL_SLOTS;
 extern const char *CUSTOM_GREY_SKILLS;
+extern const char *TRACK_SKILL_CASTS;
+extern const char *SHOW_CANCELLED_SKILLS;
 
 namespace Settings
 {
@@ -57,6 +59,8 @@ extern uint32_t WindowSizeRight;
 extern std::map<std::string, std::vector<uint32_t>> PrecastSkills;
 extern std::map<std::string, std::map<std::string, uint32_t>> UtilitySkillSlots;
 extern std::set<uint32_t> CustomGreySkills;
+extern bool TrackSkillCasts;
+extern bool ShowCancelledSkills;
 } // namespace Settings
 
 #endif

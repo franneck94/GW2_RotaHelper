@@ -1,7 +1,7 @@
 [submodule "rtapi"]
 	path = rtapi
 	url = https://github.com/RaidcoreGG/GW2-RealTime-API-Releases
-	branch = dbc89dde86fb8846fec4ce45667e79d7df0afb06
+	branch = fca173b8b1f50809fea6702496197d1348807ae2
 [submodule "mumble"]
 	path = mumble
 	url = https://github.com/RaidcoreGG/RCGG-lib-mumble-api
@@ -16,3 +16,7 @@
 [submodule "arcdps_unofficial_extras_releases"]
 	path = arcdps_unofficial_extras_releases
 	url = https://github.com/Krappa322/arcdps_unofficial_extras_releases
+[submodule "GW2_RE"]
+	path = GW2_RE
+	url = https://github.com/franneck94/GW2_RE
+	update = none

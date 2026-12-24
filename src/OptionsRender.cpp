@@ -25,6 +25,7 @@
 #include "Settings.h"
 #include "Shared.h"
 #include "KeyboardCapture.h"
+#include "SkillCasts.h"
 #include "SkillData.h"
 #include "Textures.h"
 #include "Types.h"
@@ -1016,6 +1017,8 @@ void OptionsRenderType::render_options_checkboxes()
     if (show_debug_window)
         render_debug_window(show_debug_window);
 #endif
+
+    SkillCasts::RenderOptions();
 }
 
 void OptionsRenderType::render_debug_window(bool &show_debug_window)

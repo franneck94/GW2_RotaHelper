@@ -23,6 +23,8 @@ const char *WINDOW_SIZE_RIGHT = "WindowSizeRight";
 const char *PRECAST_SKILLS = "PrecastSkills";
 const char *UTILITY_SKILL_SLOTS = "UtilitySkillSlots";
 const char *CUSTOM_GREY_SKILLS = "CustomGreySkills";
+const char *TRACK_SKILL_CASTS = "TrackSkillCasts";
+const char *SHOW_CANCELLED_SKILLS = "ShowCancelledSkills";
 
 namespace Settings
 {
@@ -89,6 +91,10 @@ void Load(std::filesystem::path aPath)
         UtilitySkillSlots = Settings[UTILITY_SKILL_SLOTS].get<std::map<std::string, std::map<std::string, uint32_t>>>();
     if (!Settings[CUSTOM_GREY_SKILLS].is_null() && Settings[CUSTOM_GREY_SKILLS].is_array())
         CustomGreySkills = Settings[CUSTOM_GREY_SKILLS].get<std::set<uint32_t>>();
+    if (!Settings[TRACK_SKILL_CASTS].is_null())
+        Settings[TRACK_SKILL_CASTS].get_to<bool>(TrackSkillCasts);
+    if (!Settings[SHOW_CANCELLED_SKILLS].is_null())
+        Settings[SHOW_CANCELLED_SKILLS].get_to<bool>(ShowCancelledSkills);
 }
 
 void Save(std::filesystem::path aPath)
@@ -110,6 +116,8 @@ void Save(std::filesystem::path aPath)
         Settings[PRECAST_SKILLS] = PrecastSkills;
         Settings[UTILITY_SKILL_SLOTS] = UtilitySkillSlots;
         Settings[CUSTOM_GREY_SKILLS] = CustomGreySkills;
+        Settings[TRACK_SKILL_CASTS] = TrackSkillCasts;
+        Settings[SHOW_CANCELLED_SKILLS] = ShowCancelledSkills;
 
         std::ofstream file(aPath);
         file << Settings.dump(1, '\t') << std::endl;
@@ -144,4 +152,6 @@ uint32_t WindowSizeRight = 7;
 std::map<std::string, std::vector<uint32_t>> PrecastSkills;
 std::map<std::string, std::map<std::string, uint32_t>> UtilitySkillSlots;
 std::set<uint32_t> CustomGreySkills;
+bool TrackSkillCasts = false;
+bool ShowCancelledSkills = false;
 } // namespace Settings

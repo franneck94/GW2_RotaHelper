@@ -109,6 +109,37 @@ target_link_libraries(first_party_libs PRIVATE
     third_party_libs
 )
 
+# Private submodule, only debug builds use it and everything else works without it.
+# GW2ROTA_WITH_GW2_RE is only defined if it is there, all code that needs it is inside an #ifdef.
+option(GW2ROTA_USE_GW2_RE "Use the private GW2_RE submodule if it is there" ON)
+option(GW2ROTA_BUILD_TESTS "Build the skill cast tests, needs GW2_RE" OFF)
+if(NOT GW2ROTA_USE_GW2_RE)
+    message(STATUS "GW2_RE is turned off, debug builds have no skill cast tracking")
+elseif(EXISTS "${CMAKE_SOURCE_DIR}/GW2_RE/CMakeLists.txt" AND EXISTS "${CMAKE_SOURCE_DIR}/GW2_RE/scanner/CMakeLists.txt")
+    message(STATUS "GW2_RE found, debug builds have the skill cast tracking")
+    add_subdirectory(GW2_RE)
+    target_sources(first_party_libs PRIVATE
+        "src/CombatLogCastTracker.cpp"
+        "src/SkillCasts.cpp"
+    )
+    target_compile_definitions(first_party_libs PUBLIC
+        $<$<CONFIG:Debug>:GW2ROTA_WITH_GW2_RE>
+    )
+    target_link_libraries(first_party_libs PRIVATE
+        $<$<CONFIG:Debug>:gw2_re>
+    )
+    if(GW2ROTA_BUILD_TESTS)
+        enable_testing()
+        add_executable(skill_cast_tests "tests/cast_test.cpp" "src/CombatLogCastTracker.cpp")
+        target_include_directories(skill_cast_tests PRIVATE "src")
+        target_compile_definitions(skill_cast_tests PRIVATE GW2ROTA_WITH_GW2_RE)
+        target_link_libraries(skill_cast_tests PRIVATE gw2_re)
+        add_test(NAME skill_cast_tests COMMAND skill_cast_tests)
+    endif()
+else()
+    message(STATUS "GW2_RE not found or incomplete, debug builds have no skill cast tracking. With access to it, run: git submodule update --init --recursive --checkout GW2_RE")
+endif()
+
 add_library(GW2RotaHelper SHARED
     "src/entry.cpp"
 )

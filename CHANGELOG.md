@@ -12,6 +12,15 @@ An increase in the first number indicates an big update of the rotation logs/bui
 An increase of the second number indicates changes in only the code logic.  
 An increase in the third number indicates bugfixes only.
 
+## Unreleased
+
+## Notes
+
+- Added a popup with all skills you cancelled in the last 60 seconds. Enable "Move UI" to place it.
+- Added a "Skill Casts" window with all your skill casts and a comparison with the RTAPI addon. It was in GW2 HelperBox++ before.
+- Both are only part of debug builds with access to the private GW2_RE submodule.
+- Fixed that the RTAPI data was never found
+
 ## 4.7.1 - 2026-06-20
 
 ## Notes
