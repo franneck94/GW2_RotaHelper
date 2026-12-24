@@ -10,10 +10,31 @@ namespace
 {
 constexpr auto MAX_CAST_TIME = std::chrono::seconds(15);
 constexpr auto MAX_START_DIFFERENCE = std::chrono::milliseconds(1000);
+constexpr auto MAX_HIT_GAP = std::chrono::milliseconds(400);
+constexpr auto MAX_HIT_DELAY = std::chrono::milliseconds(2000);
 
 std::chrono::milliseconds elapsed(const std::uint64_t from, const std::uint64_t to)
 {
     return std::chrono::milliseconds(to > from ? to - from : 0);
+}
+
+/* How badly the casts fit together, nothing if they cannot be the same cast. */
+std::optional<std::chrono::steady_clock::duration> cast_distance(const SkillCast &memory,
+                                                                 const CombatLogCast &combat_log)
+{
+    if (memory.skill_id != combat_log.skill_id)
+        return std::nullopt;
+
+    if (combat_log.result != CombatLogCastResult::Hit)
+    {
+        const auto difference = std::chrono::abs(memory.start - combat_log.start);
+        return difference <= MAX_START_DIFFERENCE ? std::optional{difference} : std::nullopt;
+    }
+
+    if (combat_log.start < memory.start || combat_log.start > memory.start + memory.duration + MAX_HIT_DELAY)
+        return std::nullopt;
+    const auto effect_time = std::min(memory.effect_time.value_or(memory.duration), memory.duration);
+    return std::chrono::abs(combat_log.start - (memory.start + effect_time));
 }
 } // namespace
 
@@ -48,6 +69,7 @@ void CombatLogCastTracker::SkillBegin(const std::uint32_t source_id,
     if (!m_enabled || m_self_id != source_id)
         return;
 
+    m_skills_with_cast_events.insert(skill_id);
     for (auto &cast : m_casts)
     {
         if (cast.skill_id == skill_id && cast.result == CombatLogCastResult::Running)
@@ -64,6 +86,7 @@ void CombatLogCastTracker::SkillEnd(const std::uint32_t source_id,
     if (!m_enabled || m_self_id != source_id)
         return;
 
+    m_skills_with_cast_events.insert(skill_id);
     const auto cast =
         std::ranges::find_if(m_casts, [skill_id](const auto &candidate) { return candidate.skill_id == skill_id; });
     if (cast != m_casts.end() && cast->result == CombatLogCastResult::Running)
@@ -81,6 +104,28 @@ void CombatLogCastTracker::SkillEnd(const std::uint32_t source_id,
                       .result = CombatLogCastResult::NoBegin,
                       .start = std::chrono::steady_clock::now(),
                       .start_time = time});
+}
+
+void CombatLogCastTracker::SkillHit(const std::uint32_t source_id,
+                                    const std::uint32_t skill_id,
+                                    const std::uint64_t time)
+{
+    const std::scoped_lock lock(m_mutex);
+    if (!m_enabled || m_self_id != source_id || skill_id == 0 || m_skills_with_cast_events.contains(skill_id))
+        return;
+
+    const auto cast = std::ranges::find(m_casts, skill_id, &CombatLogCast::skill_id);
+    if (cast != m_casts.end() && elapsed(cast->last_hit_time, time) <= MAX_HIT_GAP)
+    {
+        cast->last_hit_time = std::max(cast->last_hit_time, time);
+        return;
+    }
+
+    Add(CombatLogCast{.skill_id = skill_id,
+                      .result = CombatLogCastResult::Hit,
+                      .start = std::chrono::steady_clock::now(),
+                      .start_time = time,
+                      .last_hit_time = time});
 }
 
 void CombatLogCastTracker::Interrupted(const std::uint32_t target_id, const std::uint64_t time)
@@ -155,11 +200,8 @@ std::vector<CastComparison> CompareCasts(const std::vector<SkillCast> &memory_ca
     {
         for (std::size_t combat_log = 0; combat_log < combat_log_casts.size(); ++combat_log)
         {
-            if (memory_casts[memory].skill_id != combat_log_casts[combat_log].skill_id)
-                continue;
-            const auto difference = std::chrono::abs(memory_casts[memory].start - combat_log_casts[combat_log].start);
-            if (difference <= MAX_START_DIFFERENCE)
-                candidates.emplace_back(difference, memory, combat_log);
+            if (const auto distance = cast_distance(memory_casts[memory], combat_log_casts[combat_log]))
+                candidates.emplace_back(*distance, memory, combat_log);
         }
     }
     std::ranges::sort(candidates);

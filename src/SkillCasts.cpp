@@ -39,7 +39,6 @@ const auto WARNING_COLOR = ImVec4(1.0f, 0.55f, 0.35f, 1.0f);
 SkillCastTracker memory_tracker;
 CombatLogCastTracker rtapi_tracker;
 bool is_tracking = false;
-bool show_casts_window = false;
 
 /* Counts what RTAPI sends, to see why casts are missing. The events come from another thread. */
 struct EventCounter
@@ -55,7 +54,9 @@ EventCounter begin_events{"Skill begin"};
 EventCounter end_events{"Skill end"};
 EventCounter interrupt_events{"Interrupt (own: you were interrupted)"};
 EventCounter health_events{"Damage and healing"};
-const auto EVENT_COUNTERS = std::array{&agent_events, &begin_events, &end_events, &interrupt_events, &health_events};
+EventCounter avoided_events{"Blocked, evaded, missed or absorbed"};
+const auto EVENT_COUNTERS =
+    std::array{&agent_events, &begin_events, &end_events, &interrupt_events, &health_events, &avoided_events};
 
 template <typename Payload>
 const Payload *read_payload(EventCounter &counter, const void *arguments)
@@ -125,7 +126,22 @@ void on_interrupt(void *arguments)
 void on_health(void *arguments)
 {
     if (const auto *event = read_payload<RTAPI::CombatEvent>(health_events, arguments))
+    {
         count_own(health_events, event->SourceID);
+        /* conditions tick long after the cast */
+        if (event->IsConditionDamage == 0)
+            rtapi_tracker.SkillHit(event->SourceID, event->SkillID, event->Time);
+    }
+}
+
+/* The skill was used, even though it did nothing. */
+void on_avoided(void *arguments)
+{
+    if (const auto *event = read_payload<RTAPI::CombatEvent>(avoided_events, arguments))
+    {
+        count_own(avoided_events, event->SourceID);
+        rtapi_tracker.SkillHit(event->SourceID, event->SkillID, event->Time);
+    }
 }
 
 struct EventSubscription
@@ -142,6 +158,12 @@ constexpr auto SUBSCRIPTIONS = std::array{
     EventSubscription{EV_RTAPI_COMBAT_SKILL_END, on_skill_end},
     EventSubscription{EV_RTAPI_COMBAT_INTERRUPT, on_interrupt},
     EventSubscription{EV_RTAPI_COMBAT_HEALTH, on_health},
+    EventSubscription{EV_RTAPI_COMBAT_BLOCK, on_avoided},
+    EventSubscription{EV_RTAPI_COMBAT_EVADE, on_avoided},
+    EventSubscription{EV_RTAPI_COMBAT_MISSED_BY_SOURCE, on_avoided},
+    EventSubscription{EV_RTAPI_COMBAT_MISSED_TARGET, on_avoided},
+    EventSubscription{EV_RTAPI_COMBAT_INVULNERABILITY_ABSORB, on_avoided},
+    EventSubscription{EV_RTAPI_COMBAT_SKILL_ABSORBED, on_avoided},
 };
 
 /* RTAPI can be loaded after this addon. */
@@ -223,6 +245,8 @@ const char *result_name(const CombatLogCastResult result)
         return "No end event";
     case CombatLogCastResult::NoBegin:
         return "No begin event";
+    case CombatLogCastResult::Hit:
+        return "Hit";
     case CombatLogCastResult::Running:
     default:
         return "Casting";
@@ -283,16 +307,7 @@ void render_tracker_state()
 
 void render_casts()
 {
-    if (ImGui::Checkbox("Track my skill casts", &Settings::TrackSkillCasts))
-        Settings::Save(Globals::SettingsPath);
-    SetTooltip(std::vector{
-        std::string{"Only reads the memory of the game and changes nothing."},
-        std::string{"A cast that is stopped after the skill has already taken effect counts as successful."},
-        std::string{"Skills without a cast time may not show up."},
-    });
-
     const auto casts = memory_tracker.Casts();
-    ImGui::SameLine();
     if (ImGui::Button("Copy list"))
         copy_casts(casts);
     ImGui::SameLine();
@@ -343,11 +358,16 @@ std::array<std::string, COMPARISON_COLUMNS.size()> comparison_cells(const CastCo
     const auto &[memory, combat_log] = row;
     const auto skill_id = memory.has_value() ? memory->skill_id : combat_log->skill_id;
     const auto has_duration = combat_log.has_value() && combat_log->result != CombatLogCastResult::NoEnd &&
-                              combat_log->result != CombatLogCastResult::NoBegin;
-    const auto start_difference =
-        memory.has_value() && combat_log.has_value()
-            ? milliseconds(std::chrono::duration_cast<std::chrono::milliseconds>(memory->start - combat_log->start))
-            : "-";
+                              combat_log->result != CombatLogCastResult::NoBegin &&
+                              combat_log->result != CombatLogCastResult::Hit;
+    auto start_difference = std::string{"-"};
+    if (memory.has_value() && combat_log.has_value())
+    {
+        const auto difference =
+            std::chrono::duration_cast<std::chrono::milliseconds>(memory->start - combat_log->start);
+        start_difference = combat_log->result == CombatLogCastResult::Hit ? "Hit after " + milliseconds(-difference)
+                                                                          : milliseconds(difference);
+    }
     return {
         std::to_string(skill_id),
         skill_name(skill_id),
@@ -417,6 +437,8 @@ void render_comparison()
     SetTooltip(std::vector{
         std::string{"Compares our memory reading with the combat events of the RTAPI addon."},
         std::string{"RTAPI only says that a cast ended, not whether it was cancelled, and it sends nothing in PvP."},
+        std::string{"Without begin and end events, a cast is detected by its hits. Skills that hit nothing are missing."},
+        std::string{"Skills that keep hitting, like fields on the ground, can show up more than once."},
     });
 
     if (!is_rtapi_loaded())
@@ -425,7 +447,7 @@ void render_comparison()
         ImGui::TextColored(RUNNING_COLOR,
                            "RTAPI has not announced your character yet. Fight something or change the map.");
     else if (begin_events.own == 0 && health_events.own > 0)
-        ImGui::TextColored(WARNING_COLOR, "RTAPI sends your damage, but no skill casts of your character.");
+        ImGui::TextColored(RUNNING_COLOR, "RTAPI sends no skill casts of your character, using your hits instead.");
 
     render_event_counters();
 
@@ -462,7 +484,8 @@ void render_comparison()
 void render_casts_window()
 {
     ImGui::SetNextWindowSize(ImVec2(760.0f, 620.0f), ImGuiCond_FirstUseEver);
-    if (ImGui::Begin("Skill Casts###GW2RotaHelper_SkillCasts", &show_casts_window))
+    auto is_open = true;
+    if (ImGui::Begin("Skill Casts###GW2RotaHelper_SkillCasts", &is_open))
     {
         render_casts();
         ImGui::SetNextItemOpen(true, ImGuiCond_Once);
@@ -470,6 +493,12 @@ void render_casts_window()
             render_comparison();
     }
     ImGui::End();
+
+    if (!is_open)
+    {
+        Settings::TrackSkillCasts = false;
+        Settings::Save(Globals::SettingsPath);
+    }
 }
 
 struct CancelledCast
@@ -577,14 +606,19 @@ void SkillCasts::RenderOptions()
     });
 
     ImGui::SameLine();
-    if (ImGui::Button("Skill Casts"))
-        show_casts_window = !show_casts_window;
-    SetTooltip("Lists all your skill casts and compares them with the RTAPI addon.");
+    if (ImGui::Checkbox("Skill Casts Window", &Settings::TrackSkillCasts))
+        Settings::Save(Globals::SettingsPath);
+    SetTooltip(std::vector{
+        std::string{"Tracks all your skill casts and compares them with the RTAPI addon."},
+        std::string{"Only reads the memory of the game and changes nothing."},
+        std::string{"A cast that is stopped after the skill has already taken effect counts as successful."},
+        std::string{"Skills without a cast time may not show up."},
+    });
 }
 
 void SkillCasts::Render()
 {
-    if (show_casts_window)
+    if (Settings::TrackSkillCasts)
         render_casts_window();
     if (Settings::ShowCancelledSkills && IsValidMap())
         render_cancelled_popup();
