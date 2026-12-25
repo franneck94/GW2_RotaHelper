@@ -508,7 +508,6 @@ void render_casts_window()
 struct CancelledCast
 {
     std::uint32_t skill_id;
-    std::chrono::seconds age;
     std::chrono::milliseconds duration;
 };
 
@@ -521,7 +520,7 @@ std::vector<CancelledCast> recent_cancelled_casts()
     {
         const auto age = now - (cast.start + cast.duration);
         if (cast.result == SkillCastResult::Cancelled && age <= CANCELLED_SKILLS_TIME)
-            cancelled.push_back({cast.skill_id, std::chrono::duration_cast<std::chrono::seconds>(age), cast.duration});
+            cancelled.push_back({cast.skill_id, cast.duration});
     }
     return cancelled;
 }
@@ -529,14 +528,11 @@ std::vector<CancelledCast> recent_cancelled_casts()
 void render_cancelled_popup()
 {
     const auto casts = recent_cancelled_casts();
-    const auto can_be_moved = Globals::RenderData.is_not_ui_adjust_active;
-    if (casts.empty() && !can_be_moved)
+    if (casts.empty() && !Globals::RenderData.is_not_ui_adjust_active)
         return;
 
-    auto flags = ImGuiWindowFlags_NoTitleBar | ImGuiWindowFlags_AlwaysAutoResize | ImGuiWindowFlags_NoScrollbar |
-                 ImGuiWindowFlags_NoFocusOnAppearing | ImGuiWindowFlags_NoNav;
-    if (!can_be_moved)
-        flags |= ImGuiWindowFlags_NoInputs;
+    constexpr auto flags = ImGuiWindowFlags_NoTitleBar | ImGuiWindowFlags_AlwaysAutoResize |
+                           ImGuiWindowFlags_NoScrollbar | ImGuiWindowFlags_NoFocusOnAppearing | ImGuiWindowFlags_NoNav;
 
     ImGui::SetNextWindowPos(ImVec2(40.0f, 200.0f), ImGuiCond_FirstUseEver);
     ImGui::SetNextWindowBgAlpha(0.75f);
@@ -546,7 +542,7 @@ void render_cancelled_popup()
         if (casts.empty())
             ImGui::TextDisabled("Drag this window to where you want it.");
 
-        if (!casts.empty() && ImGui::BeginTable("CancelledSkills", 3, ImGuiTableFlags_SizingFixedFit))
+        if (!casts.empty() && ImGui::BeginTable("CancelledSkills", 2, ImGuiTableFlags_SizingFixedFit))
         {
             const auto icon_size = ImGui::GetTextLineHeight();
             for (const auto &cast : casts)
@@ -562,8 +558,6 @@ void render_cancelled_popup()
                 ImGui::TextUnformatted(skill_name(cast.skill_id).c_str());
                 ImGui::TableNextColumn();
                 ImGui::TextDisabled("after %s", milliseconds(cast.duration).c_str());
-                ImGui::TableNextColumn();
-                ImGui::Text("%llds ago", static_cast<long long>(cast.age.count()));
             }
             ImGui::EndTable();
         }
@@ -606,7 +600,7 @@ void SkillCasts::RenderOptions()
         Settings::Save(Globals::SettingsPath);
     SetTooltip(std::vector{
         std::string{"Lists all skills you cancelled in the last 60 seconds. It is hidden while there are none."},
-        std::string{"Enable \"Move UI\" to show it and to drag it around."},
+        std::string{"Drag it to where you want it. With \"Move UI\" it is also shown while there are none."},
     });
 
     ImGui::SameLine();

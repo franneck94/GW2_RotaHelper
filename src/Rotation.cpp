@@ -4,6 +4,7 @@
 #include "LogData.h"
 #include "MumbleUtils.h"
 #include "Rotation.h"
+#include "RtapiEvents.h"
 #include "Settings.h"
 #include "Shared.h"
 #include "SkillData.h"
@@ -132,7 +133,8 @@ RotaSkillWindow _GetRotaWindowFromRotationSteps(RotationLogType &rotation_run, S
             cast_time_ms = max(cast_time_ms, rota_window.curr_rota_skill.skill_data.cast_time_with_quickness * 1000.0f);
         }
 
-        const auto can_pop = (time_since_last_pop_ms > cast_time_ms);
+        const auto is_detected = !rota_window.curr_rota_skill.is_easy_mode_skill && RtapiEv::HasReported(skill_id);
+        const auto can_pop = (time_since_last_pop_ms > cast_time_ms) && !is_detected;
         if (rota_window.curr_rota_skill.is_special_skill && can_pop)
         {
             rotation_run.missing_rotation_steps.pop_front();

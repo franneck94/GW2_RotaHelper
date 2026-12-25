@@ -222,7 +222,21 @@ bool get_is_skill_dropped(const EliteSpecID elite_spec_id,
     return drop_skill;
 }
 
-bool get_is_special_skill(const SkillData &skill_data, const SkillRules &skill_rules, const bool is_easy_skill_mode)
+bool get_is_easy_mode_skill(const SkillData &skill_data, const SkillRules &skill_rules)
+{
+    const auto class_name = Globals::RenderData.selected_file_path.stem().string();
+    if (class_name.empty())
+        return false;
+
+    const auto class_easy_it = skill_rules.class_map_easy_mode_match_to_gray_out.find(class_name);
+    if (class_easy_it != skill_rules.class_map_easy_mode_match_to_gray_out.end() &&
+        is_skill_in_set(skill_data.skill_id, class_easy_it->second))
+        return true;
+
+    return skill_rules.easy_mode_match_to_gray_out.contains(skill_data.skill_id);
+}
+
+bool get_is_special_skill(const SkillData &skill_data, const SkillRules &skill_rules)
 {
     if (skill_data.is_heal_skill)
         return true;
@@ -243,22 +257,6 @@ bool get_is_special_skill(const SkillData &skill_data, const SkillRules &skill_r
             const auto &class_special_set = class_it->second;
             const auto is_class_special_gray_out = is_skill_in_set(skill_data.skill_id, class_special_set);
             if (is_class_special_gray_out)
-                return true;
-        }
-
-        if (is_easy_skill_mode)
-        {
-            const auto class_easy_it = skill_rules.class_map_easy_mode_match_to_gray_out.find(class_name);
-            if (class_easy_it != skill_rules.class_map_easy_mode_match_to_gray_out.end())
-            {
-                const auto &class_easy_set = class_easy_it->second;
-                const auto is_class_easy_gray_out = is_skill_in_set(skill_data.skill_id, class_easy_set);
-                if (is_class_easy_gray_out)
-                    return true;
-            }
-
-            if (skill_rules.easy_mode_match_to_gray_out.find(skill_data.skill_id) !=
-                skill_rules.easy_mode_match_to_gray_out.end())
                 return true;
         }
     }
@@ -405,8 +403,10 @@ void get_rotation_info(const EliteSpecID elite_spec_id,
 
             if (!drop_skill)
             {
+                const auto is_easy_mode_skill =
+                    is_easy_skill_mode && get_is_easy_mode_skill(skill_data, SkillRuleData::skill_rules);
                 const auto is_special_skill =
-                    get_is_special_skill(skill_data, SkillRuleData::skill_rules, is_easy_skill_mode);
+                    is_easy_mode_skill || get_is_special_skill(skill_data, SkillRuleData::skill_rules);
 
                 const auto cast_time_it = SkillRuleData::skill_cast_time_map.find(skill_data.skill_id);
                 if (cast_time_it != SkillRuleData::skill_cast_time_map.end())
@@ -424,7 +424,8 @@ void get_rotation_info(const EliteSpecID elite_spec_id,
                 all_rotation_steps.push_back(RotationStep{.time_of_cast = time_of_cast,
                                                           .duration_ms = duration_ms,
                                                           .skill_data = skill_data,
-                                                          .is_special_skill = is_special_skill});
+                                                          .is_special_skill = is_special_skill,
+                                                          .is_easy_mode_skill = is_easy_mode_skill});
             }
         }
     }

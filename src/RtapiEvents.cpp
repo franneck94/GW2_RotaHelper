@@ -30,6 +30,9 @@ std::deque<std::uint32_t> pending_skills;
 std::set<std::uint32_t> skills_with_begin_event;
 std::map<std::uint32_t, std::uint64_t> last_hit_times;
 
+/* Only used while rendering. */
+std::set<SkillID> reported_skills;
+
 template <typename Payload>
 const Payload *read_payload(const void *arguments)
 {
@@ -161,6 +164,8 @@ void RtapiEv::Update()
         if (skill_data == skill_data_map.end())
             continue;
 
+        reported_skills.insert(skill_id);
+
         auto data = EvCombatDataPersistent{};
         data.SkillName = skill_data->second.name;
         data.SkillID = skill_id;
@@ -180,4 +185,9 @@ bool RtapiEv::IsLoaded()
 bool RtapiEv::KnowsOwnCharacter()
 {
     return self_id != NO_AGENT;
+}
+
+bool RtapiEv::HasReported(const SkillID skill_id)
+{
+    return Settings::UseRtapiEvents && reported_skills.contains(skill_id);
 }

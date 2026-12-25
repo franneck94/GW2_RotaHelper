@@ -171,7 +171,9 @@ struct RotationStep
     float time_of_cast;
     float duration_ms;
     SkillData skill_data;
-    bool is_special_skill;
+    /* not reported by arcdps or not needed in the easy mode */
+    bool is_special_skill = false;
+    bool is_easy_mode_skill = false;
 };
 
 struct RotationSkill

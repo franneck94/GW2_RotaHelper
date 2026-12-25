@@ -7,13 +7,16 @@
 #include <array>
 #include <atomic>
 #include <cctype>
+#include <cmath>
 #include <cstdint>
 #include <fstream>
+#include <map>
 #include <mutex>
 #include <regex>
 #include <set>
 #include <stdexcept>
 #include <stop_token>
+#include <string_view>
 #include <thread>
 #include <utility>
 #include <vector>
@@ -69,7 +72,7 @@ private:
     std::atomic<HINTERNET> m_handle;
 };
 
-std::string download_log(const std::string &log_id, const std::stop_token &stop_token)
+std::string download_log(const LogImport::Log &log, const std::stop_token &stop_token)
 {
     auto session = InternetHandle{InternetOpenA("Mozilla/5.0", INTERNET_OPEN_TYPE_PRECONFIG, nullptr, nullptr, 0)};
     const auto cancel = std::stop_callback{stop_token, [&session] { session.Close(); }};
@@ -79,11 +82,10 @@ std::string download_log(const std::string &log_id, const std::stop_token &stop_
     InternetSetOptionA(session.Get(), INTERNET_OPTION_CONNECT_TIMEOUT, &connect_timeout, sizeof(connect_timeout));
     InternetSetOptionA(session.Get(), INTERNET_OPTION_RECEIVE_TIMEOUT, &receive_timeout, sizeof(receive_timeout));
 
-    const auto url = "https://dps.report/getJson?permalink=" + log_id;
     constexpr auto flags = INTERNET_FLAG_RELOAD | INTERNET_FLAG_NO_CACHE_WRITE | INTERNET_FLAG_NO_COOKIES;
-    const auto request = InternetHandle{InternetOpenUrlA(session.Get(), url.c_str(), nullptr, 0, flags, 0)};
+    const auto request = InternetHandle{InternetOpenUrlA(session.Get(), log.data_url.c_str(), nullptr, 0, flags, 0)};
     if (request.Get() == nullptr)
-        throw std::runtime_error("dps.report cannot be reached.");
+        throw std::runtime_error(log.site + " cannot be reached.");
 
     auto http_status = DWORD{0};
     auto http_status_size = static_cast<DWORD>(sizeof(http_status));
@@ -93,9 +95,9 @@ std::string download_log(const std::string &log_id, const std::stop_token &stop_
                    &http_status_size,
                    nullptr);
     if (http_status == HTTP_STATUS_FORBIDDEN || http_status == HTTP_STATUS_NOT_FOUND)
-        throw std::runtime_error("dps.report does not know this log.");
+        throw std::runtime_error(log.site + " does not know this log.");
     if (http_status != HTTP_STATUS_OK)
-        throw std::runtime_error("dps.report answered with the error " + std::to_string(http_status) + ".");
+        throw std::runtime_error(log.site + " answered with the error " + std::to_string(http_status) + ".");
 
     auto text = std::string{};
     auto buffer = std::array<char, 64 * 1024>{};
@@ -109,6 +111,73 @@ std::string download_log(const std::string &log_id, const std::stop_token &stop_
             throw std::runtime_error("The log is too big.");
     } while (bytes_read > 0);
     return text;
+}
+
+/* Raid logs are huge, so everything that is not needed is thrown away while reading. */
+nlohmann::json parse_needed_parts(const std::string_view text)
+{
+    static const auto log_keys = std::set<std::string>{"players", "skillMap", "recordedBy", "phases"};
+    static const auto section_keys = std::map<std::string, std::set<std::string>>{
+        {"players", {"name", "profession", "friendlyNPC", "rotation", "dpsAll", "isFake", "details"}},
+        {"phases", {"duration", "dpsStats"}}};
+
+    auto section = std::string{};
+    const auto keep = [&section](const int depth, const nlohmann::json::parse_event_t event, nlohmann::json &value) {
+        if (event != nlohmann::json::parse_event_t::key)
+            return true;
+
+        const auto &key = value.get_ref<const std::string &>();
+        if (depth == 1)
+        {
+            section = key;
+            return log_keys.contains(key);
+        }
+        const auto needed = section_keys.find(section);
+        if (depth == 3 && needed != section_keys.end())
+            return needed->second.contains(key);
+        /* the details of a player */
+        return depth != 4 || section != "players" || key == "rotation";
+    };
+    return nlohmann::json::parse(text, keep);
+}
+
+/* Brings the data of a report page into the layout of the JSON of dps.report. */
+nlohmann::json from_report(const nlohmann::json &report)
+{
+    constexpr auto INTERRUPTED_CAST = 2;
+
+    const auto &whole_fight = report.at("phases").at(0);
+    const auto seconds = (std::max)(whole_fight.at("duration").get<double>(), 1.0) / 1000.0;
+    auto players = nlohmann::json::array();
+    for (auto idx = std::size_t{0}; idx < report.at("players").size(); ++idx)
+    {
+        const auto &player = report.at("players").at(idx);
+        if (player.value("isFake", false))
+            continue;
+
+        auto rotation = nlohmann::json::array();
+        for (const auto &cast : player.at("details").at("rotation").at(0))
+        {
+            auto skill = nlohmann::json::object();
+            skill["castTime"] = std::llround(cast.at(0).get<double>() * 1000.0);
+            skill["duration"] = std::llround(cast.at(2).get<double>());
+            skill["timeGained"] = cast.at(3).get<int>() == INTERRUPTED_CAST ? -1 : 0;
+            rotation.push_back({{"id", cast.at(1)}, {"skills", nlohmann::json::array({std::move(skill)})}});
+        }
+
+        const auto &damage = whole_fight.at("dpsStats").at(idx);
+        auto dps = nlohmann::json::object();
+        dps["dps"] = std::llround(damage.at(0).get<double>() / seconds);
+        dps["powerDps"] = std::llround(damage.at(1).get<double>() / seconds);
+        dps["condiDps"] = std::llround(damage.at(2).get<double>() / seconds);
+        players.push_back({{"name", player.at("name")},
+                           {"profession", player.at("profession")},
+                           {"rotation", std::move(rotation)},
+                           {"dpsAll", nlohmann::json::array({std::move(dps)})}});
+    }
+    return {{"players", std::move(players)},
+            {"skillMap", report.at("skillMap")},
+            {"recordedBy", report.value("recordedBy", std::string{})}};
 }
 
 /* The addon identifies skills by the number of their icon. */
@@ -201,13 +270,13 @@ std::string file_stem(const LogImport::Request &request, const std::string &dama
 
 void import_log(const std::stop_token &stop_token,
                 const LogImport::Request &request,
-                const std::string &log_id,
+                const LogImport::Log &link,
                 const std::filesystem::path &bench_path)
 {
     try
     {
-        const auto log = LogImport::ParseLog(download_log(log_id, stop_token));
-        const auto build = LogImport::Convert(log, request, log_id);
+        const auto log = LogImport::ParseLog(download_log(link, stop_token));
+        const auto build = LogImport::Convert(log, request, link.link);
         const auto path = bench_path / build.file;
         if (std::filesystem::exists(path) && !request.overwrite)
             throw std::runtime_error("There is already a build with this name.");
@@ -223,7 +292,7 @@ void import_log(const std::stop_token &stop_token,
     }
     catch (const nlohmann::json::exception &)
     {
-        set_status(LogImport::State::Failed, "dps.report sent an unexpected answer.");
+        set_status(LogImport::State::Failed, link.site + " sent an unexpected answer.");
     }
     catch (const std::exception &error)
     {
@@ -232,40 +301,46 @@ void import_log(const std::stop_token &stop_token,
 }
 } // namespace
 
-std::optional<std::string> LogImport::GetLogID(const std::string &url)
+std::optional<LogImport::Log> LogImport::FindLog(const std::string &url)
 {
-    static const auto pattern =
+    static const auto dps_report =
         std::regex{R"(^\s*(?:https?://)?(?:www\.|[ab]\.)?dps\.report/([\w-]+)/?(?:[?#]\S*)?\s*$)", std::regex::icase};
+    /* also /classic/log/ and the page that is embedded there */
+    static const auto wingman = std::regex{
+        R"(^\s*(?:https?://)?(?:www\.)?gw2wingman\.nevermindcreations\.de/(?:classic/)?log(?:Content)?/(\w(?:[\w.-]|%[\da-f]{2})*)/?(?:[?#]\S*)?\s*$)",
+        std::regex::icase};
+
     auto match = std::smatch{};
-    if (!std::regex_match(url, match, pattern))
-        return std::nullopt;
-    return match[1].str();
+    if (std::regex_match(url, match, dps_report))
+        return Log{.site = "dps.report",
+                   .link = "https://dps.report/" + match[1].str(),
+                   .data_url = "https://dps.report/getJson?permalink=" + match[1].str()};
+    if (std::regex_match(url, match, wingman))
+        return Log{.site = "Wingman",
+                   .link = "https://gw2wingman.nevermindcreations.de/log/" + match[1].str(),
+                   .data_url = "https://gw2wingman.nevermindcreations.de/logContent/" + match[1].str()};
+    return std::nullopt;
 }
 
 nlohmann::json LogImport::ParseLog(const std::string &text)
 {
-    /* raid logs are huge, so everything else is thrown away while reading */
-    static const auto log_keys = std::set<std::string>{"players", "skillMap", "recordedBy"};
-    static const auto player_keys = std::set<std::string>{"name", "profession", "friendlyNPC", "rotation", "dpsAll"};
+    const auto first = text.find_first_not_of(" \t\r\n");
+    if (first != std::string::npos && text[first] == '{')
+        return parse_needed_parts(text);
 
-    auto is_in_players = false;
-    const auto keep =
-        [&is_in_players](const int depth, const nlohmann::json::parse_event_t event, nlohmann::json &value) {
-            if (event != nlohmann::json::parse_event_t::key)
-                return true;
-
-            const auto &key = value.get_ref<const std::string &>();
-            if (depth == 1)
-            {
-                is_in_players = key == "players";
-                return log_keys.contains(key);
-            }
-            return depth != 3 || !is_in_players || player_keys.contains(key);
-        };
-    return nlohmann::json::parse(text, keep);
+    /* the data of a report page is a single line of its script */
+    constexpr auto marker = std::string_view{"_logData = "};
+    const auto line = text.find(marker);
+    if (line == std::string::npos)
+        throw std::runtime_error("There is no log under this link.");
+    const auto begin = line + marker.size();
+    const auto end = text.rfind('}', text.find('\n', begin));
+    if (text[begin] != '{' || end == std::string::npos || end < begin)
+        throw std::runtime_error("The format of this log is not supported.");
+    return from_report(parse_needed_parts(std::string_view{text}.substr(begin, end - begin + 1)));
 }
 
-LogImport::Build LogImport::Convert(const nlohmann::json &log, const Request &request, const std::string &log_id)
+LogImport::Build LogImport::Convert(const nlohmann::json &log, const Request &request, const std::string &log_link)
 {
     const auto &player = find_player(log);
     if (!player.contains("rotation"))
@@ -337,7 +412,7 @@ LogImport::Build LogImport::Convert(const nlohmann::json &log, const Request &re
                       {"build_type", damage_type},
                       {"benchmark_type", benchmark_types[static_cast<std::size_t>(request.benchmark_type)]},
                       {"url", ""},
-                      {"dps_report_url", "https://dps.report/" + log_id},
+                      {"dps_report_url", log_link},
                       {"overall_dps", dps.value("dps", 0)}}}},
     };
 }
@@ -347,10 +422,10 @@ void LogImport::Start(const Request &request, const std::filesystem::path &bench
     if (GetStatus().state == State::Running)
         return;
 
-    const auto log_id = GetLogID(request.url);
-    if (!log_id.has_value())
+    const auto log = FindLog(request.url);
+    if (!log.has_value())
     {
-        set_status(State::Failed, "This is not a link to a dps.report log.");
+        set_status(State::Failed, "This is not a link to a dps.report or Wingman log.");
         return;
     }
     if (request.build_name.find_first_not_of(' ') == std::string::npos)
@@ -360,8 +435,8 @@ void LogImport::Start(const Request &request, const std::filesystem::path &bench
     }
 
     set_status(State::Running, "Converting the log...");
-    worker = std::jthread{[request, id = *log_id, bench_path](const std::stop_token &stop_token) {
-        import_log(stop_token, request, id, bench_path);
+    worker = std::jthread{[request, log = *log, bench_path](const std::stop_token &stop_token) {
+        import_log(stop_token, request, log, bench_path);
     }};
 }
 

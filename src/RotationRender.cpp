@@ -50,6 +50,18 @@ auto UNK_SKILL_ICON_ID = 0;
 
 static uint32_t s_right_click_skill_id = 0;
 
+bool is_greyed_out(const RotationStep &rotation_step)
+{
+    const auto &skill = rotation_step.skill_data;
+    if (Settings::CustomGreySkills.contains(static_cast<uint32_t>(skill.skill_id)))
+        return true;
+    if (!Settings::UseRtapiEvents || rotation_step.is_easy_mode_skill)
+        return rotation_step.is_special_skill;
+
+    /* RTAPI also reports skills without damage, but these are not skills */
+    return skill.name == "Weapon Swap" || skill.name == "Dodge";
+}
+
 
 SkillSlot GetSkillSlotFromSettings(const SkillID skill_id)
 {
@@ -418,8 +430,6 @@ void RotationRenderType::render_rotation_icons(const SkillState &skill_state,
                                                const int auto_attack_index,
                                                const bool is_precast)
 {
-    const auto is_special_skill = rotation_step.is_special_skill;
-
     if (is_precast)
     {
         DrawRect(rotation_step, text, IM_COL32(0, 0, 0, 255), 2.0F);
@@ -475,11 +485,8 @@ void RotationRenderType::render_skill_texture(const RotationStep &rotation_step,
                                               const bool show_keybind,
                                               const float alpha_offset)
 {
-    const auto is_special_skill = rotation_step.is_special_skill;
     auto tint_color = ImVec4(1.0f, 1.0f, 1.0f, 1.0f);
-    const auto custom_grey =
-        Settings::CustomGreySkills.count(static_cast<uint32_t>(rotation_step.skill_data.skill_id)) > 0;
-    if (is_special_skill || custom_grey)
+    if (is_greyed_out(rotation_step))
         tint_color = ImVec4(0.5f, 0.5f, 0.5f, 1.0f);
     if (alpha_offset != 0.0f)
         tint_color.w = max(0.1f, min(1.0f, tint_color.w + alpha_offset));

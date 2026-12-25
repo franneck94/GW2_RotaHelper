@@ -1,5 +1,7 @@
 #pragma once
 
+#include "SkillIDs.h"
+
 /* Skill detection with the combat events of the RTAPI addon, the alternative to the arcdps events in ArcEvents.h. */
 namespace RtapiEv
 {
@@ -14,4 +16,6 @@ void Update();
 /* RTAPI can be loaded after this addon. */
 [[nodiscard]] bool IsLoaded();
 [[nodiscard]] bool KnowsOwnCharacter();
+/* Whether RTAPI is used and has reported this skill before, so it will also report the next cast. */
+[[nodiscard]] bool HasReported(SkillID skill_id);
 } // namespace RtapiEv

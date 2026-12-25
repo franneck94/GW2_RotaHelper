@@ -1048,7 +1048,7 @@ void OptionsRenderType::render_skill_detection_source()
     }
     SetTooltip(std::vector{
         std::string{"EXPERIMENTAL: Uses the combat events of the RealTime API addon instead of arcdps."},
-        std::string{"Like with arcdps, skills are detected when they hit, so skills without a hit are not detected."},
+        std::string{"Skills without damage are not greyed out. They are skipped until RTAPI has reported them once."},
         std::string{"It does not work in PvP."},
     });
 
@@ -1556,7 +1556,7 @@ void OptionsRenderType::render_select_bench()
 
     if (ImGui::Button("Import Log", ImVec2(-1, 0)))
         show_import_window = !show_import_window;
-    SetTooltip("Creates a build from your own dps.report log.");
+    SetTooltip("Creates a build from your own dps.report or Wingman log.");
 
     if (const auto status = LogImport::GetStatus();
         status.state == LogImport::State::Finished && status.file != last_imported_file)
@@ -1596,7 +1596,7 @@ void OptionsRenderType::render_import_window()
         return;
     }
 
-    ImGui::InputTextWithHint("dps.report link", "https://dps.report/...", url.data(), url.size());
+    ImGui::InputTextWithHint("Log link", "dps.report or Wingman link", url.data(), url.size());
     ImGui::InputTextWithHint("Build name", "for example Greatsword Spear", build_name.data(), build_name.size());
     SetTooltip("The specialization is added by itself.");
     ImGui::Combo("Benchmark", &benchmark_type, "DPS\0Quickness\0Alacrity\0");

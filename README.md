@@ -46,7 +46,7 @@ Depending on which skill the user activates, the GUI will proceed onwards in the
 
 - White Border: Current skill to cast
 - Orange Border: Auto-attack skills
-- Greyed Icons: Skills that do no damage or are not forwarded by the public ArcDPS API (see [here](#arcdps-public-api-limitations) again)
+- Greyed Icons: Skills that do no damage or are not forwarded by the public ArcDPS API (see [here](#arcdps-public-api-limitations) again). With the skill detection of the RTAPI addon only weapon swaps, dodges and the skills of the easy mode are greyed
 
 <div align="left" style="margin-left:50px;">
    <img src="./media/CurrentSkillBorder.png" alt="Current Skill Border" style="display:inline-block; margin-right:10px;" />
@@ -161,7 +161,7 @@ In general, you can see in-game the state of a build.
 
 #### Converting your own logs
 
-You can create a build from any dps.report log in the game:
+You can create a build from any [dps.report](https://dps.report) or [Wingman](https://gw2wingman.nevermindcreations.de) log in the game:
 
 1. Click on `Import Log` below the build selection
 2. Paste the link of your log, for example `https://dps.report/opVW-20260605-150808_golem`
@@ -185,7 +185,7 @@ Full list of issues: [here](ISSUES.md)
 There are a few skills that either do no direct damage to the golem or only delayed damage, which means they don't trigger through the ArcDPS combat event system. These skills appear greyed out in the rotation helper to indicate they won't advance the rotation automatically.
 
 This limitation is inherent to the ArcDPS public API, which only forwards combat events that deal damage to enemies. Support skills, buffs, and defensive abilities don't generate these events.
-The optional skill detection with the RealTime API (RTAPI) addon has the same limitation.  
+The optional skill detection with the RealTime API (RTAPI) addon does not grey out these skills. A skill that RTAPI has not reported yet is skipped like with ArcDPS.  
 A list of such skills can be found [here](https://github.com/franneck94/GW2_RotaHelper/blob/main/src/SkillData.cpp#L147)
 
 NOTE: Since i have no clue about reverse engineering i cannot do the skill detection by myself. In the future i may add this if i get good, or get some help :)

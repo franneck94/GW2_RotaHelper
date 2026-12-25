@@ -6,7 +6,7 @@
 
 #include "nlohmann/json.hpp"
 
-/* Turns a dps.report log into a build file of the addon, scripts/get_benchmarks.py does the same for all benchmarks. */
+/* Turns a dps.report or Wingman log into a build file of the addon, scripts/get_benchmarks.py does the same for all benchmarks. */
 namespace LogImport
 {
 enum class BenchmarkType
@@ -33,6 +33,15 @@ struct Request
     bool overwrite = false;
 };
 
+struct Log
+{
+    std::string site;
+    /* for the browser */
+    std::string link;
+    /* the JSON of dps.report or the report page of Wingman */
+    std::string data_url;
+};
+
 struct Build
 {
     /* relative to the bench folder */
@@ -55,12 +64,12 @@ struct Status
     std::filesystem::path file;
 };
 
-/* The last part of a dps.report link, nothing if it is another link. */
-[[nodiscard]] std::optional<std::string> GetLogID(const std::string &url);
-/* Reads the answer of dps.report, only with the parts that are needed. */
+/* Nothing if it is not a link to a log of dps.report or Wingman. */
+[[nodiscard]] std::optional<Log> FindLog(const std::string &url);
+/* Reads the JSON or the report page, only with the parts that are needed. Both have the layout of the JSON then. */
 [[nodiscard]] nlohmann::json ParseLog(const std::string &text);
 /* Throws a std::runtime_error with a message for the user. */
-[[nodiscard]] Build Convert(const nlohmann::json &log, const Request &request, const std::string &log_id);
+[[nodiscard]] Build Convert(const nlohmann::json &log, const Request &request, const std::string &log_link);
 
 /* Downloads and converts the log in the background. */
 void Start(const Request &request, const std::filesystem::path &bench_path);
