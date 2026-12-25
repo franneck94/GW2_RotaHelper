@@ -507,15 +507,15 @@
       ],
       [
         40.799,
-        103325,
-        601.0,
+        1029992,
+        0.0,
         1,
         1.0
       ],
       [
         40.799,
-        1029992,
-        0.0,
+        103325,
+        601.0,
         1,
         1.0
       ],
@@ -584,15 +584,15 @@
       ],
       [
         45.996,
-        1029985,
-        3320.0,
+        1012316,
+        0.0,
         1,
         1.0
       ],
       [
         45.996,
-        1012316,
-        0.0,
+        1029985,
+        3320.0,
         1,
         1.0
       ],
@@ -808,15 +808,15 @@
       ],
       [
         65.478,
-        1029985,
-        3317.0,
+        1012316,
+        0.0,
         1,
         1.0
       ],
       [
         65.478,
-        1012316,
-        0.0,
+        1029985,
+        3317.0,
         1,
         1.0
       ],
@@ -1053,15 +1053,15 @@
       ],
       [
         86.036,
-        1029985,
-        3320.0,
+        1012316,
+        0.0,
         1,
         1.0
       ],
       [
         86.036,
-        1012316,
-        0.0,
+        1029985,
+        3320.0,
         1,
         1.0
       ],
@@ -1270,15 +1270,15 @@
       ],
       [
         105.475,
-        1029985,
-        3320.0,
+        1012316,
+        0.0,
         1,
         1.0
       ],
       [
         105.475,
-        1012316,
-        0.0,
+        1029985,
+        3320.0,
         1,
         1.0
       ],
@@ -1378,97 +1378,97 @@
   "skillMap": {
     "s1029988": {
       "name": "Overload Earth",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_975A1DE89BA70721BD0E0F6D601C259066F8D468_1029988.png",
+      "icon": "https://render.guildwars2.com/file/975A1DE89BA70721BD0E0F6D601C259066F8D468/1029988.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103080": {
       "name": "Dust Devil",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_EA6A082902800CC552393F24E03240A7A7D9C511_103080.png",
+      "icon": "https://render.guildwars2.com/file/EA6A082902800CC552393F24E03240A7A7D9C511/103080.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1029992": {
       "name": "\"Feel the Burn!\"",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_2963BBB55948D8C0C96CCB96B5100D2999C7DF09_1029992.png",
+      "icon": "https://render.guildwars2.com/file/2963BBB55948D8C0C96CCB96B5100D2999C7DF09/1029992.png",
       "traitProc": false,
       "gearProc": false
     },
     "s102974": {
       "name": "Hurl",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_BB59A576C805054EB94C66D8190490F273C7BBED_102974.png",
+      "icon": "https://render.guildwars2.com/file/BB59A576C805054EB94C66D8190490F273C7BBED/102974.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103158": {
       "name": "Stone Shards",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_66441BE066120A2590B5AF031D56E221189ADC68_103158.png",
+      "icon": "https://render.guildwars2.com/file/66441BE066120A2590B5AF031D56E221189ADC68/103158.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103035": {
       "name": "Fire Attunement",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1C91E9C799469ACC6EAF1ACD4B0AD8ACAB0C69A2_103035.png",
+      "icon": "https://render.guildwars2.com/file/1C91E9C799469ACC6EAF1ACD4B0AD8ACAB0C69A2/103035.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012316": {
       "name": "Sunspot",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1405047ED70DE30F80B1F6304A787B215BB50878_1012316.png",
+      "icon": "https://render.guildwars2.com/file/1405047ED70DE30F80B1F6304A787B215BB50878/1012316.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103105": {
       "name": "Dragon's Tooth",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_139899C1026E93EE0EDC44030B11E310E27D9807_103105.png",
+      "icon": "https://render.guildwars2.com/file/139899C1026E93EE0EDC44030B11E310E27D9807/103105.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103271": {
       "name": "Flamewall",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B84B697E69B44D5EC3A0306AA2FB3128BBF30F78_103271.png",
+      "icon": "https://render.guildwars2.com/file/B84B697E69B44D5EC3A0306AA2FB3128BBF30F78/103271.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103039": {
       "name": "Phoenix",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_000E1F53624D2F9B222E17D02A5A5ED40417CAB7_103039.png",
+      "icon": "https://render.guildwars2.com/file/000E1F53624D2F9B222E17D02A5A5ED40417CAB7/103039.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2029300": {
       "name": "Transmute Fire",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7AD6E1794841A50751E02F0C367E920CF5066F65_2029300.png",
+      "icon": "https://render.guildwars2.com/file/7AD6E1794841A50751E02F0C367E920CF5066F65/2029300.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103340": {
       "name": "Signet of Fire",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_78F000A3121FCFF9B56EA62625186F0E06D8A458_103340.png",
+      "icon": "https://render.guildwars2.com/file/78F000A3121FCFF9B56EA62625186F0E06D8A458/103340.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1424240": {
       "name": "Firestorm",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_72030C6DDD3A36ACEC0A39FF03299271CB2FE433_1424240.png",
+      "icon": "https://render.guildwars2.com/file/72030C6DDD3A36ACEC0A39FF03299271CB2FE433/1424240.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103325": {
       "name": "Flamestrike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_F3FBE8FF4D405637C7D61CB552A6451BB5F2D33F_103325.png",
+      "icon": "https://render.guildwars2.com/file/F3FBE8FF4D405637C7D61CB552A6451BB5F2D33F/103325.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1029985": {
       "name": "Overload Fire",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_3A04F5D420A86664A3044B950E145E022A49D8AA_1029985.png",
+      "icon": "https://render.guildwars2.com/file/3A04F5D420A86664A3044B950E145E022A49D8AA/1029985.png",
       "traitProc": false,
       "gearProc": false
     },
     "s867446": {
       "name": "Flame Barrage",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_64A5054179704B60614F90964DE1FB3D39AEC972_867446.png",
+      "icon": "https://render.guildwars2.com/file/64A5054179704B60614F90964DE1FB3D39AEC972/867446.png",
       "traitProc": false,
       "gearProc": false
     }

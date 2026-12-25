@@ -255,7 +255,7 @@
       ],
       [
         13.004,
-        9999,
+        220686,
         0.0,
         1,
         1.0
@@ -269,7 +269,7 @@
       ],
       [
         13.004,
-        220686,
+        9999,
         0.0,
         1,
         1.0
@@ -437,14 +437,14 @@
       ],
       [
         22.36,
-        220687,
+        220686,
         0.0,
         1,
         1.0
       ],
       [
         22.36,
-        220686,
+        220687,
         0.0,
         1,
         1.0
@@ -661,14 +661,14 @@
       ],
       [
         34.683,
-        9999,
+        220686,
         0.0,
         1,
         1.0
       ],
       [
         34.683,
-        220686,
+        9999,
         0.0,
         1,
         1.0
@@ -1067,7 +1067,7 @@
       ],
       [
         56.438,
-        9999,
+        220686,
         0.0,
         1,
         1.0
@@ -1081,7 +1081,7 @@
       ],
       [
         56.438,
-        220686,
+        9999,
         0.0,
         1,
         1.0
@@ -1249,14 +1249,14 @@
       ],
       [
         65.762,
-        220687,
+        220686,
         0.0,
         1,
         1.0
       ],
       [
         65.762,
-        220686,
+        220687,
         0.0,
         1,
         1.0
@@ -1473,7 +1473,7 @@
       ],
       [
         78.118,
-        9999,
+        220686,
         0.0,
         1,
         1.0
@@ -1487,7 +1487,7 @@
       ],
       [
         78.118,
-        220686,
+        9999,
         0.0,
         1,
         1.0
@@ -1655,14 +1655,14 @@
       ],
       [
         87.843,
-        220687,
+        220686,
         0.0,
         1,
         1.0
       ],
       [
         87.843,
-        220686,
+        220687,
         0.0,
         1,
         1.0
@@ -1886,14 +1886,14 @@
       ],
       [
         100.039,
-        220687,
+        220686,
         0.0,
         1,
         1.0
       ],
       [
         100.039,
-        220686,
+        220687,
         0.0,
         1,
         1.0
@@ -2061,14 +2061,14 @@
       ],
       [
         109.401,
-        220687,
+        220686,
         0.0,
         1,
         1.0
       ],
       [
         109.401,
-        220686,
+        220687,
         0.0,
         1,
         1.0
@@ -2285,7 +2285,7 @@
       ],
       [
         121.64,
-        9999,
+        220686,
         0.0,
         1,
         1.0
@@ -2299,7 +2299,7 @@
       ],
       [
         121.64,
-        220686,
+        9999,
         0.0,
         1,
         1.0
@@ -2351,163 +2351,163 @@
   "skillMap": {
     "s1770598": {
       "name": "Sevenshot",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_9F93AB3310F46308219A25AE985AE252336843F2_1770598.png",
+      "icon": "https://render.guildwars2.com/file/9F93AB3310F46308219A25AE985AE252336843F2/1770598.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1013010": {
       "name": "Elemental Blast",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_CA0D081DBD97A356D2C1BE5A6710587EBD0E3911_1013010.png",
+      "icon": "https://render.guildwars2.com/file/CA0D081DBD97A356D2C1BE5A6710587EBD0E3911/1013010.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1013008": {
       "name": "Burst of Strength",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_91F9252B1F3C71C934B75502B8DD070A064115D8_1013008.png",
+      "icon": "https://render.guildwars2.com/file/91F9252B1F3C71C934B75502B8DD070A064115D8/1013008.png",
       "traitProc": false,
       "gearProc": false
     },
     "s961413": {
       "name": "Legendary Demon Stance",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1A1407F7D34E5ED41B59A25F39EBF728CC926423_961413.png",
+      "icon": "https://render.guildwars2.com/file/1A1407F7D34E5ED41B59A25F39EBF728CC926423/961413.png",
       "traitProc": false,
       "gearProc": false
     },
     "s220686": {
       "name": "Doom",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_6CE4D1D6E5392C4CC8BACA595E3393EBF208BEED_220686.png",
+      "icon": "https://render.guildwars2.com/file/6CE4D1D6E5392C4CC8BACA595E3393EBF208BEED/220686.png",
       "traitProc": false,
       "gearProc": false
     },
     "s220687": {
       "name": "Ring of Earth (Superior Sigil of Geomancy)",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B79B430645DDF54E6792909A52F5CA40A4911407_220687.png",
+      "icon": "https://render.guildwars2.com/file/B79B430645DDF54E6792909A52F5CA40A4911407/220687.png",
       "traitProc": false,
       "gearProc": false
     },
     "s961453": {
       "name": "Embrace the Darkness",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_13B6D13EF593CF54DBB204CF6425FDAFC0D723C7_961453.png",
+      "icon": "https://render.guildwars2.com/file/13B6D13EF593CF54DBB204CF6425FDAFC0D723C7/961453.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2261512": {
       "name": "Invoke Torment",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_414A9704F7C62C49DB2604DACDAFABDE7A400499_2261512.png",
+      "icon": "https://render.guildwars2.com/file/414A9704F7C62C49DB2604DACDAFABDE7A400499/2261512.png",
       "traitProc": false,
       "gearProc": false
     },
     "s9999": {
       "name": "Weapon Swap",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_c_ce_Weapon_Swap_Button.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s961477": {
-      "name": "Searing Fissure",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_3FAB9EB7587857745278027D29154ABC015710A6_961477.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s961470": {
-      "name": "Echoing Eruption",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_EBC404DE4ACFF17BDB0FF7BC9BF592641BA64046_961470.png",
+      "icon": "https://wiki.guildwars2.com/images/c/ce/Weapon_Swap_Button.png",
       "traitProc": false,
       "gearProc": false
     },
     "s961465": {
       "name": "Misery Swipe",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0418D8F15F0DF2594023CFBCE61A0A1126BA92C5_961465.png",
+      "icon": "https://render.guildwars2.com/file/0418D8F15F0DF2594023CFBCE61A0A1126BA92C5/961465.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s961477": {
+      "name": "Searing Fissure",
+      "icon": "https://render.guildwars2.com/file/3FAB9EB7587857745278027D29154ABC015710A6/961477.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s961470": {
+      "name": "Echoing Eruption",
+      "icon": "https://render.guildwars2.com/file/EBC404DE4ACFF17BDB0FF7BC9BF592641BA64046/961470.png",
       "traitProc": false,
       "gearProc": false
     },
     "s961478": {
       "name": "Temporal Rift",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_BECD56D7BA6A9175F804305A4B4EB369079AEB1F_961478.png",
+      "icon": "https://render.guildwars2.com/file/BECD56D7BA6A9175F804305A4B4EB369079AEB1F/961478.png",
       "traitProc": false,
       "gearProc": false
     },
     "s961460": {
       "name": "Anguish Swipe",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_493214BAC8430E04E2327EDEFDD3EB323A5A3913_961460.png",
+      "icon": "https://render.guildwars2.com/file/493214BAC8430E04E2327EDEFDD3EB323A5A3913/961460.png",
       "traitProc": false,
       "gearProc": false
     },
     "s961459": {
       "name": "Manifest Toxin",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_92803ED295CE684CF8235941E6A6AC1610F0F00F_961459.png",
+      "icon": "https://render.guildwars2.com/file/92803ED295CE684CF8235941E6A6AC1610F0F00F/961459.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1058605": {
       "name": "Legendary Dragon Stance",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_27B5D1D4127A2EE73866E54F5A43E9102618B90B_1058605.png",
+      "icon": "https://render.guildwars2.com/file/27B5D1D4127A2EE73866E54F5A43E9102618B90B/1058605.png",
       "traitProc": false,
       "gearProc": false
     },
     "s961440": {
       "name": "Resist the Darkness",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_330609F64410624EEE5B24FD7E46CC23F70B7D0E_961440.png",
+      "icon": "https://render.guildwars2.com/file/330609F64410624EEE5B24FD7E46CC23F70B7D0E/961440.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1013012": {
       "name": "Facet of Elements",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C1EC3E559DFB120A41FD3750DABD616BBA9172F9_1013012.png",
+      "icon": "https://render.guildwars2.com/file/C1EC3E559DFB120A41FD3750DABD616BBA9172F9/1013012.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1013013": {
       "name": "Facet of Strength",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_26296CDACD6C4E4A785F305D47523029786B79B9_1013013.png",
+      "icon": "https://render.guildwars2.com/file/26296CDACD6C4E4A785F305D47523029786B79B9/1013013.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770599": {
       "name": "Spiritcrush",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_AF0F3CECA42ABDE06707040ECDD994F8FB2B5F21_1770599.png",
+      "icon": "https://render.guildwars2.com/file/AF0F3CECA42ABDE06707040ECDD994F8FB2B5F21/1770599.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770597": {
       "name": "Bloodbane Path",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_07F358B1429B2535C2C83454F235A99E0902A50E_1770597.png",
+      "icon": "https://render.guildwars2.com/file/07F358B1429B2535C2C83454F235A99E0902A50E/1770597.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770600": {
       "name": "Scorchrazor",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_20C1136E80C36692C3434E0B52A36645B131FACD_1770600.png",
+      "icon": "https://render.guildwars2.com/file/20C1136E80C36692C3434E0B52A36645B131FACD/1770600.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012986": {
       "name": "Facet of Chaos",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_E5F7EC66C065EAB56631BA0CD1CF6F4D03B89270_1012986.png",
+      "icon": "https://render.guildwars2.com/file/E5F7EC66C065EAB56631BA0CD1CF6F4D03B89270/1012986.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770596": {
       "name": "Shattershot",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_232D91913C60F230422E410CB6C8BD56E93751C4_1770596.png",
+      "icon": "https://render.guildwars2.com/file/232D91913C60F230422E410CB6C8BD56E93751C4/1770596.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1058606": {
       "name": "Facet of Nature",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_590F7657AB11171A35304E5DDA6FDA5B2EC70350_1058606.png",
+      "icon": "https://render.guildwars2.com/file/590F7657AB11171A35304E5DDA6FDA5B2EC70350/1058606.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012985": {
       "name": "Chaotic Release",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_055C20EB05B2EA1561E1CF2F297277EC6F07FA75_1012985.png",
+      "icon": "https://render.guildwars2.com/file/055C20EB05B2EA1561E1CF2F297277EC6F07FA75/1012985.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1058607": {
       "name": "True Nature - Dragon",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B8D4BCE521B2ADED5E2F7CBC0A676C4262E9C714_1058607.png",
+      "icon": "https://render.guildwars2.com/file/B8D4BCE521B2ADED5E2F7CBC0A676C4262E9C714/1058607.png",
       "traitProc": false,
       "gearProc": false
     }

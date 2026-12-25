@@ -1336,145 +1336,145 @@
   "skillMap": {
     "s1012926": {
       "name": "Nightfall",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_586F0469807BB7CB7942F098CC24331D0FF3CA4E_1012926.png",
+      "icon": "https://render.guildwars2.com/file/586F0469807BB7CB7942F098CC24331D0FF3CA4E/1012926.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2479395": {
       "name": "Elixir of Anguish",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_DF014624472FAC17D6201AAF0591E0FB45B5DDE0_2479395.png",
+      "icon": "https://render.guildwars2.com/file/DF014624472FAC17D6201AAF0591E0FB45B5DDE0/2479395.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3375220": {
       "name": "Relic of the Claw",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_19B5DB56E495C70754A8BE3621CADC0FD7402845_3375220.png",
+      "icon": "https://render.guildwars2.com/file/19B5DB56E495C70754A8BE3621CADC0FD7402845/3375220.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2479394": {
       "name": "Elixir of Ambition",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_29ABACF1A407D95BD9D1A232F51C6E0003413010_2479394.png",
+      "icon": "https://render.guildwars2.com/file/29ABACF1A407D95BD9D1A232F51C6E0003413010/2479394.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103570": {
       "name": "Well of Suffering",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_44002EEFB097C4D23F5B0DF3004F90171D022EA8_103570.png",
+      "icon": "https://render.guildwars2.com/file/44002EEFB097C4D23F5B0DF3004F90171D022EA8/103570.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2479400": {
       "name": "Harbinger Shroud",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C9CA706909A104A509F594AADA150D680AA948BC_2479400.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s2479393": {
-      "name": "Dark Barrage",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_3EBE1078EC053BA76F057D2F0758692F0C0D6CD3_2479393.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s2479392": {
-      "name": "Devouring Cut",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_F4A01998B419F5A3B2EA7010107ED64AAE119369_2479392.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s2479406": {
-      "name": "Voracious Arc",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_E338A042D7F5EDB705F5A5E033F330D3C25774C5_2479406.png",
+      "icon": "https://render.guildwars2.com/file/C9CA706909A104A509F594AADA150D680AA948BC/2479400.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2479402": {
       "name": "Tainted Bolts",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_03AB6A0BA611767DA8A30A0D0E68CE580760EA34_2479402.png",
+      "icon": "https://render.guildwars2.com/file/03AB6A0BA611767DA8A30A0D0E68CE580760EA34/2479402.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s2479393": {
+      "name": "Dark Barrage",
+      "icon": "https://render.guildwars2.com/file/3EBE1078EC053BA76F057D2F0758692F0C0D6CD3/2479393.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s2479392": {
+      "name": "Devouring Cut",
+      "icon": "https://render.guildwars2.com/file/F4A01998B419F5A3B2EA7010107ED64AAE119369/2479392.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s2479406": {
+      "name": "Voracious Arc",
+      "icon": "https://render.guildwars2.com/file/E338A042D7F5EDB705F5A5E033F330D3C25774C5/2479406.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2479405": {
       "name": "Vital Draw",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_71A90FD69C7E5F319B1E26F1A72CC7D65E93A84A_2479405.png",
+      "icon": "https://render.guildwars2.com/file/71A90FD69C7E5F319B1E26F1A72CC7D65E93A84A/2479405.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2479401": {
       "name": "Exit Harbinger Shroud",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_99465D6C7322FCB7B06AC7729F2A91BB243A09E4_2479401.png",
+      "icon": "https://render.guildwars2.com/file/99465D6C7322FCB7B06AC7729F2A91BB243A09E4/2479401.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012924": {
       "name": "Gravedigger",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A818623898AEE40827F139A945EFAB385913559F_1012924.png",
+      "icon": "https://render.guildwars2.com/file/A818623898AEE40827F139A945EFAB385913559F/1012924.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2479399": {
       "name": "Elixir of Risk",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0022CA7F9E786F947BB0B06B42292C5851B27DD5_2479399.png",
+      "icon": "https://render.guildwars2.com/file/0022CA7F9E786F947BB0B06B42292C5851B27DD5/2479399.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012925": {
       "name": "Death Spiral",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_5CE4CE5573EEF5054F016F13D3E1F850F2A1DB0C_1012925.png",
+      "icon": "https://render.guildwars2.com/file/5CE4CE5573EEF5054F016F13D3E1F850F2A1DB0C/1012925.png",
       "traitProc": false,
       "gearProc": false
     },
     "s9999": {
       "name": "Weapon Swap",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_c_ce_Weapon_Swap_Button.png",
+      "icon": "https://wiki.guildwars2.com/images/c/ce/Weapon_Swap_Button.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379166": {
       "name": "Extirpate",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7209CFEA65160A2F0154D015B12167744AD814FC_3379166.png",
+      "icon": "https://render.guildwars2.com/file/7209CFEA65160A2F0154D015B12167744AD814FC/3379166.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379163": {
       "name": "Addle",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_9EC732C1EB4D50F2183C6D05250A0A6D993AA6D0_3379163.png",
+      "icon": "https://render.guildwars2.com/file/9EC732C1EB4D50F2183C6D05250A0A6D993AA6D0/3379163.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379164": {
       "name": "Isolate",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_CD722D70794A9A690DDBB4DF4638CC59CA06482E_3379164.png",
+      "icon": "https://render.guildwars2.com/file/CD722D70794A9A690DDBB4DF4638CC59CA06482E/3379164.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379162": {
       "name": "Perforate",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A7A8BF413E59C060DA6BBE0DAE460C70DE01264A_3379162.png",
+      "icon": "https://render.guildwars2.com/file/A7A8BF413E59C060DA6BBE0DAE460C70DE01264A/3379162.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2479398": {
       "name": "Elixir of Promise",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_140E800A089A0CE7487E615006C02AAB9A944DA4_2479398.png",
+      "icon": "https://render.guildwars2.com/file/140E800A089A0CE7487E615006C02AAB9A944DA4/2479398.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379165": {
       "name": "Distress",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_08B9D63645B11ACD3404B2F50539EDE8916CEE25_3379165.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1012927": {
-      "name": "Grasping Darkness",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_5B26FDF0B9ACD9B004543B9F3C01AFDEDA540F2A_1012927.png",
+      "icon": "https://render.guildwars2.com/file/08B9D63645B11ACD3404B2F50539EDE8916CEE25/3379165.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379159": {
       "name": "Dark Slash",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_62FAFB94710DF84D160BA0D371B06901A0DF6D06_3379159.png",
+      "icon": "https://render.guildwars2.com/file/62FAFB94710DF84D160BA0D371B06901A0DF6D06/3379159.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1012927": {
+      "name": "Grasping Darkness",
+      "icon": "https://render.guildwars2.com/file/5B26FDF0B9ACD9B004543B9F3C01AFDEDA540F2A/1012927.png",
       "traitProc": false,
       "gearProc": false
     }

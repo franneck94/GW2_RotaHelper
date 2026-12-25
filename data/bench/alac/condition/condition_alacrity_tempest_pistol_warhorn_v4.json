@@ -122,15 +122,15 @@
       ],
       [
         11.476,
-        1029985,
-        3333.0,
+        1012316,
+        0.0,
         1,
         1.0
       ],
       [
         11.476,
-        1012316,
-        0.0,
+        1029985,
+        3333.0,
         1,
         1.0
       ],
@@ -430,15 +430,15 @@
       ],
       [
         35.919,
-        1029985,
-        3316.0,
+        1012316,
+        0.0,
         1,
         1.0
       ],
       [
         35.919,
-        1012316,
-        0.0,
+        1029985,
+        3316.0,
         1,
         1.0
       ],
@@ -745,15 +745,15 @@
       ],
       [
         60.795,
-        1029985,
-        3321.0,
+        1012316,
+        0.0,
         1,
         1.0
       ],
       [
         60.795,
-        1012316,
-        0.0,
+        1029985,
+        3321.0,
         1,
         1.0
       ],
@@ -1469,163 +1469,163 @@
   "skillMap": {
     "s1029988": {
       "name": "Overload Earth",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_975A1DE89BA70721BD0E0F6D601C259066F8D468_1029988.png",
+      "icon": "https://render.guildwars2.com/file/975A1DE89BA70721BD0E0F6D601C259066F8D468/1029988.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1029996": {
       "name": "Sand Squall",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7B047DE80C026DCF420E43DD16D80409E8C679A4_1029996.png",
+      "icon": "https://render.guildwars2.com/file/7B047DE80C026DCF420E43DD16D80409E8C679A4/1029996.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103340": {
       "name": "Signet of Fire",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_78F000A3121FCFF9B56EA62625186F0E06D8A458_103340.png",
+      "icon": "https://render.guildwars2.com/file/78F000A3121FCFF9B56EA62625186F0E06D8A458/103340.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256328": {
       "name": "Shattering Stone",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_387446B9ED09274D20200C2F066BF4311E6D0C93_3256328.png",
+      "icon": "https://render.guildwars2.com/file/387446B9ED09274D20200C2F066BF4311E6D0C93/3256328.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256334": {
       "name": "Boulder Blast",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C0122C48115C5E59D499E101764C94CA6047062F_3256334.png",
+      "icon": "https://render.guildwars2.com/file/C0122C48115C5E59D499E101764C94CA6047062F/3256334.png",
       "traitProc": false,
       "gearProc": false
     },
     "s102820": {
       "name": "Water Attunement",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_737E1B9F7855B9F5D3DE1C990CD42118EF3D1C92_102820.png",
+      "icon": "https://render.guildwars2.com/file/737E1B9F7855B9F5D3DE1C990CD42118EF3D1C92/102820.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256336": {
       "name": "Frozen Fusillade",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_12144A540D981D6AC7010A7A34C1B3EF0A02D7F5_3256336.png",
+      "icon": "https://render.guildwars2.com/file/12144A540D981D6AC7010A7A34C1B3EF0A02D7F5/3256336.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256330": {
       "name": "Frigid Flurry",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_11DB6D78E16F6ACDE1000BF4AEF69ED5A9410BA9_3256330.png",
+      "icon": "https://render.guildwars2.com/file/11DB6D78E16F6ACDE1000BF4AEF69ED5A9410BA9/3256330.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103035": {
       "name": "Fire Attunement",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1C91E9C799469ACC6EAF1ACD4B0AD8ACAB0C69A2_103035.png",
+      "icon": "https://render.guildwars2.com/file/1C91E9C799469ACC6EAF1ACD4B0AD8ACAB0C69A2/103035.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012316": {
       "name": "Sunspot",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1405047ED70DE30F80B1F6304A787B215BB50878_1012316.png",
+      "icon": "https://render.guildwars2.com/file/1405047ED70DE30F80B1F6304A787B215BB50878/1012316.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256335": {
       "name": "Searing Salvo",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7546C0CAE32CD437249FC903BF1AC84122B0EAC4_3256335.png",
+      "icon": "https://render.guildwars2.com/file/7546C0CAE32CD437249FC903BF1AC84122B0EAC4/3256335.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256329": {
       "name": "Raging Ricochet",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7ED653511F5A3F3E6D705FF706265D3370647644_3256329.png",
+      "icon": "https://render.guildwars2.com/file/7ED653511F5A3F3E6D705FF706265D3370647644/3256329.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103352": {
       "name": "Signet of Earth",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_DC27E04D9F9CE5627D953752B5F334C7A304B7F5_103352.png",
+      "icon": "https://render.guildwars2.com/file/DC27E04D9F9CE5627D953752B5F334C7A304B7F5/103352.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1424240": {
       "name": "Firestorm",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_72030C6DDD3A36ACEC0A39FF03299271CB2FE433_1424240.png",
+      "icon": "https://render.guildwars2.com/file/72030C6DDD3A36ACEC0A39FF03299271CB2FE433/1424240.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1029999": {
       "name": "Wildfire",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_9E33D36DB142E4F9C7C21CA9CD06D76B000FE506_1029999.png",
+      "icon": "https://render.guildwars2.com/file/9E33D36DB142E4F9C7C21CA9CD06D76B000FE506/1029999.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256325": {
       "name": "Scorching Shot",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_DA6E9962EC9966CDBBC776F23347D16298AF4ADE_3256325.png",
+      "icon": "https://render.guildwars2.com/file/DA6E9962EC9966CDBBC776F23347D16298AF4ADE/3256325.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1029985": {
       "name": "Overload Fire",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_3A04F5D420A86664A3044B950E145E022A49D8AA_1029985.png",
+      "icon": "https://render.guildwars2.com/file/3A04F5D420A86664A3044B950E145E022A49D8AA/1029985.png",
       "traitProc": false,
       "gearProc": false
     },
     "s867446": {
       "name": "Flame Barrage",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_64A5054179704B60614F90964DE1FB3D39AEC972_867446.png",
+      "icon": "https://render.guildwars2.com/file/64A5054179704B60614F90964DE1FB3D39AEC972/867446.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012313": {
       "name": "Flame Expulsion",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_998095CB1FD2CF0164B8A36BABFDB911DF08DB02_1012313.png",
+      "icon": "https://render.guildwars2.com/file/998095CB1FD2CF0164B8A36BABFDB911DF08DB02/1012313.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103048": {
       "name": "Air Attunement",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_4857F59020DE3B0950B9C91F3D234A1C1932984A_103048.png",
+      "icon": "https://render.guildwars2.com/file/4857F59020DE3B0950B9C91F3D234A1C1932984A/103048.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256331": {
       "name": "Aerial Agility",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_ADD2E4D6D49F22AF2C033058A6FF02BD316BFBC9_3256331.png",
+      "icon": "https://render.guildwars2.com/file/ADD2E4D6D49F22AF2C033058A6FF02BD316BFBC9/3256331.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256327": {
       "name": "Dazing Discharge",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_43FE5D1C5B3D70422F324071037AC844CE9C01F3_3256327.png",
+      "icon": "https://render.guildwars2.com/file/43FE5D1C5B3D70422F324071037AC844CE9C01F3/3256327.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1029995": {
       "name": "Lightning Orb",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_F94EF9AA5A3B073807426D499F6353C91F7BC09F_1029995.png",
+      "icon": "https://render.guildwars2.com/file/F94EF9AA5A3B073807426D499F6353C91F7BC09F/1029995.png",
       "traitProc": false,
       "gearProc": false
     },
     "s102870": {
       "name": "Earth Attunement",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_4B8056D9BD080DC8E74AE6A57B2B383A2D4265C9_102870.png",
+      "icon": "https://render.guildwars2.com/file/4B8056D9BD080DC8E74AE6A57B2B383A2D4265C9/102870.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012304": {
       "name": "Earthen Blast",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_2531DCAFAEAB452C90C4572E1ADCE8236DCF5636_1012304.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1029997": {
-      "name": "Dust Storm",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_210E23C1C2BE30F21C1C98C6FF4B053DFFC9BA1C_1029997.png",
+      "icon": "https://render.guildwars2.com/file/2531DCAFAEAB452C90C4572E1ADCE8236DCF5636/1012304.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256324": {
       "name": "Piercing Pebble",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_4F217D25EBBFC017B4621C966BD26A7C4C6CD81C_3256324.png",
+      "icon": "https://render.guildwars2.com/file/4F217D25EBBFC017B4621C966BD26A7C4C6CD81C/3256324.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1029997": {
+      "name": "Dust Storm",
+      "icon": "https://render.guildwars2.com/file/210E23C1C2BE30F21C1C98C6FF4B053DFFC9BA1C/1029997.png",
       "traitProc": false,
       "gearProc": false
     }

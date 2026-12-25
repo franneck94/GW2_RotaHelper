@@ -738,15 +738,15 @@
       ],
       [
         38.753,
-        961480,
-        560.0,
+        3745069,
+        0.0,
         1,
         1.0
       ],
       [
         38.753,
-        3745069,
-        0.0,
+        961480,
+        560.0,
         1,
         1.0
       ],
@@ -808,15 +808,15 @@
       ],
       [
         42.193,
-        1013003,
-        683.0,
+        1013014,
+        0.0,
         1,
         1.0
       ],
       [
         42.193,
-        1013014,
-        0.0,
+        1013003,
+        683.0,
         1,
         1.0
       ],
@@ -1011,14 +1011,14 @@
       ],
       [
         52.594,
-        1770592,
+        9999,
         0.0,
         1,
         1.0
       ],
       [
         52.594,
-        9999,
+        1770592,
         0.0,
         1,
         1.0
@@ -1179,14 +1179,14 @@
       ],
       [
         63.356,
-        1030005,
+        9999,
         0.0,
         1,
         1.0
       ],
       [
         63.356,
-        9999,
+        1030005,
         0.0,
         1,
         1.0
@@ -1403,13 +1403,6 @@
       ],
       [
         73.835,
-        1770592,
-        0.0,
-        1,
-        1.0
-      ],
-      [
-        73.835,
         9999,
         0.0,
         1,
@@ -1418,6 +1411,13 @@
       [
         73.835,
         220689,
+        0.0,
+        1,
+        1.0
+      ],
+      [
+        73.835,
+        1770592,
         0.0,
         1,
         1.0
@@ -1970,14 +1970,14 @@
       ],
       [
         105.473,
-        1030005,
+        9999,
         0.0,
         1,
         1.0
       ],
       [
         105.473,
-        9999,
+        1030005,
         0.0,
         1,
         1.0
@@ -2169,127 +2169,127 @@
   "skillMap": {
     "s1770605": {
       "name": "Icerazor's Ire",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_F151D74719642E34672C0837BB0C4071B1E3B4A7_1770605.png",
+      "icon": "https://render.guildwars2.com/file/F151D74719642E34672C0837BB0C4071B1E3B4A7/1770605.png",
       "traitProc": false,
       "gearProc": false
     },
     "s9999": {
       "name": "Weapon Swap",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_c_ce_Weapon_Swap_Button.png",
+      "icon": "https://wiki.guildwars2.com/images/c/ce/Weapon_Swap_Button.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1030005": {
       "name": "Legendary Assassin Stance",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_67CDD35F6BC3072E0837715A5E0A90646529BAA2_1030005.png",
+      "icon": "https://render.guildwars2.com/file/67CDD35F6BC3072E0837715A5E0A90646529BAA2/1030005.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770593": {
       "name": "Citadel Bombardment",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A7C2C720C5ABE5AAB00EF0EA0318DA3B38FC981E_1770593.png",
+      "icon": "https://render.guildwars2.com/file/A7C2C720C5ABE5AAB00EF0EA0318DA3B38FC981E/1770593.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1013014": {
       "name": "Impossible Odds",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_D5479F5A43B3A1550EC0F457AA4ED79F93EF9A22_1013014.png",
+      "icon": "https://render.guildwars2.com/file/D5479F5A43B3A1550EC0F457AA4ED79F93EF9A22/1013014.png",
       "traitProc": false,
       "gearProc": false
     },
     "s220676": {
       "name": "Lightning Strike (Minor/Major/Superior Sigil of Air)",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C337CC61DF2F5EE44B7D053EFF33059111024444_220676.png",
+      "icon": "https://render.guildwars2.com/file/C337CC61DF2F5EE44B7D053EFF33059111024444/220676.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1013003": {
       "name": "Chilling Isolation",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_5201D39E6CC216A5A64E17F6E6ECB15708F103EE_1013003.png",
+      "icon": "https://render.guildwars2.com/file/5201D39E6CC216A5A64E17F6E6ECB15708F103EE/1013003.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3745069": {
       "name": "Relic of Shackles",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7946A50DBDC2E45E004AAA801904015C50CC22B3_3745069.png",
+      "icon": "https://render.guildwars2.com/file/7946A50DBDC2E45E004AAA801904015C50CC22B3/3745069.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1876877": {
       "name": "Deathstrike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_030BA607CA9D6A0D0E29F53C201421019263F353_1876877.png",
+      "icon": "https://render.guildwars2.com/file/030BA607CA9D6A0D0E29F53C201421019263F353/1876877.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1030006": {
       "name": "Shackling Wave",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C9AA7D9B9BDE6652194A5963F5C2694C3AE0CEF6_1030006.png",
+      "icon": "https://render.guildwars2.com/file/C9AA7D9B9BDE6652194A5963F5C2694C3AE0CEF6/1030006.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1013000": {
       "name": "Preparation Thrust",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_09B709249BD429435E53DEA0E2E701560F68DD1B_1013000.png",
+      "icon": "https://render.guildwars2.com/file/09B709249BD429435E53DEA0E2E701560F68DD1B/1013000.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1013001": {
       "name": "Brutal Blade",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A3E65AA00621DE0915C6607BB6E9084D0B480CCC_1013001.png",
+      "icon": "https://render.guildwars2.com/file/A3E65AA00621DE0915C6607BB6E9084D0B480CCC/1013001.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1013002": {
       "name": "Rift Slash",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_91913B6196F06B95EBC71FC3EE9B41004B1EDF09_1013002.png",
+      "icon": "https://render.guildwars2.com/file/91913B6196F06B95EBC71FC3EE9B41004B1EDF09/1013002.png",
       "traitProc": false,
       "gearProc": false
     },
     "s220689": {
       "name": "Frost Burst (Superior Sigil of Hydromancy)",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B5F3E2021863079919299707290698504B5C7E90_220689.png",
+      "icon": "https://render.guildwars2.com/file/B5F3E2021863079919299707290698504B5C7E90/220689.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770592": {
       "name": "Legendary Renegade Stance",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_6B3205EF5ED0802DB74BBF7F0CAE04FAA2089B74_1770592.png",
+      "icon": "https://render.guildwars2.com/file/6B3205EF5ED0802DB74BBF7F0CAE04FAA2089B74/1770592.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1030007": {
       "name": "Relinquish Power",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_211A1045B4A90B8005652E35BF5BD6270CB239CC_1030007.png",
+      "icon": "https://render.guildwars2.com/file/211A1045B4A90B8005652E35BF5BD6270CB239CC/1030007.png",
       "traitProc": false,
       "gearProc": false
     },
     "s961476": {
       "name": "Coalescence of Ruin",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_48731D970B1F37F42A091E3028F86E37D6E90421_961476.png",
+      "icon": "https://render.guildwars2.com/file/48731D970B1F37F42A091E3028F86E37D6E90421/961476.png",
       "traitProc": false,
       "gearProc": false
     },
     "s961480": {
       "name": "Hammer Bolt",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C6A83F71A055385DEA0A20DE4DD99FED07D2CD6D_961480.png",
+      "icon": "https://render.guildwars2.com/file/C6A83F71A055385DEA0A20DE4DD99FED07D2CD6D/961480.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770595": {
       "name": "Orders from Above",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C930ACAF03D97B6047DC0A0110CA1DCEE3BD715A_1770595.png",
+      "icon": "https://render.guildwars2.com/file/C930ACAF03D97B6047DC0A0110CA1DCEE3BD715A/1770595.png",
       "traitProc": false,
       "gearProc": false
     },
     "s961474": {
       "name": "Drop the Hammer",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_79B637C1950F37239C3D3ED91F0B665CAA4D1728_961474.png",
+      "icon": "https://render.guildwars2.com/file/79B637C1950F37239C3D3ED91F0B665CAA4D1728/961474.png",
       "traitProc": false,
       "gearProc": false
     },
     "s961469": {
       "name": "Field of the Mists",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_06CBE0372AFC3AA3077DF9E57093724149EF54BA_961469.png",
+      "icon": "https://render.guildwars2.com/file/06CBE0372AFC3AA3077DF9E57093724149EF54BA/961469.png",
       "traitProc": false,
       "gearProc": false
     }

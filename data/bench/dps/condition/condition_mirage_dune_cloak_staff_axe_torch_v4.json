@@ -101,14 +101,14 @@
       ],
       [
         4.361,
-        103732,
+        1770144,
         0.0,
         1,
         1.0
       ],
       [
         4.361,
-        1770144,
+        103732,
         0.0,
         1,
         1.0
@@ -185,14 +185,14 @@
       ],
       [
         8.6,
-        103284,
+        1770144,
         0.0,
         1,
         1.0
       ],
       [
         8.6,
-        1770144,
+        103284,
         0.0,
         1,
         1.0
@@ -248,14 +248,14 @@
       ],
       [
         12.162,
-        103732,
+        1770144,
         0.0,
         1,
         1.0
       ],
       [
         12.162,
-        1770144,
+        103732,
         0.0,
         1,
         1.0
@@ -278,6 +278,13 @@
         12.921,
         103746,
         841.0,
+        1,
+        1.0
+      ],
+      [
+        13.118,
+        103765,
+        0.0,
         1,
         1.0
       ],
@@ -528,14 +535,14 @@
       ],
       [
         29.603,
-        103769,
+        1770144,
         0.0,
         1,
         1.0
       ],
       [
         29.603,
-        1770144,
+        103769,
         0.0,
         1,
         1.0
@@ -675,14 +682,14 @@
       ],
       [
         37.319,
-        103732,
+        1770144,
         0.0,
         1,
         1.0
       ],
       [
         37.319,
-        1770144,
+        103732,
         0.0,
         1,
         1.0
@@ -705,6 +712,13 @@
         38.077,
         103746,
         803.0,
+        1,
+        1.0
+      ],
+      [
+        38.242,
+        103765,
+        0.0,
         1,
         1.0
       ],
@@ -948,14 +962,14 @@
       ],
       [
         54.599,
-        103732,
+        1770144,
         0.0,
         1,
         1.0
       ],
       [
         54.599,
-        1770144,
+        103732,
         0.0,
         1,
         1.0
@@ -1032,14 +1046,14 @@
       ],
       [
         59.276,
-        103769,
+        1770144,
         0.0,
         1,
         1.0
       ],
       [
         59.276,
-        1770144,
+        103769,
         0.0,
         1,
         1.0
@@ -1129,6 +1143,13 @@
         1.0
       ],
       [
+        63.236,
+        103765,
+        0.0,
+        1,
+        1.0
+      ],
+      [
         63.754,
         1770144,
         0.0,
@@ -1193,14 +1214,14 @@
       ],
       [
         67.639,
-        103732,
+        1770144,
         0.0,
         1,
         1.0
       ],
       [
         67.639,
-        1770144,
+        103732,
         0.0,
         1,
         1.0
@@ -1249,15 +1270,15 @@
       ],
       [
         71.518,
-        103100,
-        638.0,
+        3122365,
+        0.0,
         1,
         1.0
       ],
       [
         71.518,
-        3122365,
-        0.0,
+        103100,
+        638.0,
         1,
         1.0
       ],
@@ -1312,14 +1333,14 @@
       ],
       [
         75.754,
-        103732,
+        1770144,
         0.0,
         1,
         1.0
       ],
       [
         75.754,
-        1770144,
+        103732,
         0.0,
         1,
         1.0
@@ -1473,14 +1494,14 @@
       ],
       [
         84.517,
-        103732,
+        1770144,
         0.0,
         1,
         1.0
       ],
       [
         84.517,
-        1770144,
+        103732,
         0.0,
         1,
         1.0
@@ -1536,14 +1557,14 @@
       ],
       [
         87.559,
-        103769,
+        1770144,
         0.0,
         1,
         1.0
       ],
       [
         87.559,
-        1770144,
+        103769,
         0.0,
         1,
         1.0
@@ -1566,6 +1587,13 @@
         88.319,
         103746,
         839.0,
+        1,
+        1.0
+      ],
+      [
+        88.48,
+        103765,
+        0.0,
         1,
         1.0
       ],
@@ -1686,121 +1714,127 @@
   "skillMap": {
     "s103156": {
       "name": "Chaos Storm",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B741282BD5EE93C9FC43AE417878953D50BB3974_103156.png",
+      "icon": "https://render.guildwars2.com/file/B741282BD5EE93C9FC43AE417878953D50BB3974/103156.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770505": {
       "name": "Jaunt",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_D2B615F6B574667BF4CA9C4703CB52ECFFFE2192_1770505.png",
+      "icon": "https://render.guildwars2.com/file/D2B615F6B574667BF4CA9C4703CB52ECFFFE2192/1770505.png",
       "traitProc": false,
       "gearProc": false
     },
     "s9999": {
       "name": "Weapon Swap",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_c_ce_Weapon_Swap_Button.png",
+      "icon": "https://wiki.guildwars2.com/images/c/ce/Weapon_Swap_Button.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770513": {
       "name": "Imaginary Axes",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_38ED6AA595AEF00C0F704D0565DB7DD24B623850_1770513.png",
+      "icon": "https://render.guildwars2.com/file/38ED6AA595AEF00C0F704D0565DB7DD24B623850/1770513.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770503": {
       "name": "Lingering Thoughts",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A49921EC7A0C62617006BAF11F76B103C26A120C_1770503.png",
+      "icon": "https://render.guildwars2.com/file/A49921EC7A0C62617006BAF11F76B103C26A120C/1770503.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103731": {
       "name": "Cry of Frustration",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B8E57C1F08727AF8C39066160B93D175B6A3B9BA_103731.png",
+      "icon": "https://render.guildwars2.com/file/B8E57C1F08727AF8C39066160B93D175B6A3B9BA/103731.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770144": {
       "name": "Mirage Cloak",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_67FA6042C903766148F46373C47B037609C4D525_1770144.png",
+      "icon": "https://render.guildwars2.com/file/67FA6042C903766148F46373C47B037609C4D525/1770144.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103769": {
       "name": "Diversion",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0BD64508BF40EFFF3299DFA3D1A63BF2F941A4C9_103769.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103730": {
-      "name": "Phantasmal Mage",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_F05D9460F100725E43FD95072F497D28E16BF103_103730.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103732": {
-      "name": "Mind Wrack",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_52619C5D4F9A61C8F37A0705AE36602F19E164C2_103732.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1770514": {
-      "name": "Crystal Sands",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0EDDF8213428A8302871089E560443AEEBA0246D_1770514.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3122365": {
-      "name": "Relic of Peitha (Blade)",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_949A6A4179F514FCDEF3AC3D9C292B38D5E0047D_3122365.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s699528": {
-      "name": "Signet of the Ether",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_EE5271572B2B10FBCE95097ECD54775832E8B9EF_699528.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103284": {
-      "name": "Distortion",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_D0969802A76808ACD65A56A6D54F2A40E355F7C3_103284.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1770504": {
-      "name": "Axes of Symmetry",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_516ED87B7FC703AC09DE924218CDB53D2FFF39C9_1770504.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103746": {
-      "name": "Phantasmal Warlock",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_095CB8FCE947F9D538CAD84839B475F2EEAC4A0C_103746.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1770510": {
-      "name": "Chaos Vortex",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0E2D7DB6FB4C0A9F681759099DE5D794A04914BF_1770510.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103775": {
-      "name": "Phase Retreat",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_56B7F719F90C04523796611A75BF960E539EB79A_103775.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103100": {
-      "name": "Winds of Chaos",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0C9C043BFFC0773E390D19462444ABEB02FD4C01_103100.png",
+      "icon": "https://render.guildwars2.com/file/0BD64508BF40EFFF3299DFA3D1A63BF2F941A4C9/103769.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103282": {
       "name": "The Prestige",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_44F1C4034CB441FC110A00D551DE33ED5F95A704_103282.png",
+      "icon": "https://render.guildwars2.com/file/44F1C4034CB441FC110A00D551DE33ED5F95A704/103282.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103730": {
+      "name": "Phantasmal Mage",
+      "icon": "https://render.guildwars2.com/file/F05D9460F100725E43FD95072F497D28E16BF103/103730.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103732": {
+      "name": "Mind Wrack",
+      "icon": "https://render.guildwars2.com/file/52619C5D4F9A61C8F37A0705AE36602F19E164C2/103732.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1770514": {
+      "name": "Crystal Sands",
+      "icon": "https://render.guildwars2.com/file/0EDDF8213428A8302871089E560443AEEBA0246D/1770514.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3122365": {
+      "name": "Relic of Peitha (Blade)",
+      "icon": "https://render.guildwars2.com/file/949A6A4179F514FCDEF3AC3D9C292B38D5E0047D/3122365.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s699528": {
+      "name": "Signet of the Ether",
+      "icon": "https://render.guildwars2.com/file/EE5271572B2B10FBCE95097ECD54775832E8B9EF/699528.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103284": {
+      "name": "Distortion",
+      "icon": "https://render.guildwars2.com/file/D0969802A76808ACD65A56A6D54F2A40E355F7C3/103284.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1770504": {
+      "name": "Axes of Symmetry",
+      "icon": "https://render.guildwars2.com/file/516ED87B7FC703AC09DE924218CDB53D2FFF39C9/1770504.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103100": {
+      "name": "Winds of Chaos",
+      "icon": "https://render.guildwars2.com/file/0C9C043BFFC0773E390D19462444ABEB02FD4C01/103100.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103746": {
+      "name": "Phantasmal Warlock",
+      "icon": "https://render.guildwars2.com/file/095CB8FCE947F9D538CAD84839B475F2EEAC4A0C/103746.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103765": {
+      "name": "Chaos Armor",
+      "icon": "https://render.guildwars2.com/file/043B48A4DAF74DF16D48BA5F36E298D16CF471B6/103765.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1770510": {
+      "name": "Chaos Vortex",
+      "icon": "https://render.guildwars2.com/file/0E2D7DB6FB4C0A9F681759099DE5D794A04914BF/1770510.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103775": {
+      "name": "Phase Retreat",
+      "icon": "https://render.guildwars2.com/file/56B7F719F90C04523796611A75BF960E539EB79A/103775.png",
       "traitProc": false,
       "gearProc": false
     }

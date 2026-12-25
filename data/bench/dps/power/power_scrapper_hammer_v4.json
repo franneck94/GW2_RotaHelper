@@ -1952,145 +1952,145 @@
   "skillMap": {
     "s1058593": {
       "name": "Thunderclap",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_21C770525B9B9BEDB7BBFF24055E1138C333FC00_1058593.png",
+      "icon": "https://render.guildwars2.com/file/21C770525B9B9BEDB7BBFF24055E1138C333FC00/1058593.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1058590": {
       "name": "Electro-whirl",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B36C6EBE3577BAA5773857EDE33895C5C6663EEC_1058590.png",
+      "icon": "https://render.guildwars2.com/file/B36C6EBE3577BAA5773857EDE33895C5C6663EEC/1058590.png",
       "traitProc": false,
       "gearProc": false
     },
     "s102902": {
       "name": "Detonate (Throw Mine / Mine Field)",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_D97BF56EBB6D074BFEFC11E103D6D1F2360C6A17_102902.png",
+      "icon": "https://render.guildwars2.com/file/D97BF56EBB6D074BFEFC11E103D6D1F2360C6A17/102902.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103396": {
       "name": "Grenade Kit",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C2A603094B5709BE213D391AFD4D33293C19EA38_103396.png",
+      "icon": "https://render.guildwars2.com/file/C2A603094B5709BE213D391AFD4D33293C19EA38/103396.png",
       "traitProc": false,
       "gearProc": false
     },
     "s9999": {
       "name": "Weapon Swap",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_c_ce_Weapon_Swap_Button.png",
+      "icon": "https://wiki.guildwars2.com/images/c/ce/Weapon_Swap_Button.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3629397": {
       "name": "Bloodstone Fervor",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A7327A7EDB4705EA05261110526D72AFEAF7DAB4_3629397.png",
+      "icon": "https://render.guildwars2.com/file/A7327A7EDB4705EA05261110526D72AFEAF7DAB4/3629397.png",
       "traitProc": false,
       "gearProc": false
     },
     "s102830": {
       "name": "Shrapnel Grenade",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_467E6BF83D152F95BC5D0B3573F4D2D71F5A4BFA_102830.png",
+      "icon": "https://render.guildwars2.com/file/467E6BF83D152F95BC5D0B3573F4D2D71F5A4BFA/102830.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103103": {
       "name": "Freeze Grenade",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_D95F525D4F2898CDE205CCACE09FD35FEA78B6DD_103103.png",
+      "icon": "https://render.guildwars2.com/file/D95F525D4F2898CDE205CCACE09FD35FEA78B6DD/103103.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103172": {
       "name": "Poison Grenade",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_D7236B1D9176DBEEA8C4570AE04965E902B14502_103172.png",
+      "icon": "https://render.guildwars2.com/file/D7236B1D9176DBEEA8C4570AE04965E902B14502/103172.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2175057": {
       "name": "Function Gyro",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_42BCB9C83B05D048C0E0BA1804F13D6FAC180DCD_2175057.png",
+      "icon": "https://render.guildwars2.com/file/42BCB9C83B05D048C0E0BA1804F13D6FAC180DCD/2175057.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103294": {
       "name": "Grenade Barrage",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_5B2AB667667749BC1BC7AEFD27362E3E0E0F2FE6_103294.png",
+      "icon": "https://render.guildwars2.com/file/5B2AB667667749BC1BC7AEFD27362E3E0E0F2FE6/103294.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103177": {
       "name": "Throw Mine",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0F0F28210568DB66F8539D684314FC55D8C1022C_103177.png",
+      "icon": "https://render.guildwars2.com/file/0F0F28210568DB66F8539D684314FC55D8C1022C/103177.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1128586": {
       "name": "Positive Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_03AFAF0818322FBFBA7D0A03A313B7C1F9B224C2_1128586.png",
+      "icon": "https://render.guildwars2.com/file/03AFAF0818322FBFBA7D0A03A313B7C1F9B224C2/1128586.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1128585": {
       "name": "Negative Bash",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_99F8097EDF3414100FDC21697C0A30BB31B6A605_1128585.png",
+      "icon": "https://render.guildwars2.com/file/99F8097EDF3414100FDC21697C0A30BB31B6A605/1128585.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1058589": {
       "name": "Equalizing Blow",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7D9690A6720204571801256DC30BF6B4BFEDE524_1058589.png",
+      "icon": "https://render.guildwars2.com/file/7D9690A6720204571801256DC30BF6B4BFEDE524/1058589.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103399": {
       "name": "Bomb Kit",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B06C59BBB1EC416859E04E7C9859BE020C4B3E17_103399.png",
+      "icon": "https://render.guildwars2.com/file/B06C59BBB1EC416859E04E7C9859BE020C4B3E17/103399.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103404": {
       "name": "Fire Bomb",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_95DF02395BB2C2EFD4D7BA5BE3ECC512E875EFEE_103404.png",
+      "icon": "https://render.guildwars2.com/file/95DF02395BB2C2EFD4D7BA5BE3ECC512E875EFEE/103404.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103443": {
       "name": "Elite Mortar Kit",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0EC010DE95064B13B756C11F94CB040DFACD627B_103443.png",
+      "icon": "https://render.guildwars2.com/file/0EC010DE95064B13B756C11F94CB040DFACD627B/103443.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012856": {
       "name": "Poison Gas Shell",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_4396640C93D17832A63EF994CB0FE1F023630090_1012856.png",
+      "icon": "https://render.guildwars2.com/file/4396640C93D17832A63EF994CB0FE1F023630090/1012856.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103403": {
       "name": "Galvanic Bomb",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_E406DB5F73E8AE312E0E04650FDAF0CCFCFC28FF_103403.png",
+      "icon": "https://render.guildwars2.com/file/E406DB5F73E8AE312E0E04650FDAF0CCFCFC28FF/103403.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1128587": {
       "name": "Medic Gyro",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_EE3F42039E92ACA301CC5090D3DDA974F5D8FFCF_1128587.png",
+      "icon": "https://render.guildwars2.com/file/EE3F42039E92ACA301CC5090D3DDA974F5D8FFCF/1128587.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103400": {
       "name": "Big Ol' Bomb",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_9ADBE10F0E4F7D75DC0BF54EBD5B360BE1AB9D09_103400.png",
+      "icon": "https://render.guildwars2.com/file/9ADBE10F0E4F7D75DC0BF54EBD5B360BE1AB9D09/103400.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103176": {
       "name": "Magnetic Bomb",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B70B5426F0B2F4924E08198069789121426F9517_103176.png",
+      "icon": "https://render.guildwars2.com/file/B70B5426F0B2F4924E08198069789121426F9517/103176.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103412": {
       "name": "Mine Field",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_6AB7A3B167C393C8C19AE5F2ABEF79473234B6C2_103412.png",
+      "icon": "https://render.guildwars2.com/file/6AB7A3B167C393C8C19AE5F2ABEF79473234B6C2/103412.png",
       "traitProc": false,
       "gearProc": false
     }

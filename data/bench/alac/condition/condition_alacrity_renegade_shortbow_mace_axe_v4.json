@@ -213,13 +213,6 @@
       ],
       [
         12.357,
-        1770592,
-        0.0,
-        1,
-        1.0
-      ],
-      [
-        12.357,
         220686,
         0.0,
         1,
@@ -228,6 +221,13 @@
       [
         12.357,
         961440,
+        0.0,
+        1,
+        1.0
+      ],
+      [
+        12.357,
+        1770592,
         0.0,
         1,
         1.0
@@ -598,14 +598,14 @@
       ],
       [
         34.072,
-        1770592,
+        220686,
         0.0,
         1,
         1.0
       ],
       [
         34.072,
-        220686,
+        1770592,
         0.0,
         1,
         1.0
@@ -941,13 +941,6 @@
       ],
       [
         55.712,
-        1770592,
-        0.0,
-        1,
-        1.0
-      ],
-      [
-        55.712,
         220686,
         0.0,
         1,
@@ -956,6 +949,13 @@
       [
         55.712,
         961440,
+        0.0,
+        1,
+        1.0
+      ],
+      [
+        55.712,
+        1770592,
         0.0,
         1,
         1.0
@@ -1298,13 +1298,6 @@
       ],
       [
         77.599,
-        1770592,
-        0.0,
-        1,
-        1.0
-      ],
-      [
-        77.599,
         220686,
         0.0,
         1,
@@ -1313,6 +1306,13 @@
       [
         77.599,
         961440,
+        0.0,
+        1,
+        1.0
+      ],
+      [
+        77.599,
+        1770592,
         0.0,
         1,
         1.0
@@ -1494,15 +1494,15 @@
       ],
       [
         88.468,
-        961477,
-        610.0,
+        2261512,
+        0.0,
         1,
         1.0
       ],
       [
         88.468,
-        2261512,
-        0.0,
+        961477,
+        610.0,
         1,
         1.0
       ],
@@ -1669,13 +1669,6 @@
       ],
       [
         99.193,
-        1770592,
-        0.0,
-        1,
-        1.0
-      ],
-      [
-        99.193,
         220686,
         0.0,
         1,
@@ -1689,6 +1682,13 @@
         1.0
       ],
       [
+        99.193,
+        1770592,
+        0.0,
+        1,
+        1.0
+      ],
+      [
         99.314,
         1770605,
         515.0,
@@ -1697,14 +1697,14 @@
       ],
       [
         99.874,
-        9999,
+        220687,
         0.0,
         1,
         1.0
       ],
       [
         99.874,
-        220687,
+        9999,
         0.0,
         1,
         1.0
@@ -1938,139 +1938,139 @@
   "skillMap": {
     "s961470": {
       "name": "Echoing Eruption",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_EBC404DE4ACFF17BDB0FF7BC9BF592641BA64046_961470.png",
+      "icon": "https://render.guildwars2.com/file/EBC404DE4ACFF17BDB0FF7BC9BF592641BA64046/961470.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770606": {
       "name": "Razorclaw's Rage",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_2449F064B1D3427FF311D3B4C101009C52250A0C_1770606.png",
+      "icon": "https://render.guildwars2.com/file/2449F064B1D3427FF311D3B4C101009C52250A0C/1770606.png",
       "traitProc": false,
       "gearProc": false
     },
     "s961413": {
       "name": "Legendary Demon Stance",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1A1407F7D34E5ED41B59A25F39EBF728CC926423_961413.png",
+      "icon": "https://render.guildwars2.com/file/1A1407F7D34E5ED41B59A25F39EBF728CC926423/961413.png",
       "traitProc": false,
       "gearProc": false
     },
     "s220687": {
       "name": "Ring of Earth (Superior Sigil of Geomancy)",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B79B430645DDF54E6792909A52F5CA40A4911407_220687.png",
+      "icon": "https://render.guildwars2.com/file/B79B430645DDF54E6792909A52F5CA40A4911407/220687.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770595": {
       "name": "Orders from Above",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C930ACAF03D97B6047DC0A0110CA1DCEE3BD715A_1770595.png",
+      "icon": "https://render.guildwars2.com/file/C930ACAF03D97B6047DC0A0110CA1DCEE3BD715A/1770595.png",
       "traitProc": false,
       "gearProc": false
     },
     "s961478": {
       "name": "Temporal Rift",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_BECD56D7BA6A9175F804305A4B4EB369079AEB1F_961478.png",
+      "icon": "https://render.guildwars2.com/file/BECD56D7BA6A9175F804305A4B4EB369079AEB1F/961478.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2261512": {
       "name": "Invoke Torment",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_414A9704F7C62C49DB2604DACDAFABDE7A400499_2261512.png",
+      "icon": "https://render.guildwars2.com/file/414A9704F7C62C49DB2604DACDAFABDE7A400499/2261512.png",
       "traitProc": false,
       "gearProc": false
     },
     "s961477": {
       "name": "Searing Fissure",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_3FAB9EB7587857745278027D29154ABC015710A6_961477.png",
+      "icon": "https://render.guildwars2.com/file/3FAB9EB7587857745278027D29154ABC015710A6/961477.png",
       "traitProc": false,
       "gearProc": false
     },
     "s9999": {
       "name": "Weapon Swap",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_c_ce_Weapon_Swap_Button.png",
+      "icon": "https://wiki.guildwars2.com/images/c/ce/Weapon_Swap_Button.png",
       "traitProc": false,
       "gearProc": false
     },
     "s220686": {
       "name": "Doom",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_6CE4D1D6E5392C4CC8BACA595E3393EBF208BEED_220686.png",
+      "icon": "https://render.guildwars2.com/file/6CE4D1D6E5392C4CC8BACA595E3393EBF208BEED/220686.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770597": {
       "name": "Bloodbane Path",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_07F358B1429B2535C2C83454F235A99E0902A50E_1770597.png",
+      "icon": "https://render.guildwars2.com/file/07F358B1429B2535C2C83454F235A99E0902A50E/1770597.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770596": {
       "name": "Shattershot",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_232D91913C60F230422E410CB6C8BD56E93751C4_1770596.png",
+      "icon": "https://render.guildwars2.com/file/232D91913C60F230422E410CB6C8BD56E93751C4/1770596.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770599": {
       "name": "Spiritcrush",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_AF0F3CECA42ABDE06707040ECDD994F8FB2B5F21_1770599.png",
+      "icon": "https://render.guildwars2.com/file/AF0F3CECA42ABDE06707040ECDD994F8FB2B5F21/1770599.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770598": {
       "name": "Sevenshot",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_9F93AB3310F46308219A25AE985AE252336843F2_1770598.png",
+      "icon": "https://render.guildwars2.com/file/9F93AB3310F46308219A25AE985AE252336843F2/1770598.png",
       "traitProc": false,
       "gearProc": false
     },
     "s961440": {
       "name": "Resist the Darkness",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_330609F64410624EEE5B24FD7E46CC23F70B7D0E_961440.png",
+      "icon": "https://render.guildwars2.com/file/330609F64410624EEE5B24FD7E46CC23F70B7D0E/961440.png",
       "traitProc": false,
       "gearProc": false
     },
     "s961453": {
       "name": "Embrace the Darkness",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_13B6D13EF593CF54DBB204CF6425FDAFC0D723C7_961453.png",
+      "icon": "https://render.guildwars2.com/file/13B6D13EF593CF54DBB204CF6425FDAFC0D723C7/961453.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770592": {
       "name": "Legendary Renegade Stance",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_6B3205EF5ED0802DB74BBF7F0CAE04FAA2089B74_1770592.png",
+      "icon": "https://render.guildwars2.com/file/6B3205EF5ED0802DB74BBF7F0CAE04FAA2089B74/1770592.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770605": {
       "name": "Icerazor's Ire",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_F151D74719642E34672C0837BB0C4071B1E3B4A7_1770605.png",
+      "icon": "https://render.guildwars2.com/file/F151D74719642E34672C0837BB0C4071B1E3B4A7/1770605.png",
       "traitProc": false,
       "gearProc": false
     },
     "s961460": {
       "name": "Anguish Swipe",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_493214BAC8430E04E2327EDEFDD3EB323A5A3913_961460.png",
+      "icon": "https://render.guildwars2.com/file/493214BAC8430E04E2327EDEFDD3EB323A5A3913/961460.png",
       "traitProc": false,
       "gearProc": false
     },
     "s961459": {
       "name": "Manifest Toxin",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_92803ED295CE684CF8235941E6A6AC1610F0F00F_961459.png",
+      "icon": "https://render.guildwars2.com/file/92803ED295CE684CF8235941E6A6AC1610F0F00F/961459.png",
       "traitProc": false,
       "gearProc": false
     },
     "s961465": {
       "name": "Misery Swipe",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0418D8F15F0DF2594023CFBCE61A0A1126BA92C5_961465.png",
+      "icon": "https://render.guildwars2.com/file/0418D8F15F0DF2594023CFBCE61A0A1126BA92C5/961465.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770593": {
       "name": "Citadel Bombardment",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A7C2C720C5ABE5AAB00EF0EA0318DA3B38FC981E_1770593.png",
+      "icon": "https://render.guildwars2.com/file/A7C2C720C5ABE5AAB00EF0EA0318DA3B38FC981E/1770593.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770600": {
       "name": "Scorchrazor",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_20C1136E80C36692C3434E0B52A36645B131FACD_1770600.png",
+      "icon": "https://render.guildwars2.com/file/20C1136E80C36692C3434E0B52A36645B131FACD/1770600.png",
       "traitProc": false,
       "gearProc": false
     }

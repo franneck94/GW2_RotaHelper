@@ -1091,121 +1091,121 @@
   "skillMap": {
     "s1029987": {
       "name": "Overload Air",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_592CC2A120322000BC7234B8522BBE7BAF2F4A57_1029987.png",
+      "icon": "https://render.guildwars2.com/file/592CC2A120322000BC7234B8522BBE7BAF2F4A57/1029987.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3122349": {
       "name": "Relic of Fireworks",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_2999CCF7C94267B2EE3DDA7459050864622927C9_3122349.png",
+      "icon": "https://render.guildwars2.com/file/2999CCF7C94267B2EE3DDA7459050864622927C9/3122349.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103035": {
       "name": "Fire Attunement",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1C91E9C799469ACC6EAF1ACD4B0AD8ACAB0C69A2_103035.png",
+      "icon": "https://render.guildwars2.com/file/1C91E9C799469ACC6EAF1ACD4B0AD8ACAB0C69A2/103035.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1029992": {
       "name": "\"Feel the Burn!\"",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_2963BBB55948D8C0C96CCB96B5100D2999C7DF09_1029992.png",
+      "icon": "https://render.guildwars2.com/file/2963BBB55948D8C0C96CCB96B5100D2999C7DF09/1029992.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103183": {
       "name": "Ring of Fire",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_CD08FDC23B56EBB19C90B909C65D9EE4D9FFF8C8_103183.png",
+      "icon": "https://render.guildwars2.com/file/CD08FDC23B56EBB19C90B909C65D9EE4D9FFF8C8/103183.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103296": {
       "name": "Fire Grab",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_ED2422E6051855A76214FA9F292525C1359F0B59_103296.png",
+      "icon": "https://render.guildwars2.com/file/ED2422E6051855A76214FA9F292525C1359F0B59/103296.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103373": {
       "name": "Burning Speed",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_6D6650C13B0DA019E8EEA0C50E5307C567D7405E_103373.png",
+      "icon": "https://render.guildwars2.com/file/6D6650C13B0DA019E8EEA0C50E5307C567D7405E/103373.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103096": {
       "name": "Drake's Breath",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C87956461091440D784C4038510316AAAD7B63E8_103096.png",
+      "icon": "https://render.guildwars2.com/file/C87956461091440D784C4038510316AAAD7B63E8/103096.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103048": {
       "name": "Air Attunement",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_4857F59020DE3B0950B9C91F3D234A1C1932984A_103048.png",
+      "icon": "https://render.guildwars2.com/file/4857F59020DE3B0950B9C91F3D234A1C1932984A/103048.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103374": {
       "name": "Convergence",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A7F6522CC73138ECBF15A04D62634A2FFFBFD246_103374.png",
+      "icon": "https://render.guildwars2.com/file/A7F6522CC73138ECBF15A04D62634A2FFFBFD246/103374.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103332": {
       "name": "Ride the Lightning",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_23066340DF3C6E4F06A1B105479809E1647FF5D6_103332.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s2029298": {
-      "name": "Transmute Lightning",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_469DCE91CAE2697309EE0BE616B70FBF6D03CC67_2029298.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1424238": {
-      "name": "Lightning Storm",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_D0D5D40C079304DB0FFF10051C79A5629EE60501_1424238.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s102870": {
-      "name": "Earth Attunement",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_4B8056D9BD080DC8E74AE6A57B2B383A2D4265C9_102870.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s102975": {
-      "name": "Earthquake",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_01F24427AF4C18476A657647C39CB2F2374BDA57_102975.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s102976": {
-      "name": "Churning Earth",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_4B3D497E0F070BEE66642AF6293A77B891CEA95C_102976.png",
+      "icon": "https://render.guildwars2.com/file/23066340DF3C6E4F06A1B105479809E1647FF5D6/103332.png",
       "traitProc": false,
       "gearProc": false
     },
     "s102901": {
       "name": "Lightning Whip",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_AD9670FD92547F6254DFA9CC6BF3B49845DF0C07_102901.png",
+      "icon": "https://render.guildwars2.com/file/AD9670FD92547F6254DFA9CC6BF3B49845DF0C07/102901.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s2029298": {
+      "name": "Transmute Lightning",
+      "icon": "https://render.guildwars2.com/file/469DCE91CAE2697309EE0BE616B70FBF6D03CC67/2029298.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1424238": {
+      "name": "Lightning Storm",
+      "icon": "https://render.guildwars2.com/file/D0D5D40C079304DB0FFF10051C79A5629EE60501/1424238.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s102870": {
+      "name": "Earth Attunement",
+      "icon": "https://render.guildwars2.com/file/4B8056D9BD080DC8E74AE6A57B2B383A2D4265C9/102870.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s102975": {
+      "name": "Earthquake",
+      "icon": "https://render.guildwars2.com/file/01F24427AF4C18476A657647C39CB2F2374BDA57/102975.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s102976": {
+      "name": "Churning Earth",
+      "icon": "https://render.guildwars2.com/file/4B3D497E0F070BEE66642AF6293A77B891CEA95C/102976.png",
       "traitProc": false,
       "gearProc": false
     },
     "s867446": {
       "name": "Flame Barrage",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_64A5054179704B60614F90964DE1FB3D39AEC972_867446.png",
+      "icon": "https://render.guildwars2.com/file/64A5054179704B60614F90964DE1FB3D39AEC972/867446.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012316": {
       "name": "Sunspot",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1405047ED70DE30F80B1F6304A787B215BB50878_1012316.png",
+      "icon": "https://render.guildwars2.com/file/1405047ED70DE30F80B1F6304A787B215BB50878/1012316.png",
       "traitProc": false,
       "gearProc": false
     },
     "s534761": {
       "name": "Earthen Rush",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_DA71280E1C50AB7F0901A2CD2597E3ACCC1D6665_534761.png",
+      "icon": "https://render.guildwars2.com/file/DA71280E1C50AB7F0901A2CD2597E3ACCC1D6665/534761.png",
       "traitProc": false,
       "gearProc": false
     }

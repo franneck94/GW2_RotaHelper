@@ -122,15 +122,15 @@
       ],
       [
         7.083,
-        1058620,
-        479.0,
+        1058552,
+        0.0,
         1,
         1.0
       ],
       [
         7.083,
-        1058552,
-        0.0,
+        1058620,
+        479.0,
         1,
         1.0
       ],
@@ -388,15 +388,15 @@
       ],
       [
         23.839,
-        1058620,
-        437.0,
+        1058552,
+        0.0,
         1,
         1.0
       ],
       [
         23.839,
-        1058552,
-        0.0,
+        1058620,
+        437.0,
         1,
         1.0
       ],
@@ -668,15 +668,15 @@
       ],
       [
         41.199,
-        1058620,
-        563.0,
+        1058552,
+        0.0,
         1,
         1.0
       ],
       [
         41.199,
-        1058552,
-        0.0,
+        1058620,
+        563.0,
         1,
         1.0
       ],
@@ -1207,15 +1207,15 @@
       ],
       [
         75.12,
-        1058620,
-        445.0,
+        1058552,
+        0.0,
         1,
         1.0
       ],
       [
         75.12,
-        1058552,
-        0.0,
+        1058620,
+        445.0,
         1,
         1.0
       ],
@@ -1665,79 +1665,79 @@
   "skillMap": {
     "s103073": {
       "name": "Caltrops",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A85F59D91114D0702C3AB54A0AA81EC1CAE66CF5_103073.png",
+      "icon": "https://render.guildwars2.com/file/A85F59D91114D0702C3AB54A0AA81EC1CAE66CF5/103073.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2175070": {
       "name": "Prepare Thousand Needles",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_F0A856B0596935DC9BF4FBCA95069D75264B5570_2175070.png",
+      "icon": "https://render.guildwars2.com/file/F0A856B0596935DC9BF4FBCA95069D75264B5570/2175070.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103513": {
       "name": "Spider Venom",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_39320C2D4AED963861F4540F59AEBB5E05AD2E1C_103513.png",
+      "icon": "https://render.guildwars2.com/file/39320C2D4AED963861F4540F59AEBB5E05AD2E1C/103513.png",
       "traitProc": false,
       "gearProc": false
     },
     "s21": {
       "name": "Dodge",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_archive_b_b2_20150601155307_21Dodge.png",
+      "icon": "https://wiki.guildwars2.com/images/archive/b/b2/20150601155307%21Dodge.png",
       "traitProc": false,
       "gearProc": false
     },
     "s9999": {
       "name": "Weapon Swap",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_c_ce_Weapon_Swap_Button.png",
+      "icon": "https://wiki.guildwars2.com/images/c/ce/Weapon_Swap_Button.png",
       "traitProc": false,
       "gearProc": false
     },
     "s220686": {
       "name": "Doom",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_6CE4D1D6E5392C4CC8BACA595E3393EBF208BEED_220686.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1058552": {
-      "name": "Impaling Lotus",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_E5724D46CEE62333E00CE26905C5FDD5439F6667_1058552.png",
+      "icon": "https://render.guildwars2.com/file/6CE4D1D6E5392C4CC8BACA595E3393EBF208BEED/220686.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103072": {
       "name": "Death Blossom",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_61EB7B59609FF6FBD36523D6E47B04E59D90C27D_103072.png",
+      "icon": "https://render.guildwars2.com/file/61EB7B59609FF6FBD36523D6E47B04E59D90C27D/103072.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1058552": {
+      "name": "Impaling Lotus",
+      "icon": "https://render.guildwars2.com/file/E5724D46CEE62333E00CE26905C5FDD5439F6667/1058552.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2175069": {
       "name": "Thousand Needles",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_2E9B1FD2687F76E4CDF00ADF04B6AB07CE7CD880_2175069.png",
+      "icon": "https://render.guildwars2.com/file/2E9B1FD2687F76E4CDF00ADF04B6AB07CE7CD880/2175069.png",
       "traitProc": false,
       "gearProc": false
     },
     "s104065": {
       "name": "Double Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_3BC8295208902CAB3046C27A6C46A4E1CC6EFAFA_104065.png",
+      "icon": "https://render.guildwars2.com/file/3BC8295208902CAB3046C27A6C46A4E1CC6EFAFA/104065.png",
       "traitProc": false,
       "gearProc": false
     },
     "s104095": {
       "name": "Wild Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_6CA8D360E77E37AE42ACB8610EA0E2744E3BF87B_104095.png",
+      "icon": "https://render.guildwars2.com/file/6CA8D360E77E37AE42ACB8610EA0E2744E3BF87B/104095.png",
       "traitProc": false,
       "gearProc": false
     },
     "s104099": {
       "name": "Lotus Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A7F45F6D0FC06FB3609E7BCBD207D5950E78FAD0_104099.png",
+      "icon": "https://render.guildwars2.com/file/A7F45F6D0FC06FB3609E7BCBD207D5950E78FAD0/104099.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1058620": {
       "name": "Channeled Vigor",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_AA5F2B2C68423A9A2CACFD6DFB74F05228E0A2B2_1058620.png",
+      "icon": "https://render.guildwars2.com/file/AA5F2B2C68423A9A2CACFD6DFB74F05228E0A2B2/1058620.png",
       "traitProc": false,
       "gearProc": false
     }

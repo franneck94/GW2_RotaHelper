@@ -192,15 +192,15 @@
       ],
       [
         13.676,
-        9999,
-        0.0,
+        2491645,
+        2485.0,
         1,
         1.0
       ],
       [
         13.676,
-        2491645,
-        2485.0,
+        9999,
+        0.0,
         1,
         1.0
       ],
@@ -311,15 +311,15 @@
       ],
       [
         23.083,
-        9999,
-        0.0,
+        2491645,
+        2516.0,
         1,
         1.0
       ],
       [
         23.083,
-        2491645,
-        2516.0,
+        9999,
+        0.0,
         1,
         1.0
       ],
@@ -493,15 +493,15 @@
       ],
       [
         38.603,
-        9999,
-        0.0,
+        2491645,
+        2516.0,
         1,
         1.0
       ],
       [
         38.603,
-        2491645,
-        2516.0,
+        9999,
+        0.0,
         1,
         1.0
       ],
@@ -619,15 +619,15 @@
       ],
       [
         47.799,
-        9999,
-        0.0,
+        2491645,
+        2482.0,
         1,
         1.0
       ],
       [
         47.799,
-        2491645,
-        2482.0,
+        9999,
+        0.0,
         1,
         1.0
       ],
@@ -801,15 +801,15 @@
       ],
       [
         63.158,
-        9999,
-        0.0,
+        2491645,
+        2479.0,
         1,
         1.0
       ],
       [
         63.158,
-        2491645,
-        2479.0,
+        9999,
+        0.0,
         1,
         1.0
       ],
@@ -1102,15 +1102,15 @@
       ],
       [
         87.959,
-        9999,
-        0.0,
+        2491645,
+        2477.0,
         1,
         1.0
       ],
       [
         87.959,
-        2491645,
-        2477.0,
+        9999,
+        0.0,
         1,
         1.0
       ],
@@ -1182,97 +1182,97 @@
   "skillMap": {
     "s62248": {
       "name": "Dragon Slash—Force",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1D55D34FB4EE20B1962E315245E40CA5E1042D0E_62248.png",
+      "icon": "https://render.guildwars2.com/file/1D55D34FB4EE20B1962E315245E40CA5E1042D0E/62248.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2491652": {
       "name": "Overcharged Cartridges",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_EF1D6D09A1B403972F721F1A073154E2F01CD0A5_2491652.png",
+      "icon": "https://render.guildwars2.com/file/EF1D6D09A1B403972F721F1A073154E2F01CD0A5/2491652.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2491654": {
       "name": "Dragonspike Mine",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7C079E38F9ABFFA4533E064965B8A1B3EE3FB743_2491654.png",
+      "icon": "https://render.guildwars2.com/file/7C079E38F9ABFFA4533E064965B8A1B3EE3FB743/2491654.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2491632": {
       "name": "Tactical Reload",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B106D2281F245403F23CD2C2E766D39A05400916_2491632.png",
+      "icon": "https://render.guildwars2.com/file/B106D2281F245403F23CD2C2E766D39A05400916/2491632.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2491645": {
       "name": "Dragon Trigger",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A2B14ED1954FBE0B31E0C57DCB0107BBE0543764_2491645.png",
+      "icon": "https://render.guildwars2.com/file/A2B14ED1954FBE0B31E0C57DCB0107BBE0543764/2491645.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2491651": {
       "name": "Flow Stabilizer",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A0CBE13DC629FAD69645FBB9CFDEFC5AC82061E3_2491651.png",
+      "icon": "https://render.guildwars2.com/file/A0CBE13DC629FAD69645FBB9CFDEFC5AC82061E3/2491651.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2491644": {
       "name": "Sheathe Gunsaber",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_21C87D14E3A3C298C909A003614102F0FA48979A_2491644.png",
+      "icon": "https://render.guildwars2.com/file/21C87D14E3A3C298C909A003614102F0FA48979A/2491644.png",
       "traitProc": false,
       "gearProc": false
     },
     "s9999": {
       "name": "Weapon Swap",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_c_ce_Weapon_Swap_Button.png",
+      "icon": "https://wiki.guildwars2.com/images/c/ce/Weapon_Swap_Button.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2491642": {
       "name": "Dragon's Roar",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_06F0D4DB943A7967574D02708093700A97540F24_2491642.png",
+      "icon": "https://render.guildwars2.com/file/06F0D4DB943A7967574D02708093700A97540F24/2491642.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3790493": {
       "name": "Rend",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_959E954064FEA5F0E8753D43D50BB67D0CBD3FA7_3790493.png",
+      "icon": "https://render.guildwars2.com/file/959E954064FEA5F0E8753D43D50BB67D0CBD3FA7/3790493.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2491641": {
       "name": "Gunstinger",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_61C209FC314798A0EDD27F91E04B0F561C5352C0_2491641.png",
+      "icon": "https://render.guildwars2.com/file/61C209FC314798A0EDD27F91E04B0F561C5352C0/2491641.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2491643": {
       "name": "Unsheathe Gunsaber",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_2FD1530306F002EF08D729182822917BC477BEED_2491643.png",
+      "icon": "https://render.guildwars2.com/file/2FD1530306F002EF08D729182822917BC477BEED/2491643.png",
       "traitProc": false,
       "gearProc": false
     },
     "s102778": {
       "name": "Savage Leap",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_F47AFFCAC1475EB0086C32AAB5AA1A6048F52A08_102778.png",
+      "icon": "https://render.guildwars2.com/file/F47AFFCAC1475EB0086C32AAB5AA1A6048F52A08/102778.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103003": {
       "name": "Sever Artery",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_3040B9E8344BF32EA5ADB3FB632C4F01BFD0927D_103003.png",
+      "icon": "https://render.guildwars2.com/file/3040B9E8344BF32EA5ADB3FB632C4F01BFD0927D/103003.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103004": {
       "name": "Gash",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_44563D2C3BDCEB1524D2DB0F23713347CDE93D32_103004.png",
+      "icon": "https://render.guildwars2.com/file/44563D2C3BDCEB1524D2DB0F23713347CDE93D32/103004.png",
       "traitProc": false,
       "gearProc": false
     },
     "s104137": {
       "name": "Hamstring",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_E2DF06E072A837280306F7A7DA2FEA399ABAAEC7_104137.png",
+      "icon": "https://render.guildwars2.com/file/E2DF06E072A837280306F7A7DA2FEA399ABAAEC7/104137.png",
       "traitProc": false,
       "gearProc": false
     }

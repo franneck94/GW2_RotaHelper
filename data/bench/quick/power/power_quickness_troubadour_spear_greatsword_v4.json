@@ -1917,133 +1917,133 @@
   "skillMap": {
     "s3680162": {
       "name": "Harmonious Harp",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C1BCF465DE1DAB00E00B0F1494ABDB2D7F57BECA_3680162.png",
+      "icon": "https://render.guildwars2.com/file/C1BCF465DE1DAB00E00B0F1494ABDB2D7F57BECA/3680162.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103584": {
       "name": "Mind Stab",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_DA0126D7F32A973F4432E2070C0DB7252F561E90_103584.png",
+      "icon": "https://render.guildwars2.com/file/DA0126D7F32A973F4432E2070C0DB7252F561E90/103584.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103789": {
       "name": "Mirror Blade",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_2E3FFCF506520375FEA923CAC4B25846035B5A0D_103789.png",
+      "icon": "https://render.guildwars2.com/file/2E3FFCF506520375FEA923CAC4B25846035B5A0D/103789.png",
       "traitProc": false,
       "gearProc": false
     },
     "s9999": {
       "name": "Weapon Swap",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_c_ce_Weapon_Swap_Button.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3680159": {
-      "name": "Lively Lute",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_4CAA3750145A55B7E73D5EB9917590EC45657BE7_3680159.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103743": {
-      "name": "Power Spike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_3519C5C770CCEAF92926D9495999E1F8A23D5AF3_103743.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3379155": {
-      "name": "Mind the Gap",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A2482595561FEE203E1E72A670F10FAB2F2FFB97_3379155.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3379157": {
-      "name": "Phantasmal Lancer",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_5E6C98FA3B942EE76808530B016FF5621A25764F_3379157.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3680160": {
-      "name": "Flustering Flute",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_CFE30B5052A2AA67D9A8AE5FC1FBA0A56C64584C_3680160.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3680167": {
-      "name": "Tale of the Tortured Mastermind",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_64FFFDF0DB06E31493673D7313305536B7AAA53D_3680167.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3379156": {
-      "name": "Imaginary Inversion",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_04DD10464EFA2CC6E034CABF03D4D89427CFB4E4_3379156.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3745069": {
-      "name": "Relic of Shackles",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7946A50DBDC2E45E004AAA801904015C50CC22B3_3745069.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3680161": {
-      "name": "Deafening Drum",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_E061ECE20A34DC281C0E3EB8FB90094549E87941_3680161.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3680163": {
-      "name": "Crescendo",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_935C32505D1F4DB7D9739C2C4B4137D4346709A4_3680163.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3379158": {
-      "name": "Mental Collapse",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_6F07061FEB1E435935AE9269C27DA3EDF5095627_3379158.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3679969": {
-      "name": "Syncopate (Delay Wave)",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_42C9802D696B9670A0155DDF0FD2480CD9FBC473_3679969.png",
+      "icon": "https://wiki.guildwars2.com/images/c/ce/Weapon_Swap_Button.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379152": {
       "name": "Psycut",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_4BD3520A04710FE5C257CDED2F0C1971E02E0F5F_3379152.png",
+      "icon": "https://render.guildwars2.com/file/4BD3520A04710FE5C257CDED2F0C1971E02E0F5F/3379152.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3680159": {
+      "name": "Lively Lute",
+      "icon": "https://render.guildwars2.com/file/4CAA3750145A55B7E73D5EB9917590EC45657BE7/3680159.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103743": {
+      "name": "Power Spike",
+      "icon": "https://render.guildwars2.com/file/3519C5C770CCEAF92926D9495999E1F8A23D5AF3/103743.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3379155": {
+      "name": "Mind the Gap",
+      "icon": "https://render.guildwars2.com/file/A2482595561FEE203E1E72A670F10FAB2F2FFB97/3379155.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3379157": {
+      "name": "Phantasmal Lancer",
+      "icon": "https://render.guildwars2.com/file/5E6C98FA3B942EE76808530B016FF5621A25764F/3379157.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3680160": {
+      "name": "Flustering Flute",
+      "icon": "https://render.guildwars2.com/file/CFE30B5052A2AA67D9A8AE5FC1FBA0A56C64584C/3680160.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3680167": {
+      "name": "Tale of the Tortured Mastermind",
+      "icon": "https://render.guildwars2.com/file/64FFFDF0DB06E31493673D7313305536B7AAA53D/3680167.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3379156": {
+      "name": "Imaginary Inversion",
+      "icon": "https://render.guildwars2.com/file/04DD10464EFA2CC6E034CABF03D4D89427CFB4E4/3379156.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3745069": {
+      "name": "Relic of Shackles",
+      "icon": "https://render.guildwars2.com/file/7946A50DBDC2E45E004AAA801904015C50CC22B3/3745069.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3680161": {
+      "name": "Deafening Drum",
+      "icon": "https://render.guildwars2.com/file/E061ECE20A34DC281C0E3EB8FB90094549E87941/3680161.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3680163": {
+      "name": "Crescendo",
+      "icon": "https://render.guildwars2.com/file/935C32505D1F4DB7D9739C2C4B4137D4346709A4/3680163.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3379158": {
+      "name": "Mental Collapse",
+      "icon": "https://render.guildwars2.com/file/6F07061FEB1E435935AE9269C27DA3EDF5095627/3379158.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3679969": {
+      "name": "Syncopate (Delay Wave)",
+      "icon": "https://render.guildwars2.com/file/42C9802D696B9670A0155DDF0FD2480CD9FBC473/3679969.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379153": {
       "name": "Psystrike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0CBE4BCB69A5B2200980B4DC98BC0E6AC25675FC_3379153.png",
+      "icon": "https://render.guildwars2.com/file/0CBE4BCB69A5B2200980B4DC98BC0E6AC25675FC/3379153.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379154": {
       "name": "Mind Pierce",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_3C543ADB3D7EF49DE574040241F1B206B20CB7A0_3379154.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103747": {
-      "name": "Phantasmal Berserker",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_3EE57D40E5F2B376FF921FA7455D00319C7DB8A8_103747.png",
+      "icon": "https://render.guildwars2.com/file/3C543ADB3D7EF49DE574040241F1B206B20CB7A0/3379154.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103615": {
       "name": "Spatial Surge",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0F9E5C7DD5545290E3D41B5603FC0327EB9E6725_103615.png",
+      "icon": "https://render.guildwars2.com/file/0F9E5C7DD5545290E3D41B5603FC0327EB9E6725/103615.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103747": {
+      "name": "Phantasmal Berserker",
+      "icon": "https://render.guildwars2.com/file/3EE57D40E5F2B376FF921FA7455D00319C7DB8A8/103747.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3680164": {
       "name": "Tale of the Soulkeeper",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_AC9DC59D1CEF42DFD47CED6CE429041C7FADBBE7_3680164.png",
+      "icon": "https://render.guildwars2.com/file/AC9DC59D1CEF42DFD47CED6CE429041C7FADBBE7/3680164.png",
       "traitProc": false,
       "gearProc": false
     }

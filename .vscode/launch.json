@@ -35,39 +35,30 @@
             "justMyCode": false
         },
         {
-            "name": "Debug: get_html_logs",
+            "name": "Debug: get_benchmarks",
             "type": "debugpy",
             "request": "launch",
-            "program": "${workspaceFolder}/scripts/get_html_logs.py",
+            "program": "${workspaceFolder}/scripts/get_benchmarks.py",
             "console": "integratedTerminal",
             "cwd": "${workspaceFolder}",
             "justMyCode": false
         },
         {
-            "name": "Debug: get_html_logs (only_new)",
+            "name": "Debug: get_benchmarks (force)",
             "type": "debugpy",
             "request": "launch",
-            "program": "${workspaceFolder}/scripts/get_html_logs.py",
-            "args": ["--only_new"],
+            "program": "${workspaceFolder}/scripts/get_benchmarks.py",
+            "args": ["--force"],
             "console": "integratedTerminal",
             "cwd": "${workspaceFolder}",
             "justMyCode": false
         },
         {
-            "name": "Debug: MANUAL get_html_logs",
+            "name": "Debug: MANUAL get_benchmarks",
             "type": "debugpy",
             "request": "launch",
-            "program": "${workspaceFolder}/scripts/get_html_logs.py",
-            "console": "integratedTerminal",
-            "cwd": "${workspaceFolder}",
+            "program": "${workspaceFolder}/scripts/get_benchmarks.py",
             "args": ["--manual"],
-            "justMyCode": false
-        },
-        {
-            "name": "Debug: html_log_to_json",
-            "type": "debugpy",
-            "request": "launch",
-            "program": "${workspaceFolder}/scripts/html_log_to_json.py",
             "console": "integratedTerminal",
             "cwd": "${workspaceFolder}",
             "justMyCode": false
@@ -78,7 +69,8 @@
             "request": "launch",
             "program": "${workspaceFolder}/scripts/create_version_file.py",
             "args": [
-                "--output=C:/Users/schaf.JANPC/Documents/_LocalCoding/GW2_RotaHelper/data"
+                "--lower_version=4.4.0.0",
+                "--header_path=${workspaceFolder}/src/Version.h"
             ],
             "console": "integratedTerminal",
             "cwd": "${workspaceFolder}",

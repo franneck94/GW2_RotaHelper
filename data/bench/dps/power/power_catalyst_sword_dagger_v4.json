@@ -1672,175 +1672,175 @@
   "skillMap": {
     "s1424238": {
       "name": "Lightning Storm",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_D0D5D40C079304DB0FFF10051C79A5629EE60501_1424238.png",
+      "icon": "https://render.guildwars2.com/file/D0D5D40C079304DB0FFF10051C79A5629EE60501/1424238.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2491594": {
       "name": "Deploy Jade Sphere",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_07D9C76FEB07BB04B9D07A05D87C09A0A0AE0319_2491594.png",
+      "icon": "https://render.guildwars2.com/file/07D9C76FEB07BB04B9D07A05D87C09A0A0AE0319/2491594.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770367": {
       "name": "Polaric Leap",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_62486C9906C4B4D5D6A8112CF671743F01DF392F_1770367.png",
+      "icon": "https://render.guildwars2.com/file/62486C9906C4B4D5D6A8112CF671743F01DF392F/1770367.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3375220": {
       "name": "Relic of the Claw",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_19B5DB56E495C70754A8BE3621CADC0FD7402845_3375220.png",
+      "icon": "https://render.guildwars2.com/file/19B5DB56E495C70754A8BE3621CADC0FD7402845/3375220.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103332": {
       "name": "Ride the Lightning",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_23066340DF3C6E4F06A1B105479809E1647FF5D6_103332.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s102870": {
-      "name": "Earth Attunement",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_4B8056D9BD080DC8E74AE6A57B2B383A2D4265C9_102870.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s102975": {
-      "name": "Earthquake",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_01F24427AF4C18476A657647C39CB2F2374BDA57_102975.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s2491596": {
-      "name": "Deploy Jade Sphere",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_97BEF22148DDA3159B4CF6DB18ECFEDE7107710B_2491596.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s102976": {
-      "name": "Churning Earth",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_4B3D497E0F070BEE66642AF6293A77B891CEA95C_102976.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103035": {
-      "name": "Fire Attunement",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1C91E9C799469ACC6EAF1ACD4B0AD8ACAB0C69A2_103035.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1012316": {
-      "name": "Sunspot",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1405047ED70DE30F80B1F6304A787B215BB50878_1012316.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s2491598": {
-      "name": "Deploy Jade Sphere",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_22CA7C0F420C7F61CEBFA323DF3AADC5EF237475_2491598.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s2491601": {
-      "name": "Relentless Fire",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_31372EE16EAB80BDB213EB99D1BF4C6C3B67B6AF_2491601.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1770369": {
-      "name": "Flame Uprising",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C4EF2F0EB22C2D0AEB40F6ADDD80F2A3D4BB0B7B_1770369.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103229": {
-      "name": "Arcane Blast",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_BCEB22C05BD13F226612C81339AF9A7647F7B454_103229.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1770375": {
-      "name": "Cauterizing Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_5CF5932ACF2EB9D17BE4DC634BB01EB3CC37070F_1770375.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103183": {
-      "name": "Ring of Fire",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_CD08FDC23B56EBB19C90B909C65D9EE4D9FFF8C8_103183.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103296": {
-      "name": "Fire Grab",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_ED2422E6051855A76214FA9F292525C1359F0B59_103296.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s2491568": {
-      "name": "Elemental Celerity",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_39F9519CA1BA45F570BA157B7AD4449AF94BBF01_2491568.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1770361": {
-      "name": "Fire Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_01BBF5AFE8D46FAE7F3ABE04A7EA2065E203A010_1770361.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1770362": {
-      "name": "Fire Swipe",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_515620A36869D978A1E66FA135446D77A3C94F50_1770362.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1770363": {
-      "name": "Searing Slash",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_365C7D9672533C765C4DC819FC263D4C38AE0B1E_1770363.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103048": {
-      "name": "Air Attunement",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_4857F59020DE3B0950B9C91F3D234A1C1932984A_103048.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1770355": {
-      "name": "Charged Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_69521650FA42B136CCCBA3EC01EED74C3BF3A3DA_1770355.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1770356": {
-      "name": "Polaric Slash",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_CAB0C907C03A00540849085DE2ACAB54BF0156DE_1770356.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1770357": {
-      "name": "Call Lightning",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_166E751B3C56196EC1E8B323400C5AFCEC3C0C01_1770357.png",
+      "icon": "https://render.guildwars2.com/file/23066340DF3C6E4F06A1B105479809E1647FF5D6/103332.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770371": {
       "name": "Quantum Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0D4D42EF67E9EB0B4A0304CF39901661ED087BE5_1770371.png",
+      "icon": "https://render.guildwars2.com/file/0D4D42EF67E9EB0B4A0304CF39901661ED087BE5/1770371.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s102870": {
+      "name": "Earth Attunement",
+      "icon": "https://render.guildwars2.com/file/4B8056D9BD080DC8E74AE6A57B2B383A2D4265C9/102870.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s102975": {
+      "name": "Earthquake",
+      "icon": "https://render.guildwars2.com/file/01F24427AF4C18476A657647C39CB2F2374BDA57/102975.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s2491596": {
+      "name": "Deploy Jade Sphere",
+      "icon": "https://render.guildwars2.com/file/97BEF22148DDA3159B4CF6DB18ECFEDE7107710B/2491596.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s102976": {
+      "name": "Churning Earth",
+      "icon": "https://render.guildwars2.com/file/4B3D497E0F070BEE66642AF6293A77B891CEA95C/102976.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103035": {
+      "name": "Fire Attunement",
+      "icon": "https://render.guildwars2.com/file/1C91E9C799469ACC6EAF1ACD4B0AD8ACAB0C69A2/103035.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1012316": {
+      "name": "Sunspot",
+      "icon": "https://render.guildwars2.com/file/1405047ED70DE30F80B1F6304A787B215BB50878/1012316.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s2491598": {
+      "name": "Deploy Jade Sphere",
+      "icon": "https://render.guildwars2.com/file/22CA7C0F420C7F61CEBFA323DF3AADC5EF237475/2491598.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s2491601": {
+      "name": "Relentless Fire",
+      "icon": "https://render.guildwars2.com/file/31372EE16EAB80BDB213EB99D1BF4C6C3B67B6AF/2491601.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1770369": {
+      "name": "Flame Uprising",
+      "icon": "https://render.guildwars2.com/file/C4EF2F0EB22C2D0AEB40F6ADDD80F2A3D4BB0B7B/1770369.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103229": {
+      "name": "Arcane Blast",
+      "icon": "https://render.guildwars2.com/file/BCEB22C05BD13F226612C81339AF9A7647F7B454/103229.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1770375": {
+      "name": "Cauterizing Strike",
+      "icon": "https://render.guildwars2.com/file/5CF5932ACF2EB9D17BE4DC634BB01EB3CC37070F/1770375.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103183": {
+      "name": "Ring of Fire",
+      "icon": "https://render.guildwars2.com/file/CD08FDC23B56EBB19C90B909C65D9EE4D9FFF8C8/103183.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103296": {
+      "name": "Fire Grab",
+      "icon": "https://render.guildwars2.com/file/ED2422E6051855A76214FA9F292525C1359F0B59/103296.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s2491568": {
+      "name": "Elemental Celerity",
+      "icon": "https://render.guildwars2.com/file/39F9519CA1BA45F570BA157B7AD4449AF94BBF01/2491568.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1770361": {
+      "name": "Fire Strike",
+      "icon": "https://render.guildwars2.com/file/01BBF5AFE8D46FAE7F3ABE04A7EA2065E203A010/1770361.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1770362": {
+      "name": "Fire Swipe",
+      "icon": "https://render.guildwars2.com/file/515620A36869D978A1E66FA135446D77A3C94F50/1770362.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1770363": {
+      "name": "Searing Slash",
+      "icon": "https://render.guildwars2.com/file/365C7D9672533C765C4DC819FC263D4C38AE0B1E/1770363.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103048": {
+      "name": "Air Attunement",
+      "icon": "https://render.guildwars2.com/file/4857F59020DE3B0950B9C91F3D234A1C1932984A/103048.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1770355": {
+      "name": "Charged Strike",
+      "icon": "https://render.guildwars2.com/file/69521650FA42B136CCCBA3EC01EED74C3BF3A3DA/1770355.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1770356": {
+      "name": "Polaric Slash",
+      "icon": "https://render.guildwars2.com/file/CAB0C907C03A00540849085DE2ACAB54BF0156DE/1770356.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1770357": {
+      "name": "Call Lightning",
+      "icon": "https://render.guildwars2.com/file/166E751B3C56196EC1E8B323400C5AFCEC3C0C01/1770357.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770372": {
       "name": "Rust Frenzy",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B16E9EE2AACD62042A64356334DC726E1E7FBF7B_1770372.png",
+      "icon": "https://render.guildwars2.com/file/B16E9EE2AACD62042A64356334DC726E1E7FBF7B/1770372.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1424240": {
       "name": "Firestorm",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_72030C6DDD3A36ACEC0A39FF03299271CB2FE433_1424240.png",
+      "icon": "https://render.guildwars2.com/file/72030C6DDD3A36ACEC0A39FF03299271CB2FE433/1424240.png",
       "traitProc": false,
       "gearProc": false
     }

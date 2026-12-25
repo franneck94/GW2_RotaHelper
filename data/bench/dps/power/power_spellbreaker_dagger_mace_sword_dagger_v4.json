@@ -94,7 +94,7 @@
       ],
       [
         2.722,
-        62248,
+        3790493,
         359.0,
         1,
         1.0
@@ -437,7 +437,7 @@
       ],
       [
         17.439,
-        62248,
+        3790493,
         366.0,
         1,
         1.0
@@ -794,7 +794,7 @@
       ],
       [
         32.405,
-        62248,
+        3790493,
         359.0,
         1,
         1.0
@@ -1158,7 +1158,7 @@
       ],
       [
         47.239,
-        62248,
+        3790493,
         358.0,
         1,
         1.0
@@ -1515,7 +1515,7 @@
       ],
       [
         62.205,
-        62248,
+        3790493,
         358.0,
         1,
         1.0
@@ -1879,7 +1879,7 @@
       ],
       [
         77.08,
-        62248,
+        3790493,
         359.0,
         1,
         1.0
@@ -2243,7 +2243,7 @@
       ],
       [
         92.121,
-        62248,
+        3790493,
         359.0,
         1,
         1.0
@@ -2253,139 +2253,133 @@
   "skillMap": {
     "s1770661": {
       "name": "Breaching Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_48B836AE01C6EC0D0A0A0680D23834960D556A7E_1770661.png",
+      "icon": "https://render.guildwars2.com/file/48B836AE01C6EC0D0A0A0680D23834960D556A7E/1770661.png",
       "traitProc": false,
       "gearProc": false
     },
     "s220676": {
       "name": "Lightning Strike (Minor/Major/Superior Sigil of Air)",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C337CC61DF2F5EE44B7D053EFF33059111024444_220676.png",
+      "icon": "https://render.guildwars2.com/file/C337CC61DF2F5EE44B7D053EFF33059111024444/220676.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3375220": {
       "name": "Relic of the Claw",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_19B5DB56E495C70754A8BE3621CADC0FD7402845_3375220.png",
+      "icon": "https://render.guildwars2.com/file/19B5DB56E495C70754A8BE3621CADC0FD7402845/3375220.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770020": {
       "name": "Magebane Tether",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_040FEAA53CC4AE3273E753D16A585EA3C9452F6E_1770020.png",
+      "icon": "https://render.guildwars2.com/file/040FEAA53CC4AE3273E753D16A585EA3C9452F6E/1770020.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103149": {
       "name": "Crushing Blow",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_53DD40AE0BFA70045A054E30516CC054ECA73E15_103149.png",
+      "icon": "https://render.guildwars2.com/file/53DD40AE0BFA70045A054E30516CC054ECA73E15/103149.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103287": {
       "name": "Tremor",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_60B9CD0D66AAA817ACF9F250B33391A0157D1BFE_103287.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1770656": {
-      "name": "Disrupting Stab",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_BD4E59A7AD2031F0090FF30C0307A0A8FA942FF3_1770656.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s9999": {
-      "name": "Weapon Swap",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_c_ce_Weapon_Swap_Button.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s220689": {
-      "name": "Frost Burst (Superior Sigil of Hydromancy)",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B5F3E2021863079919299707290698504B5C7E90_220689.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3790492": {
-      "name": "Bloodthirster",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_9B1F4EC20A4B9A497A9A361052C608C5FFED3001_3790492.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1770657": {
-      "name": "Wastrel's Ruin",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_04677008EC13120C6201CF40DACE1B73D721FDBF_1770657.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3790493": {
-      "name": "Rend",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_959E954064FEA5F0E8753D43D50BB67D0CBD3FA7_3790493.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s62248": {
-      "name": "Rend",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1D55D34FB4EE20B1962E315245E40CA5E1042D0E_62248.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1770658": {
-      "name": "Hushblade",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1B6242524D58120166CD0103035268A0B8D03353_1770658.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103003": {
-      "name": "Sever Artery",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_3040B9E8344BF32EA5ADB3FB632C4F01BFD0927D_103003.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103004": {
-      "name": "Gash",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_44563D2C3BDCEB1524D2DB0F23713347CDE93D32_103004.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s104137": {
-      "name": "Hamstring",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_E2DF06E072A837280306F7A7DA2FEA399ABAAEC7_104137.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103001": {
-      "name": "Kick",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_E578C9070BCA270818F56304CBE2800CD4691350_103001.png",
+      "icon": "https://render.guildwars2.com/file/60B9CD0D66AAA817ACF9F250B33391A0157D1BFE/103287.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770652": {
       "name": "Precise Cut",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_F6A025001C9107083B0671ECD05CB675B14C55CA_1770652.png",
+      "icon": "https://render.guildwars2.com/file/F6A025001C9107083B0671ECD05CB675B14C55CA/1770652.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1770656": {
+      "name": "Disrupting Stab",
+      "icon": "https://render.guildwars2.com/file/BD4E59A7AD2031F0090FF30C0307A0A8FA942FF3/1770656.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s9999": {
+      "name": "Weapon Swap",
+      "icon": "https://wiki.guildwars2.com/images/c/ce/Weapon_Swap_Button.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s220689": {
+      "name": "Frost Burst (Superior Sigil of Hydromancy)",
+      "icon": "https://render.guildwars2.com/file/B5F3E2021863079919299707290698504B5C7E90/220689.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3790492": {
+      "name": "Bloodthirster",
+      "icon": "https://render.guildwars2.com/file/9B1F4EC20A4B9A497A9A361052C608C5FFED3001/3790492.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1770657": {
+      "name": "Wastrel's Ruin",
+      "icon": "https://render.guildwars2.com/file/04677008EC13120C6201CF40DACE1B73D721FDBF/1770657.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3790493": {
+      "name": "Rend",
+      "icon": "https://render.guildwars2.com/file/959E954064FEA5F0E8753D43D50BB67D0CBD3FA7/3790493.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1770658": {
+      "name": "Hushblade",
+      "icon": "https://render.guildwars2.com/file/1B6242524D58120166CD0103035268A0B8D03353/1770658.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103003": {
+      "name": "Sever Artery",
+      "icon": "https://render.guildwars2.com/file/3040B9E8344BF32EA5ADB3FB632C4F01BFD0927D/103003.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103004": {
+      "name": "Gash",
+      "icon": "https://render.guildwars2.com/file/44563D2C3BDCEB1524D2DB0F23713347CDE93D32/103004.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s104137": {
+      "name": "Hamstring",
+      "icon": "https://render.guildwars2.com/file/E2DF06E072A837280306F7A7DA2FEA399ABAAEC7/104137.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103001": {
+      "name": "Kick",
+      "icon": "https://render.guildwars2.com/file/E578C9070BCA270818F56304CBE2800CD4691350/103001.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770653": {
       "name": "Focused Slash",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0D0AA3D1DE236ECD23425EADC0BEA7F14D950BDA_1770653.png",
+      "icon": "https://render.guildwars2.com/file/0D0AA3D1DE236ECD23425EADC0BEA7F14D950BDA/1770653.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770654": {
       "name": "Keen Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_CDD5AA0442ACA973E250B90BD004375006E15607_1770654.png",
+      "icon": "https://render.guildwars2.com/file/CDD5AA0442ACA973E250B90BD004375006E15607/1770654.png",
       "traitProc": false,
       "gearProc": false
     },
     "s104119": {
       "name": "Signet of Fury",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_2F34F119A12F4608685DF0B76106F7B6EABCCBF8_104119.png",
+      "icon": "https://render.guildwars2.com/file/2F34F119A12F4608685DF0B76106F7B6EABCCBF8/104119.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103798": {
       "name": "Signet of Might",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_450973A6DE4D0BEE580256F5759F632B7EBC7ADD_103798.png",
+      "icon": "https://render.guildwars2.com/file/450973A6DE4D0BEE580256F5759F632B7EBC7ADD/103798.png",
       "traitProc": false,
       "gearProc": false
     }

@@ -724,15 +724,15 @@
       ],
       [
         55.12,
-        3256394,
-        602.0,
+        2175069,
+        0.0,
         1,
         1.0
       ],
       [
         55.12,
-        2175069,
-        0.0,
+        3256394,
+        602.0,
         1,
         1.0
       ],
@@ -1315,61 +1315,61 @@
   "skillMap": {
     "s103617": {
       "name": "Cloak and Dagger",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7293472129D2636CC9F0DEE8D9AA7954E504F557_103617.png",
+      "icon": "https://render.guildwars2.com/file/7293472129D2636CC9F0DEE8D9AA7954E504F557/103617.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256393": {
       "name": "Cunning Salvo",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_74E8A2686C3BBBC6E572C42A7824EC070C98F25E_3256393.png",
+      "icon": "https://render.guildwars2.com/file/74E8A2686C3BBBC6E572C42A7824EC070C98F25E/3256393.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256389": {
       "name": "Harrowing Storm",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7D952046DA4101E9C5B21F5FCC19040B2B08AD3B_3256389.png",
+      "icon": "https://render.guildwars2.com/file/7D952046DA4101E9C5B21F5FCC19040B2B08AD3B/3256389.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2175069": {
       "name": "Thousand Needles",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_2E9B1FD2687F76E4CDF00ADF04B6AB07CE7CD880_2175069.png",
+      "icon": "https://render.guildwars2.com/file/2E9B1FD2687F76E4CDF00ADF04B6AB07CE7CD880/2175069.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2175070": {
       "name": "Prepare Thousand Needles",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_F0A856B0596935DC9BF4FBCA95069D75264B5570_2175070.png",
+      "icon": "https://render.guildwars2.com/file/F0A856B0596935DC9BF4FBCA95069D75264B5570/2175070.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256394": {
       "name": "Venomous Volley",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_9F1A55D17C0CDD42675FC758B797BBCFE610D4A7_3256394.png",
+      "icon": "https://render.guildwars2.com/file/9F1A55D17C0CDD42675FC758B797BBCFE610D4A7/3256394.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256391": {
       "name": "Spinning Axe",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A00600C596C0A71A3776DF1D9E2AC2BE5F2E1229_3256391.png",
+      "icon": "https://render.guildwars2.com/file/A00600C596C0A71A3776DF1D9E2AC2BE5F2E1229/3256391.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103073": {
       "name": "Caltrops",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A85F59D91114D0702C3AB54A0AA81EC1CAE66CF5_103073.png",
+      "icon": "https://render.guildwars2.com/file/A85F59D91114D0702C3AB54A0AA81EC1CAE66CF5/103073.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103513": {
       "name": "Spider Venom",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_39320C2D4AED963861F4540F59AEBB5E05AD2E1C_103513.png",
+      "icon": "https://render.guildwars2.com/file/39320C2D4AED963861F4540F59AEBB5E05AD2E1C/103513.png",
       "traitProc": false,
       "gearProc": false
     },
     "s104070": {
       "name": "Hide in Shadows",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C90D2FF2084A207F9C974C90049AF1A3F8B4B548_104070.png",
+      "icon": "https://render.guildwars2.com/file/C90D2FF2084A207F9C974C90049AF1A3F8B4B548/104070.png",
       "traitProc": false,
       "gearProc": false
     }
@@ -1384,7 +1384,7 @@
   "buildMetadata": {
     "name": "Condition Thief Axe Dagger Only",
     "profession": "thief",
-    "elite_spec": "thief",
+    "elite_spec": "",
     "build_type": "condition",
     "benchmark_type": "dps",
     "url": "https://snowcrows.com/builds/raids/thief/condition-thief-axe-dagger-only",

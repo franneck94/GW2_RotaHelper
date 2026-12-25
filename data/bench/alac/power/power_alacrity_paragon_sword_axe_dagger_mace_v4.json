@@ -2631,133 +2631,133 @@
   "skillMap": {
     "s104140": {
       "name": "Bull's Charge",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_EE6EF3D05F08D37DF97BA5C657CE191D4C904904_104140.png",
+      "icon": "https://render.guildwars2.com/file/EE6EF3D05F08D37DF97BA5C657CE191D4C904904/104140.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770661": {
       "name": "Breaching Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_48B836AE01C6EC0D0A0A0680D23834960D556A7E_1770661.png",
+      "icon": "https://render.guildwars2.com/file/48B836AE01C6EC0D0A0A0680D23834960D556A7E/1770661.png",
       "traitProc": false,
       "gearProc": false
     },
     "s220676": {
       "name": "Lightning Strike (Minor/Major/Superior Sigil of Air)",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C337CC61DF2F5EE44B7D053EFF33059111024444_220676.png",
+      "icon": "https://render.guildwars2.com/file/C337CC61DF2F5EE44B7D053EFF33059111024444/220676.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103149": {
       "name": "Crushing Blow",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_53DD40AE0BFA70045A054E30516CC054ECA73E15_103149.png",
+      "icon": "https://render.guildwars2.com/file/53DD40AE0BFA70045A054E30516CC054ECA73E15/103149.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103287": {
       "name": "Tremor",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_60B9CD0D66AAA817ACF9F250B33391A0157D1BFE_103287.png",
+      "icon": "https://render.guildwars2.com/file/60B9CD0D66AAA817ACF9F250B33391A0157D1BFE/103287.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770652": {
       "name": "Precise Cut",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_F6A025001C9107083B0671ECD05CB675B14C55CA_1770652.png",
+      "icon": "https://render.guildwars2.com/file/F6A025001C9107083B0671ECD05CB675B14C55CA/1770652.png",
       "traitProc": false,
       "gearProc": false
     },
     "s9999": {
       "name": "Weapon Swap",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_c_ce_Weapon_Swap_Button.png",
+      "icon": "https://wiki.guildwars2.com/images/c/ce/Weapon_Swap_Button.png",
       "traitProc": false,
       "gearProc": false
     },
     "s220689": {
       "name": "Frost Burst (Superior Sigil of Hydromancy)",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B5F3E2021863079919299707290698504B5C7E90_220689.png",
+      "icon": "https://render.guildwars2.com/file/B5F3E2021863079919299707290698504B5C7E90/220689.png",
       "traitProc": false,
       "gearProc": false
     },
     "s62248": {
       "name": "Bloodthirster",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1D55D34FB4EE20B1962E315245E40CA5E1042D0E_62248.png",
+      "icon": "https://render.guildwars2.com/file/1D55D34FB4EE20B1962E315245E40CA5E1042D0E/62248.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103000": {
       "name": "Dual Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_20185D064F3665CD7170457DDAC1FBEA0F232974_103000.png",
+      "icon": "https://render.guildwars2.com/file/20185D064F3665CD7170457DDAC1FBEA0F232974/103000.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103866": {
       "name": "Whirling Axe",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7BD3B56E245B01B50F775627C20965C9410DE842_103866.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3680227": {
-      "name": "Chant of Recuperation",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_2D4B0C67FACAADD8612746BD6F5C6BE9A828C9A3_3680227.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3680225": {
-      "name": "Chant of Action",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A4D0D740CF360E0840EF76282843109C759C63A8_3680225.png",
+      "icon": "https://render.guildwars2.com/file/7BD3B56E245B01B50F775627C20965C9410DE842/103866.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103003": {
       "name": "Sever Artery",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_3040B9E8344BF32EA5ADB3FB632C4F01BFD0927D_103003.png",
+      "icon": "https://render.guildwars2.com/file/3040B9E8344BF32EA5ADB3FB632C4F01BFD0927D/103003.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3680227": {
+      "name": "Chant of Recuperation",
+      "icon": "https://render.guildwars2.com/file/2D4B0C67FACAADD8612746BD6F5C6BE9A828C9A3/3680227.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3680225": {
+      "name": "Chant of Action",
+      "icon": "https://render.guildwars2.com/file/A4D0D740CF360E0840EF76282843109C759C63A8/3680225.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103004": {
       "name": "Gash",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_44563D2C3BDCEB1524D2DB0F23713347CDE93D32_103004.png",
+      "icon": "https://render.guildwars2.com/file/44563D2C3BDCEB1524D2DB0F23713347CDE93D32/103004.png",
       "traitProc": false,
       "gearProc": false
     },
     "s104137": {
       "name": "Hamstring",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_E2DF06E072A837280306F7A7DA2FEA399ABAAEC7_104137.png",
+      "icon": "https://render.guildwars2.com/file/E2DF06E072A837280306F7A7DA2FEA399ABAAEC7/104137.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770656": {
       "name": "Disrupting Stab",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_BD4E59A7AD2031F0090FF30C0307A0A8FA942FF3_1770656.png",
+      "icon": "https://render.guildwars2.com/file/BD4E59A7AD2031F0090FF30C0307A0A8FA942FF3/1770656.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770653": {
       "name": "Focused Slash",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0D0AA3D1DE236ECD23425EADC0BEA7F14D950BDA_1770653.png",
+      "icon": "https://render.guildwars2.com/file/0D0AA3D1DE236ECD23425EADC0BEA7F14D950BDA/1770653.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770654": {
       "name": "Keen Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_CDD5AA0442ACA973E250B90BD004375006E15607_1770654.png",
+      "icon": "https://render.guildwars2.com/file/CDD5AA0442ACA973E250B90BD004375006E15607/1770654.png",
       "traitProc": false,
       "gearProc": false
     },
     "s104119": {
       "name": "Signet of Fury",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_2F34F119A12F4608685DF0B76106F7B6EABCCBF8_104119.png",
+      "icon": "https://render.guildwars2.com/file/2F34F119A12F4608685DF0B76106F7B6EABCCBF8/104119.png",
       "traitProc": false,
       "gearProc": false
     },
     "s104113": {
       "name": "Signet of Rage",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7A530D5434F9E9E80ED14DBE48EEE90427E33A2B_104113.png",
+      "icon": "https://render.guildwars2.com/file/7A530D5434F9E9E80ED14DBE48EEE90427E33A2B/104113.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103798": {
       "name": "Signet of Might",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_450973A6DE4D0BEE580256F5759F632B7EBC7ADD_103798.png",
+      "icon": "https://render.guildwars2.com/file/450973A6DE4D0BEE580256F5759F632B7EBC7ADD/103798.png",
       "traitProc": false,
       "gearProc": false
     }

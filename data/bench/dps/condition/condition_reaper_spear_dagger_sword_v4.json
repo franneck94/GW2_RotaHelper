@@ -227,15 +227,15 @@
       ],
       [
         13.203,
-        3256372,
-        636.0,
+        1012950,
+        0.0,
         1,
         1.0
       ],
       [
         13.203,
-        1012950,
-        0.0,
+        3256372,
+        636.0,
         1,
         1.0
       ],
@@ -402,14 +402,14 @@
       ],
       [
         22.198,
-        9999,
+        1012571,
         0.0,
         1,
         1.0
       ],
       [
         22.198,
-        1012571,
+        9999,
         0.0,
         1,
         1.0
@@ -1081,6 +1081,13 @@
       ],
       [
         63.759,
+        1012571,
+        0.0,
+        1,
+        1.0
+      ],
+      [
+        63.759,
         220687,
         0.0,
         1,
@@ -1089,13 +1096,6 @@
       [
         63.759,
         220689,
-        0.0,
-        1,
-        1.0
-      ],
-      [
-        63.759,
-        1012571,
         0.0,
         1,
         1.0
@@ -1284,15 +1284,15 @@
       ],
       [
         73.558,
-        103095,
-        356.0,
+        1012571,
+        0.0,
         1,
         1.0
       ],
       [
         73.558,
-        1012571,
-        0.0,
+        103095,
+        356.0,
         1,
         1.0
       ],
@@ -1368,15 +1368,15 @@
       ],
       [
         78.719,
-        3379159,
-        597.0,
+        3379165,
+        0.0,
         1,
         1.0
       ],
       [
         78.719,
-        3379165,
-        0.0,
+        3379159,
+        597.0,
         1,
         1.0
       ],
@@ -1480,15 +1480,15 @@
       ],
       [
         86.798,
-        3379163,
-        361.0,
+        1012571,
+        0.0,
         1,
         1.0
       ],
       [
         86.798,
-        1012571,
-        0.0,
+        3379163,
+        361.0,
         1,
         1.0
       ],
@@ -1560,199 +1560,199 @@
   "skillMap": {
     "s103795": {
       "name": "Blood Is Power",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_F26312E5CBFE5CA12261B66E194F21A5D205F314_103795.png",
+      "icon": "https://render.guildwars2.com/file/F26312E5CBFE5CA12261B66E194F21A5D205F314/103795.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012950": {
       "name": "\"Suffer!\"",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_E7D8759CBA4E41A03C4E466FDC1274A72D4CE862_1012950.png",
+      "icon": "https://render.guildwars2.com/file/E7D8759CBA4E41A03C4E466FDC1274A72D4CE862/1012950.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012571": {
       "name": "Chilling Nova",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_BC1757B4EF53B20D64E83AC495B6B2E4505B04F3_1012571.png",
+      "icon": "https://render.guildwars2.com/file/BC1757B4EF53B20D64E83AC495B6B2E4505B04F3/1012571.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103566": {
       "name": "Well of Darkness",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_73CD1C36D50DD05FA009A5119166AF9BF665B5F1_103566.png",
+      "icon": "https://render.guildwars2.com/file/73CD1C36D50DD05FA009A5119166AF9BF665B5F1/103566.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379164": {
       "name": "Isolate",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_CD722D70794A9A690DDBB4DF4638CC59CA06482E_3379164.png",
+      "icon": "https://render.guildwars2.com/file/CD722D70794A9A690DDBB4DF4638CC59CA06482E/3379164.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379162": {
       "name": "Perforate",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A7A8BF413E59C060DA6BBE0DAE460C70DE01264A_3379162.png",
+      "icon": "https://render.guildwars2.com/file/A7A8BF413E59C060DA6BBE0DAE460C70DE01264A/3379162.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379165": {
       "name": "Distress",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_08B9D63645B11ACD3404B2F50539EDE8916CEE25_3379165.png",
+      "icon": "https://render.guildwars2.com/file/08B9D63645B11ACD3404B2F50539EDE8916CEE25/3379165.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012930": {
       "name": "Reaper's Shroud",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_795CD8A855B81908E6D37DFE039DE25762DAAAE9_1012930.png",
+      "icon": "https://render.guildwars2.com/file/795CD8A855B81908E6D37DFE039DE25762DAAAE9/1012930.png",
       "traitProc": false,
       "gearProc": false
     },
     "s9999": {
       "name": "Weapon Swap",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_c_ce_Weapon_Swap_Button.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1012934": {
-      "name": "Death's Charge",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B83E6592FE92D10FF73CEB6F4FF5A5F0907F7D4F_1012934.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1012935": {
-      "name": "Infusing Terror",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_9D599AB94261527E79969E35AB6519D9C0396102_1012935.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1012936": {
-      "name": "Terrify",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_780206747069014A400CE6D9922AF5E81EAAA52C_1012936.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1012938": {
-      "name": "Executioner's Scythe",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_3C3D986465B49F38A6DCB560E0E855A75D075EB6_1012938.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1012937": {
-      "name": "Soul Spiral",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_4BFAEBD27404BDCB3A0255F1441560D3772F0CF5_1012937.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1024104": {
-      "name": "Exit Reaper's Shroud",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7D70A5084CD7BE0F90A016E159AAF1A2F8BD0AB4_1024104.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3379166": {
-      "name": "Extirpate",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7209CFEA65160A2F0154D015B12167744AD814FC_3379166.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3379163": {
-      "name": "Addle",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_9EC732C1EB4D50F2183C6D05250A0A6D993AA6D0_3379163.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s220687": {
-      "name": "Ring of Earth (Superior Sigil of Geomancy)",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B79B430645DDF54E6792909A52F5CA40A4911407_220687.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s220689": {
-      "name": "Frost Burst (Superior Sigil of Hydromancy)",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B5F3E2021863079919299707290698504B5C7E90_220689.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103800": {
-      "name": "Dark Pact",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A99518F9D00A760DE474B803522824415141493B_103800.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103037": {
-      "name": "Life Siphon",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_DC2F5B32DF6D77CF2B7C3B9AAF30381FE11A97FE_103037.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3256372": {
-      "name": "Hungering Maelstrom",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_BD32043A63C3B2D84CB23D013F54BAAD477FC2EC_3256372.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3256374": {
-      "name": "Devouring Visage",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_01ABFE520BA87F34DA28D3AA0D2D40CF1CDDAE08_3256374.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3256373": {
-      "name": "Gormandize",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7C0905345815665103A9C5516B7CD70F58D38070_3256373.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3256375": {
-      "name": "Consume",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_66912215141AD753D6080FB6FBC30F0E7AE9B1FE_3256375.png",
+      "icon": "https://wiki.guildwars2.com/images/c/ce/Weapon_Swap_Button.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012933": {
       "name": "Life Rend",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_59F9500BD4CABD990B6C4E68A458805268A1941A_1012933.png",
+      "icon": "https://render.guildwars2.com/file/59F9500BD4CABD990B6C4E68A458805268A1941A/1012933.png",
       "traitProc": false,
       "gearProc": false
     },
-    "s1012931": {
-      "name": "Life Slash",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_37FF121D3DF16CA847D1163CACBC673F575C927E_1012931.png",
+    "s1012934": {
+      "name": "Death's Charge",
+      "icon": "https://render.guildwars2.com/file/B83E6592FE92D10FF73CEB6F4FF5A5F0907F7D4F/1012934.png",
       "traitProc": false,
       "gearProc": false
     },
-    "s1012932": {
-      "name": "Life Reap",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_6DD6D4C7E7B62A75629D260279CC570BCD33C6AA_1012932.png",
+    "s1012935": {
+      "name": "Infusing Terror",
+      "icon": "https://render.guildwars2.com/file/9D599AB94261527E79969E35AB6519D9C0396102/1012935.png",
       "traitProc": false,
       "gearProc": false
     },
-    "s103095": {
-      "name": "Necrotic Slash",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_05EE0A5CE7B645C83F3008FCD8C9AD2002C744D1_103095.png",
+    "s1012936": {
+      "name": "Terrify",
+      "icon": "https://render.guildwars2.com/file/780206747069014A400CE6D9922AF5E81EAAA52C/1012936.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1012938": {
+      "name": "Executioner's Scythe",
+      "icon": "https://render.guildwars2.com/file/3C3D986465B49F38A6DCB560E0E855A75D075EB6/1012938.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1012937": {
+      "name": "Soul Spiral",
+      "icon": "https://render.guildwars2.com/file/4BFAEBD27404BDCB3A0255F1441560D3772F0CF5/1012937.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1024104": {
+      "name": "Exit Reaper's Shroud",
+      "icon": "https://render.guildwars2.com/file/7D70A5084CD7BE0F90A016E159AAF1A2F8BD0AB4/1024104.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3379166": {
+      "name": "Extirpate",
+      "icon": "https://render.guildwars2.com/file/7209CFEA65160A2F0154D015B12167744AD814FC/3379166.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3379163": {
+      "name": "Addle",
+      "icon": "https://render.guildwars2.com/file/9EC732C1EB4D50F2183C6D05250A0A6D993AA6D0/3379163.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379159": {
       "name": "Dark Slash",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_62FAFB94710DF84D160BA0D371B06901A0DF6D06_3379159.png",
+      "icon": "https://render.guildwars2.com/file/62FAFB94710DF84D160BA0D371B06901A0DF6D06/3379159.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s220687": {
+      "name": "Ring of Earth (Superior Sigil of Geomancy)",
+      "icon": "https://render.guildwars2.com/file/B79B430645DDF54E6792909A52F5CA40A4911407/220687.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s220689": {
+      "name": "Frost Burst (Superior Sigil of Hydromancy)",
+      "icon": "https://render.guildwars2.com/file/B5F3E2021863079919299707290698504B5C7E90/220689.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103800": {
+      "name": "Dark Pact",
+      "icon": "https://render.guildwars2.com/file/A99518F9D00A760DE474B803522824415141493B/103800.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103037": {
+      "name": "Life Siphon",
+      "icon": "https://render.guildwars2.com/file/DC2F5B32DF6D77CF2B7C3B9AAF30381FE11A97FE/103037.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3256372": {
+      "name": "Hungering Maelstrom",
+      "icon": "https://render.guildwars2.com/file/BD32043A63C3B2D84CB23D013F54BAAD477FC2EC/3256372.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3256374": {
+      "name": "Devouring Visage",
+      "icon": "https://render.guildwars2.com/file/01ABFE520BA87F34DA28D3AA0D2D40CF1CDDAE08/3256374.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3256373": {
+      "name": "Gormandize",
+      "icon": "https://render.guildwars2.com/file/7C0905345815665103A9C5516B7CD70F58D38070/3256373.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3256375": {
+      "name": "Consume",
+      "icon": "https://render.guildwars2.com/file/66912215141AD753D6080FB6FBC30F0E7AE9B1FE/3256375.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103095": {
+      "name": "Necrotic Slash",
+      "icon": "https://render.guildwars2.com/file/05EE0A5CE7B645C83F3008FCD8C9AD2002C744D1/103095.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1012931": {
+      "name": "Life Slash",
+      "icon": "https://render.guildwars2.com/file/37FF121D3DF16CA847D1163CACBC673F575C927E/1012931.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1012932": {
+      "name": "Life Reap",
+      "icon": "https://render.guildwars2.com/file/6DD6D4C7E7B62A75629D260279CC570BCD33C6AA/1012932.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379160": {
       "name": "Deadly Slice",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_05924CE123EE48985EC17F57A0E627263E576A31_3379160.png",
+      "icon": "https://render.guildwars2.com/file/05924CE123EE48985EC17F57A0E627263E576A31/3379160.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379161": {
       "name": "Sinister Stab",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_37E10170BBC70563DE1F0DF8CA66F11E28412860_3379161.png",
+      "icon": "https://render.guildwars2.com/file/37E10170BBC70563DE1F0DF8CA66F11E28412860/3379161.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103312": {
       "name": "Plaguelands",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_97EC4B6E302F5D79639CA519D25F9A5C2A2DDEC1_103312.png",
+      "icon": "https://render.guildwars2.com/file/97EC4B6E302F5D79639CA519D25F9A5C2A2DDEC1/103312.png",
       "traitProc": false,
       "gearProc": false
     }

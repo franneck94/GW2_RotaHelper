@@ -30,6 +30,13 @@
         1.0
       ],
       [
+        0.525,
+        9999,
+        0.0,
+        1,
+        1.0
+      ],
+      [
         0.642,
         103641,
         0.0,
@@ -80,6 +87,13 @@
       ],
       [
         1.085,
+        9999,
+        0.0,
+        1,
+        1.0
+      ],
+      [
+        1.085,
         3680151,
         841.0,
         1,
@@ -95,6 +109,20 @@
       [
         2.368,
         3679962,
+        0.0,
+        1,
+        1.0
+      ],
+      [
+        2.369,
+        9999,
+        0.0,
+        1,
+        1.0
+      ],
+      [
+        2.484,
+        9999,
         0.0,
         1,
         1.0
@@ -268,6 +296,13 @@
         1.0
       ],
       [
+        11.643,
+        9999,
+        0.0,
+        1,
+        1.0
+      ],
+      [
         12.085,
         3679962,
         0.0,
@@ -402,6 +437,13 @@
       ],
       [
         17.843,
+        9999,
+        0.0,
+        1,
+        1.0
+      ],
+      [
+        17.843,
         3680142,
         483.0,
         1,
@@ -478,9 +520,23 @@
         1.0
       ],
       [
+        21.727,
+        9999,
+        0.0,
+        1,
+        1.0
+      ],
+      [
         22.284,
         3680154,
         201.0,
+        1,
+        1.0
+      ],
+      [
+        22.485,
+        9999,
+        0.0,
         1,
         1.0
       ],
@@ -500,7 +556,21 @@
       ],
       [
         23.768,
+        9999,
+        0.0,
+        1,
+        1.0
+      ],
+      [
+        23.768,
         3679962,
+        0.0,
+        1,
+        1.0
+      ],
+      [
+        24.085,
+        9999,
         0.0,
         1,
         1.0
@@ -612,14 +682,14 @@
       ],
       [
         29.927,
-        3713156,
+        3679962,
         0.0,
         1,
         1.0
       ],
       [
         29.927,
-        3679962,
+        3713156,
         0.0,
         1,
         1.0
@@ -703,14 +773,21 @@
       ],
       [
         33.527,
+        3680156,
+        0.0,
+        1,
+        1.0
+      ],
+      [
+        33.527,
         3680142,
         479.0,
         1,
         1.0
       ],
       [
-        33.527,
-        3680156,
+        33.528,
+        9999,
         0.0,
         1,
         1.0
@@ -835,6 +912,13 @@
         1.0
       ],
       [
+        39.728,
+        9999,
+        0.0,
+        1,
+        1.0
+      ],
+      [
         40.161,
         3679962,
         0.0,
@@ -898,9 +982,23 @@
         1.0
       ],
       [
+        43.686,
+        9999,
+        0.0,
+        1,
+        1.0
+      ],
+      [
         44.245,
         3680154,
         200.0,
+        1,
+        1.0
+      ],
+      [
+        44.445,
+        9999,
+        0.0,
         1,
         1.0
       ],
@@ -926,9 +1024,23 @@
         1.0
       ],
       [
+        45.77,
+        9999,
+        0.0,
+        1,
+        1.0
+      ],
+      [
         45.886,
         3680142,
         476.0,
+        1,
+        1.0
+      ],
+      [
+        45.887,
+        9999,
+        0.0,
         1,
         1.0
       ],
@@ -1109,8 +1221,8 @@
       ],
       [
         55.088,
-        3680142,
-        476.0,
+        9999,
+        0.0,
         1,
         1.0
       ],
@@ -1118,6 +1230,13 @@
         55.088,
         3679962,
         0.0,
+        1,
+        1.0
+      ],
+      [
+        55.088,
+        3680142,
+        476.0,
         1,
         1.0
       ],
@@ -1255,6 +1374,13 @@
         1.0
       ],
       [
+        61.247,
+        9999,
+        0.0,
+        1,
+        1.0
+      ],
+      [
         61.689,
         3679962,
         0.0,
@@ -1318,9 +1444,23 @@
         1.0
       ],
       [
+        65.247,
+        9999,
+        0.0,
+        1,
+        1.0
+      ],
+      [
         65.804,
         3680154,
         201.0,
+        1,
+        1.0
+      ],
+      [
+        66.005,
+        9999,
+        0.0,
         1,
         1.0
       ],
@@ -1341,6 +1481,20 @@
       [
         67.289,
         3679962,
+        0.0,
+        1,
+        1.0
+      ],
+      [
+        67.331,
+        9999,
+        0.0,
+        1,
+        1.0
+      ],
+      [
+        67.489,
+        9999,
         0.0,
         1,
         1.0
@@ -1543,6 +1697,13 @@
       ],
       [
         76.882,
+        9999,
+        0.0,
+        1,
+        1.0
+      ],
+      [
+        76.882,
         3680142,
         483.0,
         1,
@@ -1676,6 +1837,13 @@
       ],
       [
         83.007,
+        9999,
+        0.0,
+        1,
+        1.0
+      ],
+      [
+        83.007,
         3680142,
         474.0,
         1,
@@ -1745,9 +1913,23 @@
         1.0
       ],
       [
+        87.007,
+        9999,
+        0.0,
+        1,
+        1.0
+      ],
+      [
         87.565,
         3680154,
         200.0,
+        1,
+        1.0
+      ],
+      [
+        87.765,
+        9999,
+        0.0,
         1,
         1.0
       ],
@@ -1768,6 +1950,20 @@
       [
         89.048,
         3679962,
+        0.0,
+        1,
+        1.0
+      ],
+      [
+        89.166,
+        9999,
+        0.0,
+        1,
+        1.0
+      ],
+      [
+        89.324,
+        9999,
         0.0,
         1,
         1.0
@@ -1970,6 +2166,13 @@
       ],
       [
         98.608,
+        9999,
+        0.0,
+        1,
+        1.0
+      ],
+      [
+        98.608,
         3680142,
         475.0,
         1,
@@ -2081,6 +2284,13 @@
         1.0
       ],
       [
+        105.008,
+        9999,
+        0.0,
+        1,
+        1.0
+      ],
+      [
         105.442,
         3679962,
         0.0,
@@ -2091,6 +2301,13 @@
         105.567,
         3680151,
         842.0,
+        1,
+        1.0
+      ],
+      [
+        105.568,
+        9999,
+        0.0,
         1,
         1.0
       ],
@@ -2159,6 +2376,13 @@
       ],
       [
         106.926,
+        9999,
+        0.0,
+        1,
+        1.0
+      ],
+      [
+        106.926,
         3680142,
         475.0,
         1,
@@ -2211,175 +2435,175 @@
   "skillMap": {
     "s3680140": {
       "name": "Daring Advance",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_2E24D2089501C663801BF7CC567E1CC0F5714AD7_3680140.png",
+      "icon": "https://render.guildwars2.com/file/2E24D2089501C663801BF7CC567E1CC0F5714AD7/3680140.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3680154": {
       "name": "Piercing Stance",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_E5805F3477ED5618E348043475FFA442C7C791E3_3680154.png",
+      "icon": "https://render.guildwars2.com/file/E5805F3477ED5618E348043475FFA442C7C791E3/3680154.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3375220": {
       "name": "Relic of the Claw",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_19B5DB56E495C70754A8BE3621CADC0FD7402845_3375220.png",
+      "icon": "https://render.guildwars2.com/file/19B5DB56E495C70754A8BE3621CADC0FD7402845/3375220.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3680148": {
       "name": "Luminous Staff",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_06BD9362B2F9FAE403181D0F9BE96A12664C22CA_3680148.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103641": {
-      "name": "Lesser Symbol of Blades",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_E7F5FFA84F0AE4EA0EC5AE54FA365C09925551A0_103641.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3713157": {
-      "name": "Radiant Justice",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_4AA777300AE7D0681907353CA69FBAFD7E649253_3713157.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3713158": {
-      "name": "Radiant Resolve",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_FA9E0C3E1024084F9E0F5505DAD826E242580C58_3713158.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3679962": {
-      "name": "Sovereign of Light",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_111A0EA54101D7C22F57070690139662D0BC5316_3679962.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3680156": {
-      "name": "Effulgent Stance",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_59A7E145B5D6DC4CB9642F80007644791D302FA2_3680156.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3680151": {
-      "name": "Gleaming Blade",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_79B0DCC5E4A0A8BBE04AC0024D01A0F36D0B0C79_3680151.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3680150": {
-      "name": "Lucent Thrust",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1967D3BD670E976B0B554AAE3C0E070E0BF672D8_3680150.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3680142": {
-      "name": "Dazzling Hammer",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_4ECA0C916F5D54C3C12AC135AB5A1E2D4BC792E5_3680142.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3680143": {
-      "name": "Shining Spin",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_2E5878CE9AFA2634D7F6DBAB10389D20C1BFF75E_3680143.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3680146": {
-      "name": "Exit Radiant Forge",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_72EAE7EF5A1F5CBBD815618094F40A3D01A2FB11_3680146.png",
+      "icon": "https://render.guildwars2.com/file/06BD9362B2F9FAE403181D0F9BE96A12664C22CA/3680148.png",
       "traitProc": false,
       "gearProc": false
     },
     "s9999": {
       "name": "Weapon Swap",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_c_ce_Weapon_Swap_Button.png",
+      "icon": "https://wiki.guildwars2.com/images/c/ce/Weapon_Swap_Button.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103641": {
+      "name": "Lesser Symbol of Blades",
+      "icon": "https://render.guildwars2.com/file/E7F5FFA84F0AE4EA0EC5AE54FA365C09925551A0/103641.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3713157": {
+      "name": "Radiant Justice",
+      "icon": "https://render.guildwars2.com/file/4AA777300AE7D0681907353CA69FBAFD7E649253/3713157.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3713158": {
+      "name": "Radiant Resolve",
+      "icon": "https://render.guildwars2.com/file/FA9E0C3E1024084F9E0F5505DAD826E242580C58/3713158.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3679962": {
+      "name": "Sovereign of Light",
+      "icon": "https://render.guildwars2.com/file/111A0EA54101D7C22F57070690139662D0BC5316/3679962.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3680156": {
+      "name": "Effulgent Stance",
+      "icon": "https://render.guildwars2.com/file/59A7E145B5D6DC4CB9642F80007644791D302FA2/3680156.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3680151": {
+      "name": "Gleaming Blade",
+      "icon": "https://render.guildwars2.com/file/79B0DCC5E4A0A8BBE04AC0024D01A0F36D0B0C79/3680151.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3680150": {
+      "name": "Lucent Thrust",
+      "icon": "https://render.guildwars2.com/file/1967D3BD670E976B0B554AAE3C0E070E0BF672D8/3680150.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3680142": {
+      "name": "Dazzling Hammer",
+      "icon": "https://render.guildwars2.com/file/4ECA0C916F5D54C3C12AC135AB5A1E2D4BC792E5/3680142.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3680143": {
+      "name": "Shining Spin",
+      "icon": "https://render.guildwars2.com/file/2E5878CE9AFA2634D7F6DBAB10389D20C1BFF75E/3680143.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3680146": {
+      "name": "Exit Radiant Forge",
+      "icon": "https://render.guildwars2.com/file/72EAE7EF5A1F5CBBD815618094F40A3D01A2FB11/3680146.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012870": {
       "name": "True Shot",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0B0A3D5C61D9DD0619FE032E3E752FB5AE0CE7BE_1012870.png",
+      "icon": "https://render.guildwars2.com/file/0B0A3D5C61D9DD0619FE032E3E752FB5AE0CE7BE/1012870.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012872": {
       "name": "Symbol of Energy",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7DFEE492C091D39ABA7F26020F06FFE0C7A30453_1012872.png",
+      "icon": "https://render.guildwars2.com/file/7DFEE492C091D39ABA7F26020F06FFE0C7A30453/1012872.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012873": {
       "name": "Hunter's Ward",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_BA2C3116B20CF142F70D18394E377A043D3E0E96_1012873.png",
+      "icon": "https://render.guildwars2.com/file/BA2C3116B20CF142F70D18394E377A043D3E0E96/1012873.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103660": {
       "name": "Symbol of Resolution",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B9FC18E67D7FEE5B64F60AB7700E5706CCB51DA6_103660.png",
+      "icon": "https://render.guildwars2.com/file/B9FC18E67D7FEE5B64F60AB7700E5706CCB51DA6/103660.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103574": {
       "name": "Whirling Wrath",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_374A9BB028E19F0B5D04622A33B36FA67E0EC938_103574.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103587": {
-      "name": "Leap of Faith",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C6C1B00FD5191CB2AA311E2205A3D90D9907BB9E_103587.png",
+      "icon": "https://render.guildwars2.com/file/374A9BB028E19F0B5D04622A33B36FA67E0EC938/103574.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103162": {
       "name": "Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_FC80059BFD4258212CAEB303099B0639AF0308CA_103162.png",
+      "icon": "https://render.guildwars2.com/file/FC80059BFD4258212CAEB303099B0639AF0308CA/103162.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103587": {
+      "name": "Leap of Faith",
+      "icon": "https://render.guildwars2.com/file/C6C1B00FD5191CB2AA311E2205A3D90D9907BB9E/103587.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103163": {
       "name": "Vengeful Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_009A1EFE24BB1DBFE44C04E6F0B7A44D9F27033B_103163.png",
+      "icon": "https://render.guildwars2.com/file/009A1EFE24BB1DBFE44C04E6F0B7A44D9F27033B/103163.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103164": {
       "name": "Wrathful Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_50B1BB27B4789637E5ADD30B29976D0D9A4E13E0_103164.png",
+      "icon": "https://render.guildwars2.com/file/50B1BB27B4789637E5ADD30B29976D0D9A4E13E0/103164.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3680147": {
       "name": "Enter Radiant Forge",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C64AE4AF57E83451F763B80C125410773909730A_3680147.png",
+      "icon": "https://render.guildwars2.com/file/C64AE4AF57E83451F763B80C125410773909730A/3680147.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103274": {
       "name": "Binding Blade",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B975D6E5B32392524C034114E2A2201097BFDA35_103274.png",
+      "icon": "https://render.guildwars2.com/file/B975D6E5B32392524C034114E2A2201097BFDA35/103274.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012871": {
       "name": "Deflecting Shot",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_71415F58F7FF445672ADA1DA7BC12576E7FA557B_1012871.png",
+      "icon": "https://render.guildwars2.com/file/71415F58F7FF445672ADA1DA7BC12576E7FA557B/1012871.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3680152": {
       "name": "Glaring Burst",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7E68406FAAC4FFF878CDD307B257C9D6AECE2935_3680152.png",
+      "icon": "https://render.guildwars2.com/file/7E68406FAAC4FFF878CDD307B257C9D6AECE2935/3680152.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3713156": {
       "name": "Radiant Courage",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_61FA2B39C018F8930B38D1FC0FE5CE9C49BA681A_3713156.png",
+      "icon": "https://render.guildwars2.com/file/61FA2B39C018F8930B38D1FC0FE5CE9C49BA681A/3713156.png",
       "traitProc": false,
       "gearProc": false
     }

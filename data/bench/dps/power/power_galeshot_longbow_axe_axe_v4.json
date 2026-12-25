@@ -318,15 +318,15 @@
       ],
       [
         18.6,
-        102828,
-        1876.0,
+        3375220,
+        0.0,
         1,
         1.0
       ],
       [
         18.6,
-        3375220,
-        0.0,
+        102828,
+        1876.0,
         1,
         1.0
       ],
@@ -955,15 +955,15 @@
       ],
       [
         61.872,
-        102828,
-        1924.0,
+        3375220,
+        0.0,
         1,
         1.0
       ],
       [
         61.872,
-        3375220,
-        0.0,
+        102828,
+        1924.0,
         1,
         1.0
       ],
@@ -1277,15 +1277,15 @@
       ],
       [
         83.512,
-        102828,
-        1883.0,
+        3375220,
+        0.0,
         1,
         1.0
       ],
       [
         83.512,
-        3375220,
-        0.0,
+        102828,
+        1883.0,
         1,
         1.0
       ],
@@ -1392,133 +1392,133 @@
   "skillMap": {
     "s103042": {
       "name": "Barrage",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0A4C91B8E60CC4F23BE64DA0AA6C56BF3E330C3B_103042.png",
+      "icon": "https://render.guildwars2.com/file/0A4C91B8E60CC4F23BE64DA0AA6C56BF3E330C3B/103042.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3680189": {
       "name": "Quarry's Peril",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_59A95C37FEB95E03A4C1F853902F553E801DBAA0_3680189.png",
+      "icon": "https://render.guildwars2.com/file/59A95C37FEB95E03A4C1F853902F553E801DBAA0/3680189.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3680190": {
       "name": "Supersonic Arrow",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_FAAE665D2923D696F00F4AB5160D23DADAD0047A_3680190.png",
+      "icon": "https://render.guildwars2.com/file/FAAE665D2923D696F00F4AB5160D23DADAD0047A/3680190.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3375220": {
       "name": "Relic of the Claw",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_19B5DB56E495C70754A8BE3621CADC0FD7402845_3375220.png",
+      "icon": "https://render.guildwars2.com/file/19B5DB56E495C70754A8BE3621CADC0FD7402845/3375220.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3679993": {
       "name": "Wuthering Wind",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_BE5F0405E79D13C89F0D9EF13B1B11479D0C3805_3679993.png",
+      "icon": "https://render.guildwars2.com/file/BE5F0405E79D13C89F0D9EF13B1B11479D0C3805/3679993.png",
       "traitProc": false,
       "gearProc": false
     },
     "s25": {
       "name": "Ranger Pet Spawned",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_thumb_1_11_Activate_Pet.png_25px-Activate_Pet.png",
+      "icon": "https://wiki.guildwars2.com/images/thumb/1/11/Activate_Pet.png/25px-Activate_Pet.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3680194": {
       "name": "Mistral",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_10E31F10E7D84CABF0963FEA12B77EE0BD950E42_3680194.png",
+      "icon": "https://render.guildwars2.com/file/10E31F10E7D84CABF0963FEA12B77EE0BD950E42/3680194.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3680187": {
       "name": "Bluster",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_9A44645021DDF0C10F0D15D0F3900D0FE6E57E69_3680187.png",
+      "icon": "https://render.guildwars2.com/file/9A44645021DDF0C10F0D15D0F3900D0FE6E57E69/3680187.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3680191": {
       "name": "Hawkeye",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7501721702A2453ED62665041490A4069E6FBBC2_3680191.png",
+      "icon": "https://render.guildwars2.com/file/7501721702A2453ED62665041490A4069E6FBBC2/3680191.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3680192": {
       "name": "Dismiss Cyclone Bow",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7414F29508925773FF14E5C67CE9D41C1A13F162_3680192.png",
+      "icon": "https://render.guildwars2.com/file/7414F29508925773FF14E5C67CE9D41C1A13F162/3680192.png",
       "traitProc": false,
       "gearProc": false
     },
     "s9999": {
       "name": "Weapon Swap",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_c_ce_Weapon_Swap_Button.png",
+      "icon": "https://wiki.guildwars2.com/images/c/ce/Weapon_Swap_Button.png",
       "traitProc": false,
       "gearProc": false
     },
     "s102828": {
       "name": "Rapid Fire",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_F74408EC9F2354940976E1E80D46E29C7C693C62_102828.png",
+      "icon": "https://render.guildwars2.com/file/F74408EC9F2354940976E1E80D46E29C7C693C62/102828.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3680195": {
       "name": "Piercing Gales",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_33EE3CB700132B5F39FFAD3AF8DF71F7DAFAFD58_3680195.png",
+      "icon": "https://render.guildwars2.com/file/33EE3CB700132B5F39FFAD3AF8DF71F7DAFAFD58/3680195.png",
       "traitProc": false,
       "gearProc": false
     },
     "s220689": {
       "name": "Frost Burst (Superior Sigil of Hydromancy)",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B5F3E2021863079919299707290698504B5C7E90_220689.png",
+      "icon": "https://render.guildwars2.com/file/B5F3E2021863079919299707290698504B5C7E90/220689.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103986": {
       "name": "Splitblade",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_9D661C490109C13717F95520EF6ED7BB16BE99E3_103986.png",
+      "icon": "https://render.guildwars2.com/file/9D661C490109C13717F95520EF6ED7BB16BE99E3/103986.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103992": {
       "name": "Winter's Bite",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1D6462C04F2B4EB601C8EAF8B80C23046E544AEB_103992.png",
+      "icon": "https://render.guildwars2.com/file/1D6462C04F2B4EB601C8EAF8B80C23046E544AEB/103992.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103903": {
       "name": "Path of Scars",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B5B27723701C39327D2145DEE76579FB007F9344_103903.png",
+      "icon": "https://render.guildwars2.com/file/B5B27723701C39327D2145DEE76579FB007F9344/103903.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3680193": {
       "name": "Summon Cyclone Bow",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C7793DFF786C7FE2EC4BF593C0094E07FBE7A943_3680193.png",
+      "icon": "https://render.guildwars2.com/file/C7793DFF786C7FE2EC4BF593C0094E07FBE7A943/3680193.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3680188": {
       "name": "Fleeting Zephyr",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0E637BE86BAC51085AF40241E9AA9BCFBC2CD3B6_3680188.png",
+      "icon": "https://render.guildwars2.com/file/0E637BE86BAC51085AF40241E9AA9BCFBC2CD3B6/3680188.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3680186": {
       "name": "Keen Shot",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_CCBDB172EC3A512C45A9125405AE11993CCCC1A4_3680186.png",
+      "icon": "https://render.guildwars2.com/file/CCBDB172EC3A512C45A9125405AE11993CCCC1A4/3680186.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103251": {
       "name": "Point-Blank Shot",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0C976CDCD10C3A7F4E54CABDC09ABEB6C1CB230D_103251.png",
+      "icon": "https://render.guildwars2.com/file/0C976CDCD10C3A7F4E54CABDC09ABEB6C1CB230D/103251.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3680184": {
       "name": "Perfect Storm",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_77FF6D547ED0B09DACB8F5CDDA9424980D4045AD_3680184.png",
+      "icon": "https://render.guildwars2.com/file/77FF6D547ED0B09DACB8F5CDDA9424980D4045AD/3680184.png",
       "traitProc": false,
       "gearProc": false
     }

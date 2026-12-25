@@ -1221,14 +1221,14 @@
       ],
       [
         67.711,
-        1770393,
+        1770396,
         0.0,
         1,
         1.0
       ],
       [
         67.711,
-        1770396,
+        1770393,
         0.0,
         1,
         1.0
@@ -1714,187 +1714,187 @@
   "skillMap": {
     "s1770411": {
       "name": "Laser Disk",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A01806176C59A9D0E80A5A7F5BAC2B7C96E51DC6_1770411.png",
+      "icon": "https://render.guildwars2.com/file/A01806176C59A9D0E80A5A7F5BAC2B7C96E51DC6/1770411.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3122349": {
       "name": "Relic of Fireworks",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_2999CCF7C94267B2EE3DDA7459050864622927C9_3122349.png",
+      "icon": "https://render.guildwars2.com/file/2999CCF7C94267B2EE3DDA7459050864622927C9/3122349.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103091": {
       "name": "Explosive Entrance",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_02A02091B1EBDB782719EB6AE56F01E6372C500D_103091.png",
+      "icon": "https://render.guildwars2.com/file/02A02091B1EBDB782719EB6AE56F01E6372C500D/103091.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770408": {
       "name": "Refraction Cutter",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C571A742D055DCA81F6FD70D38C0409DDC9ABEE5_1770408.png",
+      "icon": "https://render.guildwars2.com/file/C571A742D055DCA81F6FD70D38C0409DDC9ABEE5/1770408.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103407": {
       "name": "Blowtorch",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_061D48DCAC954D91D8F8BD7F6B193201A695F92F_103407.png",
+      "icon": "https://render.guildwars2.com/file/061D48DCAC954D91D8F8BD7F6B193201A695F92F/103407.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770391": {
       "name": "Engage Photon Forge",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1C35CD2D504EC3C5D25C43DFF808956751713E72_1770391.png",
+      "icon": "https://render.guildwars2.com/file/1C35CD2D504EC3C5D25C43DFF808956751713E72/1770391.png",
       "traitProc": false,
       "gearProc": false
     },
     "s9999": {
       "name": "Weapon Swap",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_c_ce_Weapon_Swap_Button.png",
+      "icon": "https://wiki.guildwars2.com/images/c/ce/Weapon_Swap_Button.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770402": {
       "name": "Corona Burst",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_F65FCF1C913159D3E72B73CB0203C102A27E10DB_1770402.png",
+      "icon": "https://render.guildwars2.com/file/F65FCF1C913159D3E72B73CB0203C102A27E10DB/1770402.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770412": {
       "name": "Photon Wall",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_17FCB62A75625CDE2DC279FB9209D65974C8F435_1770412.png",
+      "icon": "https://render.guildwars2.com/file/17FCB62A75625CDE2DC279FB9209D65974C8F435/1770412.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103294": {
       "name": "Grenade Barrage",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_5B2AB667667749BC1BC7AEFD27362E3E0E0F2FE6_103294.png",
+      "icon": "https://render.guildwars2.com/file/5B2AB667667749BC1BC7AEFD27362E3E0E0F2FE6/103294.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770398": {
       "name": "Light Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_F42AE073CD260A5A14BE304D2D60EBA7F2F8FF64_1770398.png",
+      "icon": "https://render.guildwars2.com/file/F42AE073CD260A5A14BE304D2D60EBA7F2F8FF64/1770398.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770399": {
       "name": "Bright Slash",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_427D5FB516D8E05016AA4AB8B228D40CA3226CE1_1770399.png",
+      "icon": "https://render.guildwars2.com/file/427D5FB516D8E05016AA4AB8B228D40CA3226CE1/1770399.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770400": {
       "name": "Flash Cutter",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_EF04A72D9336FE56EC730E460C114CAD2B04080E_1770400.png",
+      "icon": "https://render.guildwars2.com/file/EF04A72D9336FE56EC730E460C114CAD2B04080E/1770400.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770413": {
       "name": "Launch Wall",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0B07BD5AD1FA7107A97DB35A22A17E73FB989824_1770413.png",
+      "icon": "https://render.guildwars2.com/file/0B07BD5AD1FA7107A97DB35A22A17E73FB989824/1770413.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770387": {
       "name": "Prime Light Beam",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_80052B4C12919318036326D6D2A579C76867DF1B_1770387.png",
+      "icon": "https://render.guildwars2.com/file/80052B4C12919318036326D6D2A579C76867DF1B/1770387.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770403": {
       "name": "Photon Blitz",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_BCB4AFB0D811083A5FDF03F0493B67EA1D676C1A_1770403.png",
+      "icon": "https://render.guildwars2.com/file/BCB4AFB0D811083A5FDF03F0493B67EA1D676C1A/1770403.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770396": {
       "name": "Particle Accelerator",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1C03EBDDD56EC42F4E42DB5BA9E2CB0AFAA1AFE6_1770396.png",
+      "icon": "https://render.guildwars2.com/file/1C03EBDDD56EC42F4E42DB5BA9E2CB0AFAA1AFE6/1770396.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770389": {
       "name": "Deactivate Photon Forge",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_2B65387C32A4AE09D67AF9D438BA4B4C09A24EE4_1770389.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103396": {
-      "name": "Grenade Kit",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C2A603094B5709BE213D391AFD4D33293C19EA38_103396.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s102830": {
-      "name": "Shrapnel Grenade",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_467E6BF83D152F95BC5D0B3573F4D2D71F5A4BFA_102830.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103103": {
-      "name": "Freeze Grenade",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_D95F525D4F2898CDE205CCACE09FD35FEA78B6DD_103103.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103172": {
-      "name": "Poison Grenade",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_D7236B1D9176DBEEA8C4570AE04965E902B14502_103172.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103187": {
-      "name": "Glue Shot",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_AA05DE91B26C2926046495CE0293966A3C1EA492_103187.png",
+      "icon": "https://render.guildwars2.com/file/2B65387C32A4AE09D67AF9D438BA4B4C09A24EE4/1770389.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770405": {
       "name": "Sun Edge",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_136E9A23E326BE1D67FAD6793A6253024204A6E5_1770405.png",
+      "icon": "https://render.guildwars2.com/file/136E9A23E326BE1D67FAD6793A6253024204A6E5/1770405.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103396": {
+      "name": "Grenade Kit",
+      "icon": "https://render.guildwars2.com/file/C2A603094B5709BE213D391AFD4D33293C19EA38/103396.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s102830": {
+      "name": "Shrapnel Grenade",
+      "icon": "https://render.guildwars2.com/file/467E6BF83D152F95BC5D0B3573F4D2D71F5A4BFA/102830.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103103": {
+      "name": "Freeze Grenade",
+      "icon": "https://render.guildwars2.com/file/D95F525D4F2898CDE205CCACE09FD35FEA78B6DD/103103.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103172": {
+      "name": "Poison Grenade",
+      "icon": "https://render.guildwars2.com/file/D7236B1D9176DBEEA8C4570AE04965E902B14502/103172.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103187": {
+      "name": "Glue Shot",
+      "icon": "https://render.guildwars2.com/file/AA05DE91B26C2926046495CE0293966A3C1EA492/103187.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770406": {
       "name": "Sun Ripper",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_004244480A0828CE033FB575C8FA3A566A016C58_1770406.png",
+      "icon": "https://render.guildwars2.com/file/004244480A0828CE033FB575C8FA3A566A016C58/1770406.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770407": {
       "name": "Gleam Saber",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_DA9AC63DCF633A5D2806C37EB5C0E105C01DD7AC_1770407.png",
+      "icon": "https://render.guildwars2.com/file/DA9AC63DCF633A5D2806C37EB5C0E105C01DD7AC/1770407.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770393": {
       "name": "Blade Burst",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1C472B68AAFFA6E50C29524CC7EF5B6AB5532803_1770393.png",
+      "icon": "https://render.guildwars2.com/file/1C472B68AAFFA6E50C29524CC7EF5B6AB5532803/1770393.png",
       "traitProc": false,
       "gearProc": false
     },
     "s699526": {
       "name": "Static Shock",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C79E3806E41C32ABA80D6BCC274123F10BCF1AD7_699526.png",
+      "icon": "https://render.guildwars2.com/file/C79E3806E41C32ABA80D6BCC274123F10BCF1AD7/699526.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770409": {
       "name": "Radiant Arc",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A57A38790F3B7AE905B60AB2E172DC0C437125EA_1770409.png",
+      "icon": "https://render.guildwars2.com/file/A57A38790F3B7AE905B60AB2E172DC0C437125EA/1770409.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103423": {
       "name": "Grenade",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_99C41308F9993ED99233525FA009C203E50A6CAF_103423.png",
+      "icon": "https://render.guildwars2.com/file/99C41308F9993ED99233525FA009C203E50A6CAF/103423.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770392": {
       "name": "Overheat",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_5DC4E10CE03E4D78EFACEEDB6F5FCF4F206BA7E3_1770392.png",
+      "icon": "https://render.guildwars2.com/file/5DC4E10CE03E4D78EFACEEDB6F5FCF4F206BA7E3/1770392.png",
       "traitProc": false,
       "gearProc": false
     }

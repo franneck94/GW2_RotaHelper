@@ -57,39 +57,5 @@
                 "gcc"
             ]
         },
-        {
-            "label": "get_html_logs",
-            "type": "shell",
-            "command": "python",
-            "args": [
-                "scripts/get_html_logs.py"
-            ],
-            "problemMatcher": [
-                "gcc"
-            ]
-        },
-        {
-            "label": "get_html_logs (manual)",
-            "type": "shell",
-            "command": "python",
-            "args": [
-                "scripts/get_html_logs.py",
-                "--manual"
-            ],
-            "problemMatcher": [
-                "gcc"
-            ]
-        },
-        {
-            "label": "html_log_to_json",
-            "type": "shell",
-            "command": "python",
-            "args": [
-                "scripts/html_log_to_json.py"
-            ],
-            "problemMatcher": [
-                "gcc"
-            ]
-        },
     ]
 }

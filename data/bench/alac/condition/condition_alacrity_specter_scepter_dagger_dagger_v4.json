@@ -2026,15 +2026,15 @@
       ],
       [
         110.117,
-        2503751,
-        399.0,
+        2175069,
+        0.0,
         1,
         1.0
       ],
       [
         110.117,
-        2175069,
-        0.0,
+        2503751,
+        399.0,
         1,
         1.0
       ],
@@ -2442,103 +2442,103 @@
   "skillMap": {
     "s2503748": {
       "name": "Siphon",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C6D7F7A40A041D52D15E595D3DA59F24B8B1A6E9_2503748.png",
+      "icon": "https://render.guildwars2.com/file/C6D7F7A40A041D52D15E595D3DA59F24B8B1A6E9/2503748.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2175069": {
       "name": "Thousand Needles",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_2E9B1FD2687F76E4CDF00ADF04B6AB07CE7CD880_2175069.png",
+      "icon": "https://render.guildwars2.com/file/2E9B1FD2687F76E4CDF00ADF04B6AB07CE7CD880/2175069.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2175070": {
       "name": "Prepare Thousand Needles",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_F0A856B0596935DC9BF4FBCA95069D75264B5570_2175070.png",
+      "icon": "https://render.guildwars2.com/file/F0A856B0596935DC9BF4FBCA95069D75264B5570/2175070.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2503737": {
       "name": "Enter Shadow Shroud",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0A93EB27CFAE0291F0D009E15B4545DD7D054A28_2503737.png",
+      "icon": "https://render.guildwars2.com/file/0A93EB27CFAE0291F0D009E15B4545DD7D054A28/2503737.png",
       "traitProc": false,
       "gearProc": false
     },
     "s9999": {
       "name": "Weapon Swap",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_c_ce_Weapon_Swap_Button.png",
+      "icon": "https://wiki.guildwars2.com/images/c/ce/Weapon_Swap_Button.png",
       "traitProc": false,
       "gearProc": false
     },
     "s220686": {
       "name": "Doom",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_6CE4D1D6E5392C4CC8BACA595E3393EBF208BEED_220686.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s2503740": {
-      "name": "Grasping Shadows",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_069BBE2DDF56A0C0565D475E1715157A514FABD3_2503740.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s2503738": {
-      "name": "Eternal Night",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_D6CB992E12F0BCB2984C3FEA066FA1B7A077752A_2503738.png",
+      "icon": "https://render.guildwars2.com/file/6CE4D1D6E5392C4CC8BACA595E3393EBF208BEED/220686.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2503741": {
       "name": "Haunt Shot",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_409264A2535956BCFDD9CA608008A79FB027F06E_2503741.png",
+      "icon": "https://render.guildwars2.com/file/409264A2535956BCFDD9CA608008A79FB027F06E/2503741.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s2503740": {
+      "name": "Grasping Shadows",
+      "icon": "https://render.guildwars2.com/file/069BBE2DDF56A0C0565D475E1715157A514FABD3/2503740.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s2503738": {
+      "name": "Eternal Night",
+      "icon": "https://render.guildwars2.com/file/D6CB992E12F0BCB2984C3FEA066FA1B7A077752A/2503738.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2503739": {
       "name": "Exit Shadow Shroud",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_44F8D2065727B25C7DA9D5E52065D1A86CC6330F_2503739.png",
+      "icon": "https://render.guildwars2.com/file/44F8D2065727B25C7DA9D5E52065D1A86CC6330F/2503739.png",
       "traitProc": false,
       "gearProc": false
     },
     "s220687": {
       "name": "Ring of Earth (Superior Sigil of Geomancy)",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B79B430645DDF54E6792909A52F5CA40A4911407_220687.png",
+      "icon": "https://render.guildwars2.com/file/B79B430645DDF54E6792909A52F5CA40A4911407/220687.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2503751": {
       "name": "Twilight Combo",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_FB0F9FF5A67F57F8E8B0D8B20F0F53D0CEBDF317_2503751.png",
+      "icon": "https://render.guildwars2.com/file/FB0F9FF5A67F57F8E8B0D8B20F0F53D0CEBDF317/2503751.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2503744": {
       "name": "Shadow Bolt",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_D6D1A6997E0E07ECC3A2CF61C0AC054B2102A369_2503744.png",
+      "icon": "https://render.guildwars2.com/file/D6D1A6997E0E07ECC3A2CF61C0AC054B2102A369/2503744.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2503735": {
       "name": "Double Bolt",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C7D7DF4CB2E9D52E4EDF735627063F0C41A878AC_2503735.png",
+      "icon": "https://render.guildwars2.com/file/C7D7DF4CB2E9D52E4EDF735627063F0C41A878AC/2503735.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2503749": {
       "name": "Triple Bolt",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C505F1FEF4DAFA05126CF14D1B0CDC2511F8CEEB_2503749.png",
+      "icon": "https://render.guildwars2.com/file/C505F1FEF4DAFA05126CF14D1B0CDC2511F8CEEB/2503749.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2503755": {
       "name": "Well of Sorrow",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_494191F4140194C74A1AC0CCF137710290364CA7_2503755.png",
+      "icon": "https://render.guildwars2.com/file/494191F4140194C74A1AC0CCF137710290364CA7/2503755.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103513": {
       "name": "Spider Venom",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_39320C2D4AED963861F4540F59AEBB5E05AD2E1C_103513.png",
+      "icon": "https://render.guildwars2.com/file/39320C2D4AED963861F4540F59AEBB5E05AD2E1C/103513.png",
       "traitProc": false,
       "gearProc": false
     }

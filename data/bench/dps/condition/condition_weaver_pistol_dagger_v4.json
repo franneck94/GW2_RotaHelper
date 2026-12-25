@@ -4,7 +4,7 @@
       [
         -0.438,
         103340,
-        0.0,
+        518.0,
         1,
         1.0
       ],
@@ -18,14 +18,14 @@
       [
         0.08,
         3256328,
-        0.0,
+        520.0,
         1,
         1.0
       ],
       [
         0.6,
         3256334,
-        0.0,
+        442.0,
         1,
         1.0
       ],
@@ -39,20 +39,27 @@
       [
         1.042,
         3256340,
-        0.0,
+        482.0,
         1,
         1.0
       ],
       [
         1.524,
         3256329,
-        0.0,
+        512.0,
         1,
         1.0
       ],
       [
         2.036,
         102976,
+        962.0,
+        1,
+        1.0
+      ],
+      [
+        2.44,
+        1012316,
         0.0,
         1,
         1.0
@@ -65,23 +72,16 @@
         1.0
       ],
       [
-        2.44,
-        1012316,
-        0.0,
-        1,
-        1.0
-      ],
-      [
         2.998,
         103183,
-        0.0,
+        480.0,
         1,
         1.0
       ],
       [
         3.478,
         3256335,
-        0.0,
+        686.0,
         1,
         1.0
       ],
@@ -95,7 +95,7 @@
       [
         4.164,
         103352,
-        0.0,
+        514.0,
         1,
         1.0
       ],
@@ -109,7 +109,7 @@
       [
         4.678,
         3256328,
-        0.0,
+        520.0,
         1,
         1.0
       ],
@@ -123,14 +123,14 @@
       [
         5.198,
         103296,
-        0.0,
+        570.0,
         1,
         1.0
       ],
       [
         5.768,
         3256324,
-        0.0,
+        428.0,
         1,
         1.0
       ],
@@ -151,70 +151,70 @@
       [
         6.276,
         102975,
-        0.0,
+        688.0,
         1,
         1.0
       ],
       [
         6.964,
         3256324,
-        0.0,
+        514.0,
         1,
         1.0
       ],
       [
         7.478,
         3256324,
-        0.0,
+        520.0,
         1,
         1.0
       ],
       [
         7.999,
         3256324,
-        0.0,
+        522.0,
         1,
         1.0
       ],
       [
         8.52,
         3256324,
-        0.0,
+        524.0,
         1,
         1.0
       ],
       [
         9.158,
         3256328,
-        0.0,
+        526.0,
         1,
         1.0
       ],
       [
         9.684,
         3256334,
-        0.0,
+        440.0,
         1,
         1.0
       ],
       [
         10.124,
         103340,
-        0.0,
+        522.0,
         1,
         1.0
       ],
       [
         10.646,
         3256327,
-        0.0,
+        350.0,
         1,
         1.0
       ],
       [
         10.996,
         3256338,
-        0.0,
+        566.0,
         1,
         1.0
       ],
@@ -228,28 +228,28 @@
       [
         11.562,
         3256329,
-        0.0,
+        522.0,
         1,
         1.0
       ],
       [
         12.084,
         3256339,
-        0.0,
+        634.0,
         1,
         1.0
       ],
       [
         12.718,
         103332,
-        0.0,
+        118.0,
         1,
         1.0
       ],
       [
         12.836,
         3256325,
-        0.0,
+        402.0,
         1,
         1.0
       ],
@@ -270,21 +270,21 @@
       [
         13.356,
         103183,
-        0.0,
+        486.0,
         1,
         1.0
       ],
       [
         13.842,
         3256335,
-        0.0,
+        678.0,
         1,
         1.0
       ],
       [
         14.52,
         3256325,
-        0.0,
+        438.0,
         1,
         1.0
       ],
@@ -298,7 +298,7 @@
       [
         15.04,
         3256328,
-        0.0,
+        522.0,
         1,
         1.0
       ],
@@ -319,14 +319,14 @@
       [
         15.562,
         3256340,
-        0.0,
+        476.0,
         1,
         1.0
       ],
       [
         16.038,
         3256324,
-        0.0,
+        524.0,
         1,
         1.0
       ],
@@ -347,28 +347,28 @@
       [
         16.676,
         102976,
-        0.0,
+        966.0,
         1,
         1.0
       ],
       [
         17.642,
         102975,
-        0.0,
+        674.0,
         1,
         1.0
       ],
       [
         18.316,
         3256334,
-        0.0,
+        446.0,
         1,
         1.0
       ],
       [
         18.762,
         3256330,
-        0.0,
+        1000.0,
         1,
         1.0
       ],
@@ -389,6 +389,13 @@
       [
         19.762,
         3256336,
+        516.0,
+        1,
+        1.0
+      ],
+      [
+        19.88,
+        1012316,
         0.0,
         1,
         1.0
@@ -401,51 +408,44 @@
         1.0
       ],
       [
-        19.88,
-        1012316,
-        0.0,
-        1,
-        1.0
-      ],
-      [
         20.278,
         103340,
-        0.0,
+        520.0,
         1,
         1.0
       ],
       [
         20.798,
         3256329,
-        0.0,
+        518.0,
         1,
         1.0
       ],
       [
         21.316,
         103352,
-        0.0,
+        556.0,
         1,
         1.0
       ],
       [
         21.872,
         103296,
-        0.0,
+        524.0,
         1,
         1.0
       ],
       [
         22.396,
         3256335,
-        0.0,
+        688.0,
         1,
         1.0
       ],
       [
         23.084,
         3256325,
-        0.0,
+        516.0,
         1,
         1.0
       ],
@@ -459,7 +459,7 @@
       [
         23.644,
         103183,
-        0.0,
+        480.0,
         1,
         1.0
       ],
@@ -473,7 +473,7 @@
       [
         24.124,
         3256328,
-        0.0,
+        516.0,
         1,
         1.0
       ],
@@ -487,35 +487,35 @@
       [
         24.64,
         3256324,
-        0.0,
+        526.0,
         1,
         1.0
       ],
       [
         25.166,
         3256324,
-        0.0,
+        520.0,
         1,
         1.0
       ],
       [
         25.686,
         3256324,
-        0.0,
+        510.0,
         1,
         1.0
       ],
       [
         26.196,
         3256324,
-        0.0,
+        408.0,
         1,
         1.0
       ],
       [
         26.718,
         3256334,
-        0.0,
+        440.0,
         1,
         1.0
       ],
@@ -529,41 +529,48 @@
       [
         27.158,
         3256340,
-        0.0,
+        492.0,
         1,
         1.0
       ],
       [
         27.65,
         3256329,
-        0.0,
+        510.0,
         1,
         1.0
       ],
       [
         28.16,
         3256325,
-        0.0,
+        520.0,
         1,
         1.0
       ],
       [
         28.68,
         102975,
-        0.0,
+        678.0,
         1,
         1.0
       ],
       [
         29.358,
         3256325,
-        0.0,
+        526.0,
         1,
         1.0
       ],
       [
         29.884,
         3256325,
+        516.0,
+        1,
+        1.0
+      ],
+      [
+        30.156,
+        1012316,
         0.0,
         1,
         1.0
@@ -576,51 +583,44 @@
         1.0
       ],
       [
-        30.156,
-        1012316,
-        0.0,
-        1,
-        1.0
-      ],
-      [
         30.484,
         103340,
-        0.0,
+        520.0,
         1,
         1.0
       ],
       [
         31.004,
         3256335,
-        0.0,
+        674.0,
         1,
         1.0
       ],
       [
         31.678,
         3256325,
-        0.0,
+        398.0,
         1,
         1.0
       ],
       [
         32.202,
         3256329,
-        0.0,
+        518.0,
         1,
         1.0
       ],
       [
         32.72,
         3256325,
-        0.0,
+        522.0,
         1,
         1.0
       ],
       [
         33.242,
         3256325,
-        0.0,
+        518.0,
         1,
         1.0
       ],
@@ -634,7 +634,7 @@
       [
         33.806,
         3256328,
-        0.0,
+        512.0,
         1,
         1.0
       ],
@@ -648,21 +648,21 @@
       [
         34.318,
         103352,
-        0.0,
+        520.0,
         1,
         1.0
       ],
       [
         34.838,
         103183,
-        0.0,
+        486.0,
         1,
         1.0
       ],
       [
         35.324,
         103296,
-        0.0,
+        556.0,
         1,
         1.0
       ],
@@ -676,28 +676,28 @@
       [
         35.88,
         3256324,
-        0.0,
+        524.0,
         1,
         1.0
       ],
       [
         36.404,
         3256324,
-        0.0,
+        518.0,
         1,
         1.0
       ],
       [
         36.922,
         3256324,
-        0.0,
+        394.0,
         1,
         1.0
       ],
       [
         37.438,
         3256340,
-        0.0,
+        486.0,
         1,
         1.0
       ],
@@ -718,42 +718,42 @@
       [
         37.924,
         102976,
-        0.0,
+        952.0,
         1,
         1.0
       ],
       [
         38.876,
         3256334,
-        0.0,
+        440.0,
         1,
         1.0
       ],
       [
         39.316,
         3256328,
-        0.0,
+        450.0,
         1,
         1.0
       ],
       [
         39.836,
         102975,
-        0.0,
+        680.0,
         1,
         1.0
       ],
       [
         40.762,
         103340,
-        0.0,
+        514.0,
         1,
         1.0
       ],
       [
         41.276,
         3256343,
-        0.0,
+        484.0,
         1,
         1.0
       ],
@@ -774,13 +774,20 @@
       [
         41.76,
         3256336,
-        0.0,
+        524.0,
         1,
         1.0
       ],
       [
         42.284,
         3256330,
+        994.0,
+        1,
+        1.0
+      ],
+      [
+        42.48,
+        1012316,
         0.0,
         1,
         1.0
@@ -793,44 +800,37 @@
         1.0
       ],
       [
-        42.48,
-        1012316,
-        0.0,
-        1,
-        1.0
-      ],
-      [
         43.278,
         3256335,
-        0.0,
+        684.0,
         1,
         1.0
       ],
       [
         43.962,
         3256329,
-        0.0,
+        520.0,
         1,
         1.0
       ],
       [
         44.482,
         3256325,
-        0.0,
+        520.0,
         1,
         1.0
       ],
       [
         45.036,
         103183,
-        0.0,
+        482.0,
         1,
         1.0
       ],
       [
         45.518,
         3256325,
-        0.0,
+        522.0,
         1,
         1.0
       ],
@@ -851,7 +851,7 @@
       [
         46.04,
         3256324,
-        0.0,
+        520.0,
         1,
         1.0
       ],
@@ -865,35 +865,35 @@
       [
         46.56,
         3256324,
-        0.0,
+        520.0,
         1,
         1.0
       ],
       [
         47.124,
         3256334,
-        0.0,
+        432.0,
         1,
         1.0
       ],
       [
         47.556,
         3256328,
-        0.0,
+        520.0,
         1,
         1.0
       ],
       [
         48.076,
         3256324,
-        0.0,
+        526.0,
         1,
         1.0
       ],
       [
         48.602,
         3256324,
-        0.0,
+        524.0,
         1,
         1.0
       ],
@@ -907,41 +907,48 @@
       [
         49.322,
         3256340,
-        0.0,
+        478.0,
         1,
         1.0
       ],
       [
         49.8,
         3256329,
-        0.0,
+        522.0,
         1,
         1.0
       ],
       [
         50.322,
         103352,
-        0.0,
+        474.0,
         1,
         1.0
       ],
       [
         50.796,
         102975,
-        0.0,
+        688.0,
         1,
         1.0
       ],
       [
         51.484,
         103340,
-        0.0,
+        516.0,
         1,
         1.0
       ],
       [
         52.0,
         102976,
+        960.0,
+        1,
+        1.0
+      ],
+      [
+        52.364,
+        1012316,
         0.0,
         1,
         1.0
@@ -954,44 +961,37 @@
         1.0
       ],
       [
-        52.364,
-        1012316,
-        0.0,
-        1,
-        1.0
-      ],
-      [
         52.96,
         3256335,
-        0.0,
+        678.0,
         1,
         1.0
       ],
       [
         53.638,
         103296,
-        0.0,
+        566.0,
         1,
         1.0
       ],
       [
         54.204,
         3256329,
-        0.0,
+        512.0,
         1,
         1.0
       ],
       [
         54.716,
         3256325,
-        0.0,
+        490.0,
         1,
         1.0
       ],
       [
         55.206,
         103183,
-        0.0,
+        478.0,
         1,
         1.0
       ],
@@ -1005,7 +1005,7 @@
       [
         55.882,
         3256328,
-        0.0,
+        514.0,
         1,
         1.0
       ],
@@ -1019,21 +1019,21 @@
       [
         56.396,
         3256324,
-        0.0,
+        528.0,
         1,
         1.0
       ],
       [
         56.924,
         3256324,
-        0.0,
+        514.0,
         1,
         1.0
       ],
       [
         57.438,
         3256324,
-        0.0,
+        526.0,
         1,
         1.0
       ],
@@ -1047,28 +1047,28 @@
       [
         57.964,
         3256324,
-        0.0,
+        516.0,
         1,
         1.0
       ],
       [
         58.48,
         3256324,
-        0.0,
+        518.0,
         1,
         1.0
       ],
       [
         58.998,
         3256324,
-        0.0,
+        518.0,
         1,
         1.0
       ],
       [
         59.596,
         3256340,
-        0.0,
+        486.0,
         1,
         1.0
       ],
@@ -1089,49 +1089,49 @@
       [
         60.082,
         3256334,
-        0.0,
+        438.0,
         1,
         1.0
       ],
       [
         60.52,
         3256328,
-        0.0,
+        522.0,
         1,
         1.0
       ],
       [
         61.042,
         3256324,
-        0.0,
+        514.0,
         1,
         1.0
       ],
       [
         61.758,
         102975,
-        0.0,
+        684.0,
         1,
         1.0
       ],
       [
         62.442,
         103340,
-        0.0,
+        514.0,
         1,
         1.0
       ],
       [
         63.124,
         3256343,
-        0.0,
+        476.0,
         1,
         1.0
       ],
       [
         63.6,
         3256330,
-        0.0,
+        1004.0,
         1,
         1.0
       ],
@@ -1152,6 +1152,13 @@
       [
         64.604,
         3256336,
+        518.0,
+        1,
+        1.0
+      ],
+      [
+        64.722,
+        1012316,
         0.0,
         1,
         1.0
@@ -1164,44 +1171,37 @@
         1.0
       ],
       [
-        64.722,
-        1012316,
-        0.0,
-        1,
-        1.0
-      ],
-      [
         65.122,
         3256335,
-        0.0,
+        676.0,
         1,
         1.0
       ],
       [
         65.798,
         103352,
-        0.0,
+        526.0,
         1,
         1.0
       ],
       [
         66.324,
         103183,
-        0.0,
+        478.0,
         1,
         1.0
       ],
       [
         66.802,
         3256329,
-        0.0,
+        516.0,
         1,
         1.0
       ],
       [
         67.318,
         103296,
-        0.0,
+        564.0,
         1,
         1.0
       ],
@@ -1215,7 +1215,7 @@
       [
         67.882,
         3256325,
-        0.0,
+        438.0,
         1,
         1.0
       ],
@@ -1236,7 +1236,7 @@
       [
         68.4,
         102976,
-        0.0,
+        958.0,
         1,
         1.0
       ],
@@ -1250,42 +1250,42 @@
       [
         69.358,
         3256334,
-        0.0,
+        446.0,
         1,
         1.0
       ],
       [
         69.804,
         3256328,
-        0.0,
+        514.0,
         1,
         1.0
       ],
       [
         70.318,
         3256324,
-        0.0,
+        520.0,
         1,
         1.0
       ],
       [
         70.838,
         3256324,
-        0.0,
+        518.0,
         1,
         1.0
       ],
       [
         71.356,
         3256324,
-        0.0,
+        366.0,
         1,
         1.0
       ],
       [
         71.876,
         1770326,
-        0.0,
+        800.0,
         1,
         1.0
       ],
@@ -1299,21 +1299,21 @@
       [
         72.716,
         103340,
-        0.0,
+        520.0,
         1,
         1.0
       ],
       [
         73.236,
         3256329,
-        0.0,
+        400.0,
         1,
         1.0
       ],
       [
         73.758,
         102975,
-        0.0,
+        684.0,
         1,
         1.0
       ],
@@ -1334,21 +1334,21 @@
       [
         74.442,
         3256335,
-        0.0,
+        682.0,
         1,
         1.0
       ],
       [
         75.124,
         3256325,
-        0.0,
+        514.0,
         1,
         1.0
       ],
       [
         75.638,
         3256325,
-        0.0,
+        440.0,
         1,
         1.0
       ],
@@ -1362,7 +1362,7 @@
       [
         76.158,
         3256328,
-        0.0,
+        526.0,
         1,
         1.0
       ],
@@ -1376,21 +1376,21 @@
       [
         76.684,
         103183,
-        0.0,
+        478.0,
         1,
         1.0
       ],
       [
         77.162,
         3256340,
-        0.0,
+        476.0,
         1,
         1.0
       ],
       [
         77.638,
         3256324,
-        0.0,
+        400.0,
         1,
         1.0
       ],
@@ -1411,21 +1411,21 @@
       [
         78.162,
         3256334,
-        0.0,
+        444.0,
         1,
         1.0
       ],
       [
         78.606,
         103352,
-        0.0,
+        512.0,
         1,
         1.0
       ],
       [
         79.118,
         3256324,
-        0.0,
+        520.0,
         1,
         1.0
       ],
@@ -1439,21 +1439,21 @@
       [
         79.638,
         3256324,
-        0.0,
+        526.0,
         1,
         1.0
       ],
       [
         80.164,
         3256324,
-        0.0,
+        392.0,
         1,
         1.0
       ],
       [
         80.686,
         3256328,
-        0.0,
+        514.0,
         1,
         1.0
       ],
@@ -1467,21 +1467,21 @@
       [
         81.2,
         3256329,
-        0.0,
+        516.0,
         1,
         1.0
       ],
       [
         81.716,
         3256325,
-        0.0,
+        524.0,
         1,
         1.0
       ],
       [
         82.282,
         102976,
-        0.0,
+        956.0,
         1,
         1.0
       ],
@@ -1502,35 +1502,35 @@
       [
         83.238,
         103340,
-        0.0,
+        520.0,
         1,
         1.0
       ],
       [
         83.758,
         3256335,
-        0.0,
+        686.0,
         1,
         1.0
       ],
       [
         84.444,
         103296,
-        0.0,
+        552.0,
         1,
         1.0
       ],
       [
         84.996,
         3256325,
-        0.0,
+        520.0,
         1,
         1.0
       ],
       [
         85.684,
         3256329,
-        0.0,
+        520.0,
         1,
         1.0
       ],
@@ -1544,7 +1544,7 @@
       [
         86.204,
         3256328,
-        0.0,
+        520.0,
         1,
         1.0
       ],
@@ -1558,14 +1558,14 @@
       [
         86.914,
         103183,
-        0.0,
+        484.0,
         1,
         1.0
       ],
       [
         87.398,
         3256340,
-        0.0,
+        484.0,
         1,
         1.0
       ],
@@ -1586,21 +1586,21 @@
       [
         87.882,
         3256334,
-        0.0,
+        440.0,
         1,
         1.0
       ],
       [
         88.358,
         102975,
-        0.0,
+        688.0,
         1,
         1.0
       ],
       [
         89.046,
         3256324,
-        0.0,
+        516.0,
         1,
         1.0
       ]
@@ -1609,175 +1609,175 @@
   "skillMap": {
     "s103340": {
       "name": "Signet of Fire",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_78F000A3121FCFF9B56EA62625186F0E06D8A458_103340.png",
+      "icon": "https://render.guildwars2.com/file/78F000A3121FCFF9B56EA62625186F0E06D8A458/103340.png",
       "traitProc": false,
       "gearProc": false
     },
     "s102870": {
       "name": "Dual Earth Attunement",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_4B8056D9BD080DC8E74AE6A57B2B383A2D4265C9_102870.png",
+      "icon": "https://render.guildwars2.com/file/4B8056D9BD080DC8E74AE6A57B2B383A2D4265C9/102870.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256328": {
       "name": "Shattering Stone",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_387446B9ED09274D20200C2F066BF4311E6D0C93_3256328.png",
+      "icon": "https://render.guildwars2.com/file/387446B9ED09274D20200C2F066BF4311E6D0C93/3256328.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256334": {
       "name": "Boulder Blast",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C0122C48115C5E59D499E101764C94CA6047062F_3256334.png",
+      "icon": "https://render.guildwars2.com/file/C0122C48115C5E59D499E101764C94CA6047062F/3256334.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012316": {
       "name": "Sunspot",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1405047ED70DE30F80B1F6304A787B215BB50878_1012316.png",
+      "icon": "https://render.guildwars2.com/file/1405047ED70DE30F80B1F6304A787B215BB50878/1012316.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256340": {
       "name": "Molten Meteor",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_04A87E6C08F06B1F909CD52D4CF62106FD1D2B97_3256340.png",
+      "icon": "https://render.guildwars2.com/file/04A87E6C08F06B1F909CD52D4CF62106FD1D2B97/3256340.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256329": {
       "name": "Raging Ricochet",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7ED653511F5A3F3E6D705FF706265D3370647644_3256329.png",
+      "icon": "https://render.guildwars2.com/file/7ED653511F5A3F3E6D705FF706265D3370647644/3256329.png",
       "traitProc": false,
       "gearProc": false
     },
     "s102976": {
       "name": "Churning Earth",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_4B3D497E0F070BEE66642AF6293A77B891CEA95C_102976.png",
+      "icon": "https://render.guildwars2.com/file/4B3D497E0F070BEE66642AF6293A77B891CEA95C/102976.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103035": {
       "name": "Dual Fire Attunement",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1C91E9C799469ACC6EAF1ACD4B0AD8ACAB0C69A2_103035.png",
+      "icon": "https://render.guildwars2.com/file/1C91E9C799469ACC6EAF1ACD4B0AD8ACAB0C69A2/103035.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103183": {
       "name": "Ring of Fire",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_CD08FDC23B56EBB19C90B909C65D9EE4D9FFF8C8_103183.png",
+      "icon": "https://render.guildwars2.com/file/CD08FDC23B56EBB19C90B909C65D9EE4D9FFF8C8/103183.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256335": {
       "name": "Searing Salvo",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7546C0CAE32CD437249FC903BF1AC84122B0EAC4_3256335.png",
+      "icon": "https://render.guildwars2.com/file/7546C0CAE32CD437249FC903BF1AC84122B0EAC4/3256335.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770332": {
       "name": "Primordial Stance",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_9A03F9CFBBE6154A41B1B5CAC4060092C11FABDA_1770332.png",
+      "icon": "https://render.guildwars2.com/file/9A03F9CFBBE6154A41B1B5CAC4060092C11FABDA/1770332.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103352": {
       "name": "Signet of Earth",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_DC27E04D9F9CE5627D953752B5F334C7A304B7F5_103352.png",
+      "icon": "https://render.guildwars2.com/file/DC27E04D9F9CE5627D953752B5F334C7A304B7F5/103352.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012304": {
       "name": "Earthen Blast",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_2531DCAFAEAB452C90C4572E1ADCE8236DCF5636_1012304.png",
+      "icon": "https://render.guildwars2.com/file/2531DCAFAEAB452C90C4572E1ADCE8236DCF5636/1012304.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012313": {
       "name": "Flame Expulsion",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_998095CB1FD2CF0164B8A36BABFDB911DF08DB02_1012313.png",
+      "icon": "https://render.guildwars2.com/file/998095CB1FD2CF0164B8A36BABFDB911DF08DB02/1012313.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103296": {
       "name": "Fire Grab",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_ED2422E6051855A76214FA9F292525C1359F0B59_103296.png",
+      "icon": "https://render.guildwars2.com/file/ED2422E6051855A76214FA9F292525C1359F0B59/103296.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256324": {
       "name": "Piercing Pebble",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_4F217D25EBBFC017B4621C966BD26A7C4C6CD81C_3256324.png",
+      "icon": "https://render.guildwars2.com/file/4F217D25EBBFC017B4621C966BD26A7C4C6CD81C/3256324.png",
       "traitProc": false,
       "gearProc": false
     },
     "s102975": {
       "name": "Earthquake",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_01F24427AF4C18476A657647C39CB2F2374BDA57_102975.png",
+      "icon": "https://render.guildwars2.com/file/01F24427AF4C18476A657647C39CB2F2374BDA57/102975.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256327": {
       "name": "Dazing Discharge",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_43FE5D1C5B3D70422F324071037AC844CE9C01F3_3256327.png",
+      "icon": "https://render.guildwars2.com/file/43FE5D1C5B3D70422F324071037AC844CE9C01F3/3256327.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256338": {
       "name": "Enervating Earth",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0552325DD95B09D569414E04D060120EE1EFA109_3256338.png",
+      "icon": "https://render.guildwars2.com/file/0552325DD95B09D569414E04D060120EE1EFA109/3256338.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256339": {
       "name": "Purblinding Plasma",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_22F037530AE534D9010D0AECA94701F915CEEC11_3256339.png",
+      "icon": "https://render.guildwars2.com/file/22F037530AE534D9010D0AECA94701F915CEEC11/3256339.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103332": {
       "name": "Ride the Lightning",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_23066340DF3C6E4F06A1B105479809E1647FF5D6_103332.png",
+      "icon": "https://render.guildwars2.com/file/23066340DF3C6E4F06A1B105479809E1647FF5D6/103332.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256325": {
       "name": "Scorching Shot",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_DA6E9962EC9966CDBBC776F23347D16298AF4ADE_3256325.png",
+      "icon": "https://render.guildwars2.com/file/DA6E9962EC9966CDBBC776F23347D16298AF4ADE/3256325.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256330": {
       "name": "Frigid Flurry",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_11DB6D78E16F6ACDE1000BF4AEF69ED5A9410BA9_3256330.png",
+      "icon": "https://render.guildwars2.com/file/11DB6D78E16F6ACDE1000BF4AEF69ED5A9410BA9/3256330.png",
       "traitProc": false,
       "gearProc": false
     },
     "s102820": {
       "name": "Dual Water Attunement",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_737E1B9F7855B9F5D3DE1C990CD42118EF3D1C92_102820.png",
+      "icon": "https://render.guildwars2.com/file/737E1B9F7855B9F5D3DE1C990CD42118EF3D1C92/102820.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770330": {
       "name": "Unravel",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A3E26A4A4FF0C974B4AAACA6B310060CFBC2D007_1770330.png",
+      "icon": "https://render.guildwars2.com/file/A3E26A4A4FF0C974B4AAACA6B310060CFBC2D007/1770330.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256336": {
       "name": "Frozen Fusillade",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_12144A540D981D6AC7010A7A34C1B3EF0A02D7F5_3256336.png",
+      "icon": "https://render.guildwars2.com/file/12144A540D981D6AC7010A7A34C1B3EF0A02D7F5/3256336.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256343": {
       "name": "Echoing Erosion",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C278C6CDF006FFA5F375499C6011803AB9741CBC_3256343.png",
+      "icon": "https://render.guildwars2.com/file/C278C6CDF006FFA5F375499C6011803AB9741CBC/3256343.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770326": {
       "name": "Weave Self",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_E656D3A8B1339603A70BBB7237F2BA004258ED55_1770326.png",
+      "icon": "https://render.guildwars2.com/file/E656D3A8B1339603A70BBB7237F2BA004258ED55/1770326.png",
       "traitProc": false,
       "gearProc": false
     }

@@ -1217,121 +1217,121 @@
   "skillMap": {
     "s1012863": {
       "name": "Spear of Justice",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_05BF0016EC3AF1EE01F6C405C3BB01EE6CAAE095_1012863.png",
+      "icon": "https://render.guildwars2.com/file/05BF0016EC3AF1EE01F6C405C3BB01EE6CAAE095/1012863.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103641": {
       "name": "Lesser Symbol of Blades",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_E7F5FFA84F0AE4EA0EC5AE54FA365C09925551A0_103641.png",
+      "icon": "https://render.guildwars2.com/file/E7F5FFA84F0AE4EA0EC5AE54FA365C09925551A0/103641.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012872": {
       "name": "Symbol of Energy",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7DFEE492C091D39ABA7F26020F06FFE0C7A30453_1012872.png",
+      "icon": "https://render.guildwars2.com/file/7DFEE492C091D39ABA7F26020F06FFE0C7A30453/1012872.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012873": {
       "name": "Hunter's Ward",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_BA2C3116B20CF142F70D18394E377A043D3E0E96_1012873.png",
+      "icon": "https://render.guildwars2.com/file/BA2C3116B20CF142F70D18394E377A043D3E0E96/1012873.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3122344": {
       "name": "Relic of the Dragonhunter",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_F61EEC535059F1FA027049AB4DEFCD5465405DB7_3122344.png",
+      "icon": "https://render.guildwars2.com/file/F61EEC535059F1FA027049AB4DEFCD5465405DB7/3122344.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012870": {
       "name": "True Shot",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0B0A3D5C61D9DD0619FE032E3E752FB5AE0CE7BE_1012870.png",
+      "icon": "https://render.guildwars2.com/file/0B0A3D5C61D9DD0619FE032E3E752FB5AE0CE7BE/1012870.png",
       "traitProc": false,
       "gearProc": false
     },
     "s9999": {
       "name": "Weapon Swap",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_c_ce_Weapon_Swap_Button.png",
+      "icon": "https://wiki.guildwars2.com/images/c/ce/Weapon_Swap_Button.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103660": {
       "name": "Symbol of Resolution",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B9FC18E67D7FEE5B64F60AB7700E5706CCB51DA6_103660.png",
+      "icon": "https://render.guildwars2.com/file/B9FC18E67D7FEE5B64F60AB7700E5706CCB51DA6/103660.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103574": {
       "name": "Whirling Wrath",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_374A9BB028E19F0B5D04622A33B36FA67E0EC938_103574.png",
+      "icon": "https://render.guildwars2.com/file/374A9BB028E19F0B5D04622A33B36FA67E0EC938/103574.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103587": {
       "name": "Leap of Faith",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C6C1B00FD5191CB2AA311E2205A3D90D9907BB9E_103587.png",
+      "icon": "https://render.guildwars2.com/file/C6C1B00FD5191CB2AA311E2205A3D90D9907BB9E/103587.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103274": {
       "name": "Binding Blade",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B975D6E5B32392524C034114E2A2201097BFDA35_103274.png",
+      "icon": "https://render.guildwars2.com/file/B975D6E5B32392524C034114E2A2201097BFDA35/103274.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103162": {
       "name": "Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_FC80059BFD4258212CAEB303099B0639AF0308CA_103162.png",
+      "icon": "https://render.guildwars2.com/file/FC80059BFD4258212CAEB303099B0639AF0308CA/103162.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103163": {
       "name": "Vengeful Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_009A1EFE24BB1DBFE44C04E6F0B7A44D9F27033B_103163.png",
+      "icon": "https://render.guildwars2.com/file/009A1EFE24BB1DBFE44C04E6F0B7A44D9F27033B/103163.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103164": {
       "name": "Wrathful Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_50B1BB27B4789637E5ADD30B29976D0D9A4E13E0_103164.png",
+      "icon": "https://render.guildwars2.com/file/50B1BB27B4789637E5ADD30B29976D0D9A4E13E0/103164.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103669": {
       "name": "Sword of Justice",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_98B40D09401B44949604E073F5F793C660B7ED22_103669.png",
+      "icon": "https://render.guildwars2.com/file/98B40D09401B44949604E073F5F793C660B7ED22/103669.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1024103": {
       "name": "Dragon's Maw",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_71FF4F27E1404DAD3EB1A63A4214A9797F740810_1024103.png",
+      "icon": "https://render.guildwars2.com/file/71FF4F27E1404DAD3EB1A63A4214A9797F740810/1024103.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012878": {
       "name": "Procession of Blades",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_D891D0C60ED609CB5C65ECFED69D3FFF077FD3E4_1012878.png",
+      "icon": "https://render.guildwars2.com/file/D891D0C60ED609CB5C65ECFED69D3FFF077FD3E4/1012878.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012869": {
       "name": "Puncture Shot",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_080363673FCB09916AF7D035C31327C105EE219E_1012869.png",
+      "icon": "https://render.guildwars2.com/file/080363673FCB09916AF7D035C31327C105EE219E/1012869.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012871": {
       "name": "Deflecting Shot",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_71415F58F7FF445672ADA1DA7BC12576E7FA557B_1012871.png",
+      "icon": "https://render.guildwars2.com/file/71415F58F7FF445672ADA1DA7BC12576E7FA557B/1012871.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012868": {
       "name": "Purification",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_07382144AF0B367539A7EF6AD61D7DCCA26759AC_1012868.png",
+      "icon": "https://render.guildwars2.com/file/07382144AF0B367539A7EF6AD61D7DCCA26759AC/1012868.png",
       "traitProc": false,
       "gearProc": false
     }

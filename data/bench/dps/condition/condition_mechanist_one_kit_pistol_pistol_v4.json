@@ -1987,115 +1987,115 @@
   "skillMap": {
     "s103406": {
       "name": "Static Shot",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_CBC5740B8092A6474595F8BFB2394D145D3AB0E8_103406.png",
+      "icon": "https://render.guildwars2.com/file/CBC5740B8092A6474595F8BFB2394D145D3AB0E8/103406.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2503679": {
       "name": "Rocket Punch",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_02DA2C9899B63DE522020824C67D05951F40CA4A_2503679.png",
+      "icon": "https://render.guildwars2.com/file/02DA2C9899B63DE522020824C67D05951F40CA4A/2503679.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103091": {
       "name": "Explosive Entrance",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_02A02091B1EBDB782719EB6AE56F01E6372C500D_103091.png",
+      "icon": "https://render.guildwars2.com/file/02A02091B1EBDB782719EB6AE56F01E6372C500D/103091.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103936": {
       "name": "Aim-Assisted Rocket",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C61F211044C97242B6324B6F092802706A5FC101_103936.png",
+      "icon": "https://render.guildwars2.com/file/C61F211044C97242B6324B6F092802706A5FC101/103936.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103407": {
       "name": "Blowtorch",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_061D48DCAC954D91D8F8BD7F6B193201A695F92F_103407.png",
+      "icon": "https://render.guildwars2.com/file/061D48DCAC954D91D8F8BD7F6B193201A695F92F/103407.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2503678": {
       "name": "Rolling Smash",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_043E0C37A34EB862D81B3902EC7660392FE9D922_2503678.png",
+      "icon": "https://render.guildwars2.com/file/043E0C37A34EB862D81B3902EC7660392FE9D922/2503678.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103171": {
       "name": "Poison Dart Volley",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_E630EC9663DDE5C165BC0304C636900C7D2006F9_103171.png",
+      "icon": "https://render.guildwars2.com/file/E630EC9663DDE5C165BC0304C636900C7D2006F9/103171.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103399": {
       "name": "Bomb Kit",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B06C59BBB1EC416859E04E7C9859BE020C4B3E17_103399.png",
+      "icon": "https://render.guildwars2.com/file/B06C59BBB1EC416859E04E7C9859BE020C4B3E17/103399.png",
       "traitProc": false,
       "gearProc": false
     },
     "s9999": {
       "name": "Weapon Swap",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_c_ce_Weapon_Swap_Button.png",
+      "icon": "https://wiki.guildwars2.com/images/c/ce/Weapon_Swap_Button.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2503668": {
       "name": "Overclock Signet",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A82F0980D5ED24F305FA57F3A929C1E90D26327F_2503668.png",
+      "icon": "https://render.guildwars2.com/file/A82F0980D5ED24F305FA57F3A929C1E90D26327F/2503668.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103404": {
       "name": "Fire Bomb",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_95DF02395BB2C2EFD4D7BA5BE3ECC512E875EFEE_103404.png",
+      "icon": "https://render.guildwars2.com/file/95DF02395BB2C2EFD4D7BA5BE3ECC512E875EFEE/103404.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103403": {
       "name": "Galvanic Bomb",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_E406DB5F73E8AE312E0E04650FDAF0CCFCFC28FF_103403.png",
+      "icon": "https://render.guildwars2.com/file/E406DB5F73E8AE312E0E04650FDAF0CCFCFC28FF/103403.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103400": {
       "name": "Big Ol' Bomb",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_9ADBE10F0E4F7D75DC0BF54EBD5B360BE1AB9D09_103400.png",
+      "icon": "https://render.guildwars2.com/file/9ADBE10F0E4F7D75DC0BF54EBD5B360BE1AB9D09/103400.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103187": {
       "name": "Glue Shot",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_AA05DE91B26C2926046495CE0293966A3C1EA492_103187.png",
+      "icon": "https://render.guildwars2.com/file/AA05DE91B26C2926046495CE0293966A3C1EA492/103187.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012854": {
       "name": "Orbital Command Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_99CFD7B1B200DCC508172BC8A3C2EE970C06493E_1012854.png",
+      "icon": "https://render.guildwars2.com/file/99CFD7B1B200DCC508172BC8A3C2EE970C06493E/1012854.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103170": {
       "name": "Fragmentation Shot",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_40BE467F4D09226EA70526E4B61C0EDA270B6317_103170.png",
+      "icon": "https://render.guildwars2.com/file/40BE467F4D09226EA70526E4B61C0EDA270B6317/103170.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2503684": {
       "name": "Jade Mortar",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_BB3491B513007BC7109250054CC003B408E46D01_2503684.png",
+      "icon": "https://render.guildwars2.com/file/BB3491B513007BC7109250054CC003B408E46D01/2503684.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2503681": {
       "name": "Discharge Array",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_604109FCDFB65446F2274106E7C113F75B111345_2503681.png",
+      "icon": "https://render.guildwars2.com/file/604109FCDFB65446F2274106E7C113F75B111345/2503681.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103176": {
       "name": "Magnetic Bomb",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B70B5426F0B2F4924E08198069789121426F9517_103176.png",
+      "icon": "https://render.guildwars2.com/file/B70B5426F0B2F4924E08198069789121426F9517/103176.png",
       "traitProc": false,
       "gearProc": false
     }

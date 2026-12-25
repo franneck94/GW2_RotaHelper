@@ -325,15 +325,15 @@
       ],
       [
         15.477,
-        3379079,
-        600.0,
+        1770332,
+        0.0,
         1,
         1.0
       ],
       [
         15.477,
-        1770332,
-        0.0,
+        3379079,
+        600.0,
         1,
         1.0
       ],
@@ -472,15 +472,15 @@
       ],
       [
         23.517,
-        3379083,
-        555.0,
+        3379106,
+        0.0,
         1,
         1.0
       ],
       [
         23.517,
-        3379106,
-        0.0,
+        3379083,
+        555.0,
         1,
         1.0
       ],
@@ -1354,15 +1354,15 @@
       ],
       [
         75.278,
-        3379083,
-        555.0,
+        3379106,
+        0.0,
         1,
         1.0
       ],
       [
         75.278,
-        3379106,
-        0.0,
+        3379083,
+        555.0,
         1,
         1.0
       ],
@@ -1714,241 +1714,241 @@
   "skillMap": {
     "s1424238": {
       "name": "Lightning Storm",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_D0D5D40C079304DB0FFF10051C79A5629EE60501_1424238.png",
+      "icon": "https://render.guildwars2.com/file/D0D5D40C079304DB0FFF10051C79A5629EE60501/1424238.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379106": {
       "name": "Galvanize",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_14A70A6CE40336397DAA5C0F03940C08C7622376_3379106.png",
+      "icon": "https://render.guildwars2.com/file/14A70A6CE40336397DAA5C0F03940C08C7622376/3379106.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379095": {
       "name": "Derecho",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_94F1A894667CA4F3407C57B055F8236804264B1F_3379095.png",
+      "icon": "https://render.guildwars2.com/file/94F1A894667CA4F3407C57B055F8236804264B1F/3379095.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103229": {
       "name": "Arcane Blast",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_BCEB22C05BD13F226612C81339AF9A7647F7B454_103229.png",
+      "icon": "https://render.guildwars2.com/file/BCEB22C05BD13F226612C81339AF9A7647F7B454/103229.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103035": {
       "name": "Dual Fire Attunement",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1C91E9C799469ACC6EAF1ACD4B0AD8ACAB0C69A2_103035.png",
+      "icon": "https://render.guildwars2.com/file/1C91E9C799469ACC6EAF1ACD4B0AD8ACAB0C69A2/103035.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1012316": {
       "name": "Sunspot",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1405047ED70DE30F80B1F6304A787B215BB50878_1012316.png",
+      "icon": "https://render.guildwars2.com/file/1405047ED70DE30F80B1F6304A787B215BB50878/1012316.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3122349": {
       "name": "Relic of Fireworks",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_2999CCF7C94267B2EE3DDA7459050864622927C9_3122349.png",
+      "icon": "https://render.guildwars2.com/file/2999CCF7C94267B2EE3DDA7459050864622927C9/3122349.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379099": {
       "name": "Etching: Volcano",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_037DCBFCCD3BA4C3ACC7B73DF4965D3A170F0F3E_3379099.png",
+      "icon": "https://render.guildwars2.com/file/037DCBFCCD3BA4C3ACC7B73DF4965D3A170F0F3E/3379099.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379083": {
       "name": "Blazing Barrage",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_FA97DE180DF595E721D064D7472DC7694D6F78B1_3379083.png",
+      "icon": "https://render.guildwars2.com/file/FA97DE180DF595E721D064D7472DC7694D6F78B1/3379083.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379091": {
       "name": "Meteor",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_FAE0AFE5623F58965BFC327F99105ED605E6B2F5_3379091.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3379101": {
-      "name": "Volcano",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_334EA928E56F38C176A22415DE3ECE144C5FD5BB_3379101.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3379107": {
-      "name": "Fiery Impact",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_69FB136A0D3615BBBE1B04DCBE09407D7E9297F3_3379107.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s102870": {
-      "name": "Dual Earth Attunement",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_4B8056D9BD080DC8E74AE6A57B2B383A2D4265C9_102870.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3379096": {
-      "name": "Etching: Haboob",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7C7339E9EA33F7CD05806CE20066DF0EC4673767_3379096.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1770332": {
-      "name": "Primordial Stance",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_9A03F9CFBBE6154A41B1B5CAC4060092C11FABDA_1770332.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3379082": {
-      "name": "Earthen Spear",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_98B2192A9DB346C7E2C90F0071A880737416F32E_3379082.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3379090": {
-      "name": "Fissure",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_51A85B4EC564F24A10EF7D982DDA73BF1940CA01_3379090.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3379098": {
-      "name": "Haboob",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_562F2D0ED67AD8453F9CA60F27DB154F2E7543FC_3379098.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3379079": {
-      "name": "Flame Spear",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_74B333AD21E95C9D63AE0128F2DDA7CBEE75A841_3379079.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3379081": {
-      "name": "Fulgor",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_ECE34CA514D057F0166EC50EF9AB19751C53BE96_3379081.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3379077": {
-      "name": "Lightning Javelin",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0F2F5806E0C2424234562CF27B06606031B32DFE_3379077.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3379110": {
-      "name": "Shale Storm",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_53AD3D92123744A13D0D2434661EFA3608213D06_3379110.png",
+      "icon": "https://render.guildwars2.com/file/FAE0AFE5623F58965BFC327F99105ED605E6B2F5/3379091.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379078": {
       "name": "Stone Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_19C7C57CCB3B22A11D29684F35C967A5A66D5BE0_3379078.png",
+      "icon": "https://render.guildwars2.com/file/19C7C57CCB3B22A11D29684F35C967A5A66D5BE0/3379078.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3379101": {
+      "name": "Volcano",
+      "icon": "https://render.guildwars2.com/file/334EA928E56F38C176A22415DE3ECE144C5FD5BB/3379101.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3379107": {
+      "name": "Fiery Impact",
+      "icon": "https://render.guildwars2.com/file/69FB136A0D3615BBBE1B04DCBE09407D7E9297F3/3379107.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s102870": {
+      "name": "Dual Earth Attunement",
+      "icon": "https://render.guildwars2.com/file/4B8056D9BD080DC8E74AE6A57B2B383A2D4265C9/102870.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3379096": {
+      "name": "Etching: Haboob",
+      "icon": "https://render.guildwars2.com/file/7C7339E9EA33F7CD05806CE20066DF0EC4673767/3379096.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1770332": {
+      "name": "Primordial Stance",
+      "icon": "https://render.guildwars2.com/file/9A03F9CFBBE6154A41B1B5CAC4060092C11FABDA/1770332.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3379082": {
+      "name": "Earthen Spear",
+      "icon": "https://render.guildwars2.com/file/98B2192A9DB346C7E2C90F0071A880737416F32E/3379082.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3379090": {
+      "name": "Fissure",
+      "icon": "https://render.guildwars2.com/file/51A85B4EC564F24A10EF7D982DDA73BF1940CA01/3379090.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3379079": {
+      "name": "Flame Spear",
+      "icon": "https://render.guildwars2.com/file/74B333AD21E95C9D63AE0128F2DDA7CBEE75A841/3379079.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3379098": {
+      "name": "Haboob",
+      "icon": "https://render.guildwars2.com/file/562F2D0ED67AD8453F9CA60F27DB154F2E7543FC/3379098.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3379081": {
+      "name": "Fulgor",
+      "icon": "https://render.guildwars2.com/file/ECE34CA514D057F0166EC50EF9AB19751C53BE96/3379081.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3379077": {
+      "name": "Lightning Javelin",
+      "icon": "https://render.guildwars2.com/file/0F2F5806E0C2424234562CF27B06606031B32DFE/3379077.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3379110": {
+      "name": "Shale Storm",
+      "icon": "https://render.guildwars2.com/file/53AD3D92123744A13D0D2434661EFA3608213D06/3379110.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103048": {
       "name": "Dual Air Attunement",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_4857F59020DE3B0950B9C91F3D234A1C1932984A_103048.png",
+      "icon": "https://render.guildwars2.com/file/4857F59020DE3B0950B9C91F3D234A1C1932984A/103048.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379089": {
       "name": "Twister",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_BAD1E32FA0F93A560B60DB703D716B70C6ED0F63_3379089.png",
+      "icon": "https://render.guildwars2.com/file/BAD1E32FA0F93A560B60DB703D716B70C6ED0F63/3379089.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379093": {
       "name": "Etching: Derecho",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_F1B3331AB23F37964BE8D6A91F43FF066BE970AA_3379093.png",
+      "icon": "https://render.guildwars2.com/file/F1B3331AB23F37964BE8D6A91F43FF066BE970AA/3379093.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379085": {
       "name": "Energize",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0BA3490023A82B4B5FCA597C3CB965E21D3CE504_3379085.png",
+      "icon": "https://render.guildwars2.com/file/0BA3490023A82B4B5FCA597C3CB965E21D3CE504/3379085.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379087": {
       "name": "Seethe",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_409EE1CC3F41C1FC20B71D0944063179BB94C471_3379087.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3379105": {
-      "name": "Frostfire Ward",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_DD1B9616EB330DC50729663B497B31D40104290C_3379105.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3379084": {
-      "name": "Ice Beam",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_076572AF05EF210B9CCA6422641A0AA52A6B9156_3379084.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3379102": {
-      "name": "Etching: Jökulhlaup",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7B61A40CFC6F2A9DE5A5414C50E87BD9D9711E43_3379102.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3379092": {
-      "name": "Undertow",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_01E36A1DDA2D1709E109210A71041812F65C496B_3379092.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3379108": {
-      "name": "Elutriate",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1EF742E5936B0D160F3869511D2EBEC6745EEA18_3379108.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3379104": {
-      "name": "Jökulhlaup",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_48EB1A03297EE4DFA0FE2CA41F0B02B77302060B_3379104.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s102820": {
-      "name": "Dual Water Attunement",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_737E1B9F7855B9F5D3DE1C990CD42118EF3D1C92_102820.png",
+      "icon": "https://render.guildwars2.com/file/409EE1CC3F41C1FC20B71D0944063179BB94C471/3379087.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379080": {
       "name": "Restorative Spear",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B756C80D01D7EAB61B7EBA231B029C7E9DBCAF54_3379080.png",
+      "icon": "https://render.guildwars2.com/file/B756C80D01D7EAB61B7EBA231B029C7E9DBCAF54/3379080.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3379105": {
+      "name": "Frostfire Ward",
+      "icon": "https://render.guildwars2.com/file/DD1B9616EB330DC50729663B497B31D40104290C/3379105.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3379084": {
+      "name": "Ice Beam",
+      "icon": "https://render.guildwars2.com/file/076572AF05EF210B9CCA6422641A0AA52A6B9156/3379084.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3379102": {
+      "name": "Etching: Jökulhlaup",
+      "icon": "https://render.guildwars2.com/file/7B61A40CFC6F2A9DE5A5414C50E87BD9D9711E43/3379102.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3379092": {
+      "name": "Undertow",
+      "icon": "https://render.guildwars2.com/file/01E36A1DDA2D1709E109210A71041812F65C496B/3379092.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3379108": {
+      "name": "Elutriate",
+      "icon": "https://render.guildwars2.com/file/1EF742E5936B0D160F3869511D2EBEC6745EEA18/3379108.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3379104": {
+      "name": "Jökulhlaup",
+      "icon": "https://render.guildwars2.com/file/48EB1A03297EE4DFA0FE2CA41F0B02B77302060B/3379104.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s102820": {
+      "name": "Dual Water Attunement",
+      "icon": "https://render.guildwars2.com/file/737E1B9F7855B9F5D3DE1C990CD42118EF3D1C92/102820.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1424240": {
       "name": "Firestorm",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_72030C6DDD3A36ACEC0A39FF03299271CB2FE433_1424240.png",
+      "icon": "https://render.guildwars2.com/file/72030C6DDD3A36ACEC0A39FF03299271CB2FE433/1424240.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770330": {
       "name": "Unravel",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A3E26A4A4FF0C974B4AAACA6B310060CFBC2D007_1770330.png",
+      "icon": "https://render.guildwars2.com/file/A3E26A4A4FF0C974B4AAACA6B310060CFBC2D007/1770330.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770326": {
       "name": "Weave Self",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_E656D3A8B1339603A70BBB7237F2BA004258ED55_1770326.png",
+      "icon": "https://render.guildwars2.com/file/E656D3A8B1339603A70BBB7237F2BA004258ED55/1770326.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770329": {
       "name": "Stone Resonance",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_FD3E5345025CBBB73C3F04E1997EDCBDD09C08F3_1770329.png",
+      "icon": "https://render.guildwars2.com/file/FD3E5345025CBBB73C3F04E1997EDCBDD09C08F3/1770329.png",
       "traitProc": false,
       "gearProc": false
     }

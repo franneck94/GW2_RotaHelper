@@ -801,15 +801,15 @@
       ],
       [
         61.637,
-        103050,
-        560.0,
+        3375220,
+        0.0,
         1,
         1.0
       ],
       [
         61.637,
-        3375220,
-        0.0,
+        103050,
+        560.0,
         1,
         1.0
       ],
@@ -1172,15 +1172,15 @@
       ],
       [
         90.118,
-        103050,
-        592.0,
+        3375220,
+        0.0,
         1,
         1.0
       ],
       [
         90.118,
-        3375220,
-        0.0,
+        103050,
+        592.0,
         1,
         1.0
       ],
@@ -1441,115 +1441,115 @@
   "skillMap": {
     "s1058637": {
       "name": "Head Butt",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_046F1B0E64AC140CB7C0DE26A8D61CE13E02466A_1058637.png",
+      "icon": "https://render.guildwars2.com/file/046F1B0E64AC140CB7C0DE26A8D61CE13E02466A/1058637.png",
       "traitProc": false,
       "gearProc": false
     },
     "s220676": {
       "name": "Lightning Strike (Minor/Major/Superior Sigil of Air)",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C337CC61DF2F5EE44B7D053EFF33059111024444_220676.png",
+      "icon": "https://render.guildwars2.com/file/C337CC61DF2F5EE44B7D053EFF33059111024444/220676.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3375220": {
       "name": "Relic of the Claw",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_19B5DB56E495C70754A8BE3621CADC0FD7402845_3375220.png",
+      "icon": "https://render.guildwars2.com/file/19B5DB56E495C70754A8BE3621CADC0FD7402845/3375220.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1058652": {
       "name": "Outrage",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_DE44372830465728D82500744A04041359ECA9C0_1058652.png",
+      "icon": "https://render.guildwars2.com/file/DE44372830465728D82500744A04041359ECA9C0/1058652.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379203": {
       "name": "Spearmarshal's Support",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_43132DEC934F072272F14B19FC03FB62111502FB_3379203.png",
+      "icon": "https://render.guildwars2.com/file/43132DEC934F072272F14B19FC03FB62111502FB/3379203.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1058638": {
       "name": "Berserk",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_1354D8FC07F9F859DC7F0E7B61C0724FD4927C4E_1058638.png",
+      "icon": "https://render.guildwars2.com/file/1354D8FC07F9F859DC7F0E7B61C0724FD4927C4E/1058638.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379204": {
       "name": "Wild Throw",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0B79EB6203654C703FF9DCBEDF2A4BDAB54D35FC_3379204.png",
+      "icon": "https://render.guildwars2.com/file/0B79EB6203654C703FF9DCBEDF2A4BDAB54D35FC/3379204.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379200": {
       "name": "Maiming Spear",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_AB9C0E53733CDA025F4B7EB813C8AEF932F4E74F_3379200.png",
+      "icon": "https://render.guildwars2.com/file/AB9C0E53733CDA025F4B7EB813C8AEF932F4E74F/3379200.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379202": {
       "name": "Disrupting Throw",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_6AC359F6D6C8D8F11372EE01FBB09D9CE25D767D_3379202.png",
+      "icon": "https://render.guildwars2.com/file/6AC359F6D6C8D8F11372EE01FBB09D9CE25D767D/3379202.png",
       "traitProc": false,
       "gearProc": false
     },
     "s9999": {
       "name": "Weapon Swap",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_c_ce_Weapon_Swap_Button.png",
+      "icon": "https://wiki.guildwars2.com/images/c/ce/Weapon_Swap_Button.png",
       "traitProc": false,
       "gearProc": false
     },
     "s220689": {
       "name": "Frost Burst (Superior Sigil of Hydromancy)",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B5F3E2021863079919299707290698504B5C7E90_220689.png",
+      "icon": "https://render.guildwars2.com/file/B5F3E2021863079919299707290698504B5C7E90/220689.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1058639": {
       "name": "Arc Divider",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0CC6E97CF3DD32E5B57001980702C10F1538F97E_1058639.png",
+      "icon": "https://render.guildwars2.com/file/0CC6E97CF3DD32E5B57001980702C10F1538F97E/1058639.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1058642": {
       "name": "Blood Reckoning",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_3E80EA264B52D3A3B3CA2E5DA41F57BF35445AF4_1058642.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103853": {
-      "name": "Hundred Blades",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_11BE3E07CBE85E00EF38022658CBFB40DC0F2808_103853.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s104140": {
-      "name": "Bull's Charge",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_EE6EF3D05F08D37DF97BA5C657CE191D4C904904_104140.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103050": {
-      "name": "Bladetrail",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7C16111171D29106BF667DED1A7F03B4AA167AD5_103050.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s103196": {
-      "name": "Rush",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_6A247111740A3B5C0E2FAF1D3591D105113D0308_103196.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3379199": {
-      "name": "Mighty Throw",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_F02129C7049F590E00BB7B09EDC1B258655D9459_3379199.png",
+      "icon": "https://render.guildwars2.com/file/3E80EA264B52D3A3B3CA2E5DA41F57BF35445AF4/1058642.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103018": {
       "name": "Greatsword Swing",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_DAB93BF5082C34CBF59CBE3820CC6C4AEB4BE7FE_103018.png",
+      "icon": "https://render.guildwars2.com/file/DAB93BF5082C34CBF59CBE3820CC6C4AEB4BE7FE/103018.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103853": {
+      "name": "Hundred Blades",
+      "icon": "https://render.guildwars2.com/file/11BE3E07CBE85E00EF38022658CBFB40DC0F2808/103853.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s104140": {
+      "name": "Bull's Charge",
+      "icon": "https://render.guildwars2.com/file/EE6EF3D05F08D37DF97BA5C657CE191D4C904904/104140.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103050": {
+      "name": "Bladetrail",
+      "icon": "https://render.guildwars2.com/file/7C16111171D29106BF667DED1A7F03B4AA167AD5/103050.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s103196": {
+      "name": "Rush",
+      "icon": "https://render.guildwars2.com/file/6A247111740A3B5C0E2FAF1D3591D105113D0308/103196.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3379199": {
+      "name": "Mighty Throw",
+      "icon": "https://render.guildwars2.com/file/F02129C7049F590E00BB7B09EDC1B258655D9459/3379199.png",
       "traitProc": false,
       "gearProc": false
     }

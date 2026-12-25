@@ -1441,97 +1441,97 @@
   "skillMap": {
     "s1770618": {
       "name": "Steal Time",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0779426B11E048DA03E834C74828CCD070222A49_1770618.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1770636": {
-      "name": "Shadow Flare",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_007CF2CAA795DC259DD538C0CB7D9C36FE3AE423_1770636.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3256390": {
-      "name": "Orchestrated Assault",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_EDAA6A645279109A6FD7064A4439ECE3DDBE05F4_3256390.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3256394": {
-      "name": "Venomous Volley",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_9F1A55D17C0CDD42675FC758B797BBCFE610D4A7_3256394.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s3256392": {
-      "name": "Malicious Cunning Salvo",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C811399D9A589160C42B720830BE0D05326A0352_3256392.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1770635": {
-      "name": "Mercy",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_120BA65D429AC57ECAED3BEAAFCF7C9E3D356DDD_1770635.png",
+      "icon": "https://render.guildwars2.com/file/0779426B11E048DA03E834C74828CCD070222A49/1770618.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256391": {
       "name": "Spinning Axe",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A00600C596C0A71A3776DF1D9E2AC2BE5F2E1229_3256391.png",
+      "icon": "https://render.guildwars2.com/file/A00600C596C0A71A3776DF1D9E2AC2BE5F2E1229/3256391.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1770636": {
+      "name": "Shadow Flare",
+      "icon": "https://render.guildwars2.com/file/007CF2CAA795DC259DD538C0CB7D9C36FE3AE423/1770636.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3256390": {
+      "name": "Orchestrated Assault",
+      "icon": "https://render.guildwars2.com/file/EDAA6A645279109A6FD7064A4439ECE3DDBE05F4/3256390.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3256394": {
+      "name": "Venomous Volley",
+      "icon": "https://render.guildwars2.com/file/9F1A55D17C0CDD42675FC758B797BBCFE610D4A7/3256394.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s3256392": {
+      "name": "Malicious Cunning Salvo",
+      "icon": "https://render.guildwars2.com/file/C811399D9A589160C42B720830BE0D05326A0352/3256392.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1770635": {
+      "name": "Mercy",
+      "icon": "https://render.guildwars2.com/file/120BA65D429AC57ECAED3BEAAFCF7C9E3D356DDD/1770635.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770610": {
       "name": "Shadow Meld",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_380609B742C9C59C9EC5B4A428070039787A61C9_1770610.png",
+      "icon": "https://render.guildwars2.com/file/380609B742C9C59C9EC5B4A428070039787A61C9/1770610.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1770611": {
       "name": "Malicious Restoration",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C1E7E96F22330A9AF3DBDAF5245430CBA17FB0A3_1770611.png",
+      "icon": "https://render.guildwars2.com/file/C1E7E96F22330A9AF3DBDAF5245430CBA17FB0A3/1770611.png",
       "traitProc": false,
       "gearProc": false
     },
     "s9999": {
       "name": "Weapon Swap",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_c_ce_Weapon_Swap_Button.png",
+      "icon": "https://wiki.guildwars2.com/images/c/ce/Weapon_Swap_Button.png",
       "traitProc": false,
       "gearProc": false
     },
     "s104065": {
       "name": "Double Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_3BC8295208902CAB3046C27A6C46A4E1CC6EFAFA_104065.png",
+      "icon": "https://render.guildwars2.com/file/3BC8295208902CAB3046C27A6C46A4E1CC6EFAFA/104065.png",
       "traitProc": false,
       "gearProc": false
     },
     "s104095": {
       "name": "Wild Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_6CA8D360E77E37AE42ACB8610EA0E2744E3BF87B_104095.png",
+      "icon": "https://render.guildwars2.com/file/6CA8D360E77E37AE42ACB8610EA0E2744E3BF87B/104095.png",
       "traitProc": false,
       "gearProc": false
     },
     "s104099": {
       "name": "Lotus Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A7F45F6D0FC06FB3609E7BCBD207D5950E78FAD0_104099.png",
+      "icon": "https://render.guildwars2.com/file/A7F45F6D0FC06FB3609E7BCBD207D5950E78FAD0/104099.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103169": {
       "name": "Heartseeker",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7F30CC1709A64346280859937A281DF863E7CD0E_103169.png",
+      "icon": "https://render.guildwars2.com/file/7F30CC1709A64346280859937A281DF863E7CD0E/103169.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2010288": {
       "name": "Malicious Backstab",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_FF0A2DF63F383E7C9B3D090FFDF070BC472520F9_2010288.png",
+      "icon": "https://render.guildwars2.com/file/FF0A2DF63F383E7C9B3D090FFDF070BC472520F9/2010288.png",
       "traitProc": false,
       "gearProc": false
     },
     "s104076": {
       "name": "Assassin's Signet",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_16BAE223E268B19ABFE66040F11706B7BC00EF79_104076.png",
+      "icon": "https://render.guildwars2.com/file/16BAE223E268B19ABFE66040F11706B7BC00EF79/104076.png",
       "traitProc": false,
       "gearProc": false
     }

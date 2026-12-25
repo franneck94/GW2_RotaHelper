@@ -598,15 +598,15 @@
       ],
       [
         37.985,
-        3379112,
-        519.0,
+        2503678,
+        0.0,
         1,
         1.0
       ],
       [
         37.985,
-        2503678,
-        0.0,
+        3379112,
+        519.0,
         1,
         1.0
       ],
@@ -1630,73 +1630,73 @@
   "skillMap": {
     "s3379115": {
       "name": "Lightning Rod",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_F3B4056D042BC2573D054F49ACF40FFA16014CB8_3379115.png",
+      "icon": "https://render.guildwars2.com/file/F3B4056D042BC2573D054F49ACF40FFA16014CB8/3379115.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379114": {
       "name": "Conduit Surge",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_09D83A621D282D7E78C6E3502D9E91AC4AC6A2E9_3379114.png",
+      "icon": "https://render.guildwars2.com/file/09D83A621D282D7E78C6E3502D9E91AC4AC6A2E9/3379114.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379118": {
       "name": "Devastator",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0D9EF8DA5BAE16F60602985D223AA01D1394A0CF_3379118.png",
+      "icon": "https://render.guildwars2.com/file/0D9EF8DA5BAE16F60602985D223AA01D1394A0CF/3379118.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2503678": {
       "name": "Rolling Smash",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_043E0C37A34EB862D81B3902EC7660392FE9D922_2503678.png",
+      "icon": "https://render.guildwars2.com/file/043E0C37A34EB862D81B3902EC7660392FE9D922/2503678.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379111": {
       "name": "Puncturing Jab",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_CFCB6F01A1F9404E39D966BFC54BD79038A04231_3379111.png",
+      "icon": "https://render.guildwars2.com/file/CFCB6F01A1F9404E39D966BFC54BD79038A04231/3379111.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379112": {
       "name": "Rending Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0BBE356A09F8642EEC3A37C83A51FBD9C918B82D_3379112.png",
+      "icon": "https://render.guildwars2.com/file/0BBE356A09F8642EEC3A37C83A51FBD9C918B82D/3379112.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2503668": {
       "name": "Overclock Signet",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A82F0980D5ED24F305FA57F3A929C1E90D26327F_2503668.png",
+      "icon": "https://render.guildwars2.com/file/A82F0980D5ED24F305FA57F3A929C1E90D26327F/2503668.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379113": {
       "name": "Amplifying Slice",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A81BFF49E602EA430906A617A49C285C4FF1159B_3379113.png",
+      "icon": "https://render.guildwars2.com/file/A81BFF49E602EA430906A617A49C285C4FF1159B/3379113.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3379116": {
       "name": "Electric Artillery",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0CB823345DA0D01FB64C39485242D408C75C2E05_3379116.png",
+      "icon": "https://render.guildwars2.com/file/0CB823345DA0D01FB64C39485242D408C75C2E05/3379116.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2503679": {
       "name": "Rocket Punch",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_02DA2C9899B63DE522020824C67D05951F40CA4A_2503679.png",
+      "icon": "https://render.guildwars2.com/file/02DA2C9899B63DE522020824C67D05951F40CA4A/2503679.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2503684": {
       "name": "Jade Mortar",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_BB3491B513007BC7109250054CC003B408E46D01_2503684.png",
+      "icon": "https://render.guildwars2.com/file/BB3491B513007BC7109250054CC003B408E46D01/2503684.png",
       "traitProc": false,
       "gearProc": false
     },
     "s2503681": {
       "name": "Discharge Array",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_604109FCDFB65446F2274106E7C113F75B111345_2503681.png",
+      "icon": "https://render.guildwars2.com/file/604109FCDFB65446F2274106E7C113F75B111345/2503681.png",
       "traitProc": false,
       "gearProc": false
     }

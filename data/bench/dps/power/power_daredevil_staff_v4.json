@@ -87,15 +87,15 @@
       ],
       [
         5.564,
-        1058625,
-        721.0,
+        1058554,
+        0.0,
         1,
         1.0
       ],
       [
         5.564,
-        1058554,
-        0.0,
+        1058625,
+        721.0,
         1,
         1.0
       ],
@@ -143,15 +143,15 @@
       ],
       [
         9.963,
-        1058624,
-        357.0,
+        1058554,
+        0.0,
         1,
         1.0
       ],
       [
         9.963,
-        1058554,
-        0.0,
+        1058624,
+        357.0,
         1,
         1.0
       ],
@@ -185,15 +185,15 @@
       ],
       [
         12.877,
-        1058624,
-        362.0,
+        1058554,
+        0.0,
         1,
         1.0
       ],
       [
         12.877,
-        1058554,
-        0.0,
+        1058624,
+        362.0,
         1,
         1.0
       ],
@@ -248,15 +248,15 @@
       ],
       [
         17.482,
-        1058625,
-        716.0,
+        1058554,
+        0.0,
         1,
         1.0
       ],
       [
         17.482,
-        1058554,
-        0.0,
+        1058625,
+        716.0,
         1,
         1.0
       ],
@@ -339,15 +339,15 @@
       ],
       [
         24.084,
-        1058624,
-        361.0,
+        1058554,
+        0.0,
         1,
         1.0
       ],
       [
         24.084,
-        1058554,
-        0.0,
+        1058624,
+        361.0,
         1,
         1.0
       ],
@@ -444,15 +444,15 @@
       ],
       [
         31.601,
-        1058625,
-        716.0,
+        1058554,
+        0.0,
         1,
         1.0
       ],
       [
         31.601,
-        1058554,
-        0.0,
+        1058625,
+        716.0,
         1,
         1.0
       ],
@@ -563,15 +563,15 @@
       ],
       [
         40.517,
-        1058624,
-        359.0,
+        1058554,
+        0.0,
         1,
         1.0
       ],
       [
         40.517,
-        1058554,
-        0.0,
+        1058624,
+        359.0,
         1,
         1.0
       ],
@@ -633,15 +633,15 @@
       ],
       [
         45.8,
-        1058625,
-        720.0,
+        1058554,
+        0.0,
         1,
         1.0
       ],
       [
         45.8,
-        1058554,
-        0.0,
+        1058625,
+        720.0,
         1,
         1.0
       ],
@@ -703,15 +703,15 @@
       ],
       [
         50.964,
-        1058624,
-        358.0,
+        1058554,
+        0.0,
         1,
         1.0
       ],
       [
         50.964,
-        1058554,
-        0.0,
+        1058624,
+        358.0,
         1,
         1.0
       ],
@@ -773,15 +773,15 @@
       ],
       [
         56.197,
-        1058624,
-        367.0,
+        1058554,
+        0.0,
         1,
         1.0
       ],
       [
         56.197,
-        1058554,
-        0.0,
+        1058624,
+        367.0,
         1,
         1.0
       ],
@@ -829,15 +829,15 @@
       ],
       [
         60.118,
-        1058625,
-        719.0,
+        1058554,
+        0.0,
         1,
         1.0
       ],
       [
         60.118,
-        1058554,
-        0.0,
+        1058625,
+        719.0,
         1,
         1.0
       ],
@@ -878,15 +878,15 @@
       ],
       [
         63.802,
-        1058624,
-        356.0,
+        1058554,
+        0.0,
         1,
         1.0
       ],
       [
         63.802,
-        1058554,
-        0.0,
+        1058624,
+        356.0,
         1,
         1.0
       ],
@@ -920,15 +920,15 @@
       ],
       [
         66.837,
-        1058624,
-        360.0,
+        1058554,
+        0.0,
         1,
         1.0
       ],
       [
         66.837,
-        1058554,
-        0.0,
+        1058624,
+        360.0,
         1,
         1.0
       ],
@@ -962,15 +962,15 @@
       ],
       [
         69.796,
-        1058624,
-        363.0,
+        1058554,
+        0.0,
         1,
         1.0
       ],
       [
         69.796,
-        1058554,
-        0.0,
+        1058624,
+        363.0,
         1,
         1.0
       ],
@@ -1074,15 +1074,15 @@
       ],
       [
         78.204,
-        1058624,
-        357.0,
+        1058554,
+        0.0,
         1,
         1.0
       ],
       [
         78.204,
-        1058554,
-        0.0,
+        1058624,
+        357.0,
         1,
         1.0
       ],
@@ -1207,15 +1207,15 @@
       ],
       [
         87.844,
-        1058624,
-        360.0,
+        1058554,
+        0.0,
         1,
         1.0
       ],
       [
         87.844,
-        1058554,
-        0.0,
+        1058624,
+        360.0,
         1,
         1.0
       ],
@@ -1298,15 +1298,15 @@
       ],
       [
         94.001,
-        1058625,
-        728.0,
+        1058554,
+        0.0,
         1,
         1.0
       ],
       [
         94.001,
-        1058554,
-        0.0,
+        1058625,
+        728.0,
         1,
         1.0
       ],
@@ -1343,91 +1343,91 @@
   "skillMap": {
     "s3256393": {
       "name": "Cunning Salvo",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_74E8A2686C3BBBC6E572C42A7824EC070C98F25E_3256393.png",
+      "icon": "https://render.guildwars2.com/file/74E8A2686C3BBBC6E572C42A7824EC070C98F25E/3256393.png",
       "traitProc": false,
       "gearProc": false
     },
     "s21": {
       "name": "Dodge",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_archive_b_b2_20150601155307_21Dodge.png",
+      "icon": "https://wiki.guildwars2.com/images/archive/b/b2/20150601155307%21Dodge.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256394": {
       "name": "Venomous Volley",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_9F1A55D17C0CDD42675FC758B797BBCFE610D4A7_3256394.png",
+      "icon": "https://render.guildwars2.com/file/9F1A55D17C0CDD42675FC758B797BBCFE610D4A7/3256394.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1058554": {
       "name": "Bound",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_F3E22D0FDFDB436780BD4ACBA5D135EE40507FFD_1058554.png",
+      "icon": "https://render.guildwars2.com/file/F3E22D0FDFDB436780BD4ACBA5D135EE40507FFD/1058554.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1058631": {
       "name": "Fist Flurry",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_3B267195CECDF50705092272D0190CA9A391B507_1058631.png",
+      "icon": "https://render.guildwars2.com/file/3B267195CECDF50705092272D0190CA9A391B507/1058631.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1058635": {
       "name": "Impairing Daggers",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_265D095168000FA9A20BC11E43A3BB63B90C349B_1058635.png",
+      "icon": "https://render.guildwars2.com/file/265D095168000FA9A20BC11E43A3BB63B90C349B/1058635.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256391": {
       "name": "Spinning Axe",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_A00600C596C0A71A3776DF1D9E2AC2BE5F2E1229_3256391.png",
+      "icon": "https://render.guildwars2.com/file/A00600C596C0A71A3776DF1D9E2AC2BE5F2E1229/3256391.png",
       "traitProc": false,
       "gearProc": false
     },
     "s3256390": {
       "name": "Orchestrated Assault",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_EDAA6A645279109A6FD7064A4439ECE3DDBE05F4_3256390.png",
+      "icon": "https://render.guildwars2.com/file/EDAA6A645279109A6FD7064A4439ECE3DDBE05F4/3256390.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1058634": {
       "name": "Palm Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_96580AB413D9791D53D45093063F54CD9F56C513_1058634.png",
+      "icon": "https://render.guildwars2.com/file/96580AB413D9791D53D45093063F54CD9F56C513/1058634.png",
       "traitProc": false,
       "gearProc": false
     },
     "s9999": {
       "name": "Weapon Swap",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_c_ce_Weapon_Swap_Button.png",
+      "icon": "https://wiki.guildwars2.com/images/c/ce/Weapon_Swap_Button.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1058625": {
       "name": "Weakening Whirl",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_EDBECD6ACE170F25312C15C3056006FA1170F654_1058625.png",
+      "icon": "https://render.guildwars2.com/file/EDBECD6ACE170F25312C15C3056006FA1170F654/1058625.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1058624": {
       "name": "Staff Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_3BBEF12B9DA30A070D6D09B3946E279FC9505407_1058624.png",
+      "icon": "https://render.guildwars2.com/file/3BBEF12B9DA30A070D6D09B3946E279FC9505407/1058624.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1058621": {
       "name": "Staff Bash",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_BD05C8AE68016991E7611C9407CF4B945BC431DA_1058621.png",
+      "icon": "https://render.guildwars2.com/file/BD05C8AE68016991E7611C9407CF4B945BC431DA/1058621.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1058622": {
       "name": "Punishing Strikes",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0A76E8D24BFC37B724150C071C5ABB44A553806C_1058622.png",
+      "icon": "https://render.guildwars2.com/file/0A76E8D24BFC37B724150C071C5ABB44A553806C/1058622.png",
       "traitProc": false,
       "gearProc": false
     },
     "s104076": {
       "name": "Assassin's Signet",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_16BAE223E268B19ABFE66040F11706B7BC00EF79_104076.png",
+      "icon": "https://render.guildwars2.com/file/16BAE223E268B19ABFE66040F11706B7BC00EF79/104076.png",
       "traitProc": false,
       "gearProc": false
     }

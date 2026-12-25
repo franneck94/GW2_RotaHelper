@@ -1427,91 +1427,91 @@
   "skillMap": {
     "s1058639": {
       "name": "Arc Divider",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_0CC6E97CF3DD32E5B57001980702C10F1538F97E_1058639.png",
+      "icon": "https://render.guildwars2.com/file/0CC6E97CF3DD32E5B57001980702C10F1538F97E/1058639.png",
       "traitProc": false,
       "gearProc": false
     },
     "s9999": {
       "name": "Weapon Swap",
-      "icon": "https://dps.report/cache/https_wiki.guildwars2.com_images_c_ce_Weapon_Swap_Button.png",
+      "icon": "https://wiki.guildwars2.com/images/c/ce/Weapon_Swap_Button.png",
       "traitProc": false,
       "gearProc": false
     },
     "s102767": {
       "name": "Cyclone Axe",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_15ECC799800532F4CEAE170E6D7D03FBA225B7C9_102767.png",
+      "icon": "https://render.guildwars2.com/file/15ECC799800532F4CEAE170E6D7D03FBA225B7C9/102767.png",
       "traitProc": false,
       "gearProc": false
     },
     "s220676": {
       "name": "Lightning Strike (Minor/Major/Superior Sigil of Air)",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_C337CC61DF2F5EE44B7D053EFF33059111024444_220676.png",
+      "icon": "https://render.guildwars2.com/file/C337CC61DF2F5EE44B7D053EFF33059111024444/220676.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1058636": {
       "name": "Decapitate",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_93C1E158334AF969FCDCDFC3FD2625780C73B237_1058636.png",
+      "icon": "https://render.guildwars2.com/file/93C1E158334AF969FCDCDFC3FD2625780C73B237/1058636.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103000": {
       "name": "Dual Strike",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_20185D064F3665CD7170457DDAC1FBEA0F232974_103000.png",
+      "icon": "https://render.guildwars2.com/file/20185D064F3665CD7170457DDAC1FBEA0F232974/103000.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103247": {
       "name": "Throw Axe",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_46C6E91E394242FDD3C762DD672CE01D19C05B67_103247.png",
+      "icon": "https://render.guildwars2.com/file/46C6E91E394242FDD3C762DD672CE01D19C05B67/103247.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103866": {
       "name": "Whirling Axe",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_7BD3B56E245B01B50F775627C20965C9410DE842_103866.png",
+      "icon": "https://render.guildwars2.com/file/7BD3B56E245B01B50F775627C20965C9410DE842/103866.png",
       "traitProc": false,
       "gearProc": false
     },
     "s220689": {
       "name": "Frost Burst (Superior Sigil of Hydromancy)",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_B5F3E2021863079919299707290698504B5C7E90_220689.png",
+      "icon": "https://render.guildwars2.com/file/B5F3E2021863079919299707290698504B5C7E90/220689.png",
       "traitProc": false,
       "gearProc": false
     },
     "s1058642": {
       "name": "Blood Reckoning",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_3E80EA264B52D3A3B3CA2E5DA41F57BF35445AF4_1058642.png",
+      "icon": "https://render.guildwars2.com/file/3E80EA264B52D3A3B3CA2E5DA41F57BF35445AF4/1058642.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103853": {
       "name": "Hundred Blades",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_11BE3E07CBE85E00EF38022658CBFB40DC0F2808_103853.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1058637": {
-      "name": "Head Butt",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_046F1B0E64AC140CB7C0DE26A8D61CE13E02466A_1058637.png",
-      "traitProc": false,
-      "gearProc": false
-    },
-    "s1058652": {
-      "name": "Outrage",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_DE44372830465728D82500744A04041359ECA9C0_1058652.png",
+      "icon": "https://render.guildwars2.com/file/11BE3E07CBE85E00EF38022658CBFB40DC0F2808/103853.png",
       "traitProc": false,
       "gearProc": false
     },
     "s103144": {
       "name": "Chop",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_BDE6BF09D647B6FA9CA0B42A4B4DE8201C5D004F_103144.png",
+      "icon": "https://render.guildwars2.com/file/BDE6BF09D647B6FA9CA0B42A4B4DE8201C5D004F/103144.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1058637": {
+      "name": "Head Butt",
+      "icon": "https://render.guildwars2.com/file/046F1B0E64AC140CB7C0DE26A8D61CE13E02466A/1058637.png",
+      "traitProc": false,
+      "gearProc": false
+    },
+    "s1058652": {
+      "name": "Outrage",
+      "icon": "https://render.guildwars2.com/file/DE44372830465728D82500744A04041359ECA9C0/1058652.png",
       "traitProc": false,
       "gearProc": false
     },
     "s104119": {
       "name": "Signet of Fury",
-      "icon": "https://dps.report/cache/https_render.guildwars2.com_file_2F34F119A12F4608685DF0B76106F7B6EABCCBF8_104119.png",
+      "icon": "https://render.guildwars2.com/file/2F34F119A12F4608685DF0B76106F7B6EABCCBF8/104119.png",
       "traitProc": false,
       "gearProc": false
     }
