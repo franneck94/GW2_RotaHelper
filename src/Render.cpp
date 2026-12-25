@@ -157,6 +157,15 @@ void RenderType::render(ID3D11Device *pd3dDevice)
     if (!Settings::ShowWindow)
         return;
 
+    /* before anything is drawn, so no released texture is used in this frame */
+    if (has_new_icons)
+    {
+        has_new_icons = false;
+        ReleaseTextureMap(Globals::TextureMap);
+        Globals::RotationRun.rotation_skills.clear();
+        Globals::RotationRun.rotation_icon_lines.clear();
+    }
+
     KeypressSkillDetectionLogic(Globals::RotationRun);
 
     if (Globals::RenderData.skill_event_in_this_frame)
@@ -195,6 +204,7 @@ void RenderType::render(ID3D11Device *pd3dDevice)
         {
             Globals::RotationRun.futures.front().get();
             Globals::RotationRun.futures.pop_front();
+            has_new_icons = Globals::RotationRun.futures.empty();
         }
 
         return;
@@ -208,6 +218,8 @@ void RenderType::render(ID3D11Device *pd3dDevice)
         Globals::TextureMap = LoadAllSkillTextures(Globals::RenderData.pd3dDevice,
                                                    Globals::RotationRun.log_skill_info_map,
                                                    Globals::RenderData.img_path);
+        if (Globals::RenderData.show_rotation_icons_overview)
+            Globals::RotationRun.get_rotation_icons();
     }
 
     if (!IsValidMap())

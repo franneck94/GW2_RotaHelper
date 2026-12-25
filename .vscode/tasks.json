@@ -35,6 +35,29 @@
             ]
         },
         {
+            "label": "get_benchmarks",
+            "type": "shell",
+            "command": "python",
+            "args": [
+                "scripts/get_benchmarks.py"
+            ],
+            "problemMatcher": [
+                "gcc"
+            ]
+        },
+        {
+            "label": "get_benchmarks (manual)",
+            "type": "shell",
+            "command": "python",
+            "args": [
+                "scripts/get_benchmarks.py",
+                "--manual"
+            ],
+            "problemMatcher": [
+                "gcc"
+            ]
+        },
+        {
             "label": "get_html_logs",
             "type": "shell",
             "command": "python",

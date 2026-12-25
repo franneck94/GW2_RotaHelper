@@ -41,7 +41,8 @@ def update_header_with_version_ranges(
         raise FileNotFoundError(msg)
 
     try:
-        content = header_path.read_text(encoding="utf-8")
+        old_content = header_path.read_text(encoding="utf-8")
+        content = old_content
 
         # Remove existing version range defines if they exist
         content = re.sub(
@@ -62,6 +63,11 @@ def update_header_with_version_ranges(
         )
 
         content = re.sub(version_string_pattern, replacement, content)
+
+        if content == old_content:
+            # a newer file would make the next build compile everything again
+            print(f"[OK] Header file is up to date: {header_path}")
+            return
 
         header_path.write_text(content, encoding="utf-8")
         print(f"[OK] Header file updated successfully: {header_path}")

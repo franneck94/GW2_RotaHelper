@@ -2,6 +2,8 @@
 
 #include <d3d11.h>
 
+#include <filesystem>
+
 #include "imgui.h"
 
 class OptionsRenderType
@@ -51,6 +53,8 @@ public:
     void render_load_buttons();
     void render_snowcrows_build_link();
     void render_select_bench();
+    void render_import_window();
+    void refresh_bench_files();
     void render_xml_selection();
 
     int selected_bench_index = -1;
@@ -62,4 +66,6 @@ public:
     bool show_precast_window = false;
     bool show_skill_slots_window = false;
     bool show_custom_grey_skills_window = false;
+    bool show_import_window = false;
+    std::filesystem::path last_imported_file;
 };

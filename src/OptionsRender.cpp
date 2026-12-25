@@ -1,6 +1,7 @@
 #include <windows.h>
 
 #include <algorithm>
+#include <array>
 #include <filesystem>
 #include <fstream>
 #include <iostream>
@@ -17,6 +18,7 @@
 #include "Defines.h"
 #include "FileUtils.h"
 #include "LogData.h"
+#include "LogImport.h"
 #include "MumbleUtils.h"
 #include "OptionsRender.h"
 #include "Render.h"
@@ -1423,6 +1425,13 @@ void OptionsRenderType::render_selection()
                         is_yellow_ticked = (category == BuildCategory::YELLOW_TICKED);
                         is_untested = (category == BuildCategory::UNTESTED);
 
+                        /* the own builds are never hidden, also if the class does not work well */
+                        if (is_red_crossed && path_str.starts_with("custom"))
+                        {
+                            is_red_crossed = false;
+                            is_orange_crossed = true;
+                        }
+
                         formatted_name_item = base_formatted_name + "##" + build_type_postdic;
                     }
 
@@ -1538,12 +1547,94 @@ void OptionsRenderType::render_select_bench()
 {
     render_text_filter();
 
-    if (Globals::RenderData.benches_files.empty())
+    if (!Globals::RenderData.benches_files.empty())
+    {
+        render_selection();
+
+        render_load_buttons();
+    }
+
+    if (ImGui::Button("Import Log", ImVec2(-1, 0)))
+        show_import_window = !show_import_window;
+    SetTooltip("Creates a build from your own dps.report log.");
+
+    if (const auto status = LogImport::GetStatus();
+        status.state == LogImport::State::Finished && status.file != last_imported_file)
+    {
+        last_imported_file = status.file;
+        refresh_bench_files();
+    }
+
+    if (show_import_window)
+        render_import_window();
+}
+
+void OptionsRenderType::refresh_bench_files()
+{
+    auto &files = Globals::RenderData.benches_files;
+    /* it points into the old list */
+    filtered_files.clear();
+    files = get_bench_files(Globals::RenderData.bench_path);
+
+    const auto selected = std::ranges::find(files, Globals::RenderData.selected_file_path, &BenchFileInfo::full_path);
+    selected_bench_index = selected != files.end() ? static_cast<int>(selected - files.begin()) : -1;
+}
+
+void OptionsRenderType::render_import_window()
+{
+    static auto url = std::array<char, 256>{};
+    static auto build_name = std::array<char, 64>{};
+    static auto benchmark_type = 0;
+    static auto damage_type = 0;
+    static auto overwrite = false;
+
+    /* the height follows the content, the button to load the build is added after the import */
+    ImGui::SetNextWindowSize(ImVec2(520.0f, 0.0f));
+    if (!ImGui::Begin("Import Log###GW2RotaHelper_Import", &show_import_window, ImGuiWindowFlags_NoResize))
+    {
+        ImGui::End();
         return;
+    }
 
-    render_selection();
+    ImGui::InputTextWithHint("dps.report link", "https://dps.report/...", url.data(), url.size());
+    ImGui::InputTextWithHint("Build name", "for example Greatsword Spear", build_name.data(), build_name.size());
+    SetTooltip("The specialization is added by itself.");
+    ImGui::Combo("Benchmark", &benchmark_type, "DPS\0Quickness\0Alacrity\0");
+    ImGui::Combo("Damage", &damage_type, "Detect automatically\0Power\0Condition\0");
+    ImGui::Checkbox("Replace a build with the same name", &overwrite);
 
-    render_load_buttons();
+    const auto status = LogImport::GetStatus();
+    if (status.state != LogImport::State::Running && ImGui::Button("Convert", ImVec2(-1, 0)))
+    {
+        /* the same build can be imported again */
+        last_imported_file.clear();
+        LogImport::Start({.url = url.data(),
+                          .build_name = build_name.data(),
+                          .benchmark_type = static_cast<LogImport::BenchmarkType>(benchmark_type),
+                          .damage_type = static_cast<LogImport::DamageType>(damage_type),
+                          .overwrite = overwrite},
+                         Globals::RenderData.bench_path);
+    }
+
+    if (status.state == LogImport::State::Failed)
+        ImGui::PushStyleColor(ImGuiCol_Text, ImVec4(1.0f, 0.4f, 0.4f, 1.0f));
+    if (!status.message.empty())
+        ImGui::TextWrapped("%s", status.message.c_str());
+    if (status.state == LogImport::State::Failed)
+        ImGui::PopStyleColor();
+
+    if (status.state == LogImport::State::Finished && ImGui::Button("Load this build", ImVec2(-1, 0)))
+    {
+        const auto &files = Globals::RenderData.benches_files;
+        if (const auto file = std::ranges::find(files, status.file, &BenchFileInfo::full_path); file != files.end())
+        {
+            selected_bench_index = static_cast<int>(file - files.begin());
+            set_data_on_build_load(&*file);
+            Globals::Render.restart_rotation(true);
+        }
+    }
+
+    ImGui::End();
 }
 
 void OptionsRenderType::render_xml_selection()

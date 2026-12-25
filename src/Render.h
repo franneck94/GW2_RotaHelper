@@ -72,4 +72,7 @@ public:
 
     uint32_t num_skills_wo_match = 0U;
     std::chrono::steady_clock::time_point time_since_last_match;
+
+    /* The textures were loaded before the icons of the build were downloaded. */
+    bool has_new_icons = false;
 };

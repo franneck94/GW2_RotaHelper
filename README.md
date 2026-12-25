@@ -161,53 +161,20 @@ In general, you can see in-game the state of a build.
 
 #### Converting your own logs
 
-You can convert your own HTML logs from dps.report or other sources using the provided Python scripts:
+You can create a build from any dps.report log in the game:
 
-0. **Setup Python Environment** (if not already installed):
-   - Install Python 3.10+ from [python.org](https://python.org)
+1. Click on `Import Log` below the build selection
+2. Paste the link of your log, for example `https://dps.report/opVW-20260605-150808_golem`
+3. Enter a name for the build, the specialization is added by itself
+4. Select if it is a DPS, quickness or alacrity build
+5. Click on `Convert` and then on `Load this build`
 
-1. **Clone/Download this Repository**
-   1. Run in CMD: `git clone https://github.com/franneck94/GW2_RotaHelper`
-   2. Change into this directory for the next steps: `cd GW2_RotaHelper`
-   3. Install required python dependencies in the CMD: `pip install -r requirements.txt`
+Notes:
 
-2. **Add manual Log List**
-   - Add your dps.report http link to: `./internal_data/manual_log_list.json`
-     - Optional: Add some SnowCrows guide that uses the same equipment/traits
-
-Example:
-
-```json
-[
-    {
-        "name": "AlacToadEvoker",
-        "url": "https://snowcrows.com/builds/raids/elementalist/condition-alacrity-evoker-pistol-warhorn",
-        "benchmark_type": "alac",
-        "profession": "elementalist",
-        "elite_spec": "evoker",
-        "build_type": "condi",
-        "url_name": "condition-alacrity-evoker-pistol-warhorn",
-        "overall_dps": 40000,
-        "dps_report": "https://dps.report/opVW-20260605-150808_golem",
-        "html_file_path": "/builds/raids/elementalist/condition-alacrity-evoker-pistol-warhorn"
-    }
-]
-```
-
-3. **Download HTML Logs**:
-   - Run in CMD: `python scripts/get_html_logs.py --manual`
-   - This will download HTML logs and save them in the `./internal_data/html/` directory.
-
-4. **Convert to JSON Format**:
-   - Run in CMD: `python scripts/html_log_to_json.py`
-   - This converts the HTML logs to the JSON format used by the addon.
-   - Generated JSON files are saved locally in the `./data/bench/` directory.
-
-5. **Install Your Custom Rotations**:
-   - Copy the generated JSON files to your addon's bench folder
-     - Power DPS: `GW2/addons/GW2RotaHelper/bench/custom/power`
-     - Condition DPS: `GW2/addons/GW2RotaHelper/bench/custom/condition`
-     - etc.
+- The addon takes the player who recorded the log.
+- Power or condition is detected by the damage in the log. Select it under `Damage` if the result is wrong.
+- The builds are saved in `GW2/addons/GW2RotaHelper/bench/custom` and are kept when the benchmarks are updated. Delete the file there to remove a build.
+- The keys of your utility skills are not part of the log.
 
 ## ⚠️ Known Limitations
 

@@ -20,6 +20,7 @@
 #include "Constants.h"
 #include "FileUtils.h"
 #include "KeyboardCapture.h"
+#include "LogImport.h"
 #include "MumbleUtils.h"
 #include "Render.h"
 #include "RtapiEvents.h"
@@ -229,6 +230,7 @@ void AddonUnload()
 
     Globals::APIDefs->GUI_Deregister(AddonRender);
     Globals::APIDefs->GUI_Deregister(AddonOptions);
+    LogImport::Shutdown();
     RtapiEv::Shutdown();
     SkillCasts::Shutdown();
 
