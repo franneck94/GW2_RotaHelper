@@ -367,6 +367,13 @@ void get_rotation_info(const EliteSpecID elite_spec_id,
                         if (_skill_data.name.find("Dual") != std::string::npos &&
                             _skill_data.name.find("Attunement") != std::string::npos)
                         {
+                            constexpr const char *ELEMENTS[] = {"Fire", "Water", "Air", "Earth"};
+                            for (auto element = 0; element < 4; ++element)
+                            {
+                                if (_skill_data.name.find(ELEMENTS[element]) != std::string::npos)
+                                    skill_data.dual_attunement = element;
+                            }
+
                             if (_skill_data.name.find("Fire") != std::string::npos)
                                 skill_data.skill_id = SkillID::WEAPON_SWAP;
                             else if (_skill_data.name.find("Air") != std::string::npos)
@@ -959,6 +966,9 @@ void RotationLogType::load_data(const std::filesystem::path &json_path, const st
     all_rotation_steps = _bench_all_rotation_steps;
     all_rotation_steps_w_swap = _bench_all_rotation_steps_w_swap;
     meta_data = _meta_data;
+    // only now they belong to this build and not to the one loaded before
+    profession_id = meta_data.profession_id;
+    elite_spec_id = meta_data.elite_spec_id;
     skill_key_mapping = _skill_key_mapping;
 
     restart_rotation();
@@ -1295,6 +1305,21 @@ std::string RotationLogType::get_rotation_print_html(const std::map<std::string,
             step.category = PrintCategory::ELITE;
         else if (slot >= SkillSlot::PROFESSION_1)
             step.category = PrintCategory::PROFESSION;
+
+        if (profession_id == ProfessionID::ENGINEER && !step.is_swap)
+        {
+            const auto kit_category = engineer_kit_category(skill_data.name, step.category);
+            step.is_kit_auto_attack = kit_category != step.category && step.category == PrintCategory::AUTO_ATTACK;
+            step.category = kit_category;
+        }
+
+        if (elite_spec_id == EliteSpecID::Weaver)
+        {
+            step.dual_attunement = skill_data.dual_attunement;
+            const auto element_it = element_skills().find(skill_data.name);
+            if (element_it != element_skills().end())
+                step.element = element_it->second;
+        }
 
         const auto info_it = log_skill_info_map.find(skill_data.icon_id);
         if (use_icons && !step.is_swap && info_it != log_skill_info_map.end())

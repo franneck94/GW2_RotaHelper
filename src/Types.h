@@ -164,6 +164,7 @@ struct SkillData
     bool is_profession_skill;
     SkillSlot skill_slot;
     WeaponType weapon_type;
+    int dual_attunement = -1; // element of a "Dual X Attunement", see ElementSkill
 };
 
 struct RotationStep

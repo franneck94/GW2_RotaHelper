@@ -231,6 +231,11 @@ static void render_print_buttons(const bool use_icons)
 
     for (size_t i = 0; i < Settings::PrintSheetColors.size(); ++i)
     {
+        // the kit colors only matter for engineers
+        if (i >= static_cast<size_t>(PrintCategory::BOMB) &&
+            Globals::RotationRun.profession_id != ProfessionID::ENGINEER)
+            break;
+
         auto &color = Settings::PrintSheetColors[i];
         ImGui::PushID(static_cast<int>(i));
 

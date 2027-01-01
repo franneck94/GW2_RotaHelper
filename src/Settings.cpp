@@ -101,8 +101,13 @@ void Load(std::filesystem::path aPath)
         Settings[TRACK_SKILL_CASTS].get_to<bool>(TrackSkillCasts);
     if (!Settings[SHOW_CANCELLED_SKILLS].is_null())
         Settings[SHOW_CANCELLED_SKILLS].get_to<bool>(ShowCancelledSkills);
-    if (Settings[PRINT_SHEET_COLORS].is_array() && Settings[PRINT_SHEET_COLORS].size() == PrintSheetColors.size())
-        Settings[PRINT_SHEET_COLORS].get_to(PrintSheetColors);
+    // an older file has less categories, the new ones keep their default
+    if (Settings[PRINT_SHEET_COLORS].is_array())
+    {
+        const auto &saved = Settings[PRINT_SHEET_COLORS];
+        for (size_t i = 0; i < saved.size() && i < PrintSheetColors.size(); ++i)
+            saved[i].get_to(PrintSheetColors[i]);
+    }
     if (!Settings[PRINT_SHEET_FONT_SIZE].is_null())
         Settings[PRINT_SHEET_FONT_SIZE].get_to<int>(PrintSheetFontSize);
     if (!Settings[PRINT_SHEET_SPACING].is_null())
