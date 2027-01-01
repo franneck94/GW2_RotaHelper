@@ -225,8 +225,11 @@ static void render_print_buttons(const bool use_icons)
         Settings::Save(Globals::SettingsPath);
 
     ImGui::SetNextItemWidth(160.0f);
-    ImGui::SliderInt("Spacing (px)", &Settings::PrintSheetSpacing, 0, 20);
+    ImGui::SliderInt("Spacing (px)", &Settings::PrintSheetSpacing, 0, 40);
     if (ImGui::IsItemDeactivatedAfterEdit())
+        Settings::Save(Globals::SettingsPath);
+
+    if (ImGui::Checkbox("Line below each row", &Settings::PrintSheetRowLines))
         Settings::Save(Globals::SettingsPath);
 
     for (size_t i = 0; i < Settings::PrintSheetColors.size(); ++i)

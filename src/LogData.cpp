@@ -1284,6 +1284,8 @@ std::string RotationLogType::get_rotation_print_html(const std::map<std::string,
     auto steps = std::vector<PrintStep>{};
     auto weapons = std::vector<std::string>{};
 
+    auto split_start = std::optional<float>{}; // a precast split has a negative time
+
     for (const auto &rotation_step : all_rotation_steps_w_swap)
     {
         const auto &skill_data = rotation_step.skill_data;
@@ -1321,6 +1323,19 @@ std::string RotationLogType::get_rotation_print_html(const std::map<std::string,
                 step.element = element_it->second;
         }
 
+        if (elite_spec_id == EliteSpecID::Chronomancer)
+        {
+            if (skill_data.name == "Continuum Split")
+                split_start = rotation_step.time_of_cast;
+            // a split never lasts that long, in case the log misses the shift
+            else if (split_start && rotation_step.time_of_cast - *split_start > 10.0f)
+                split_start.reset();
+
+            step.in_split = split_start.has_value();
+            if (skill_data.name == "Continuum Shift")
+                split_start.reset();
+        }
+
         const auto info_it = log_skill_info_map.find(skill_data.icon_id);
         if (use_icons && !step.is_swap && info_it != log_skill_info_map.end())
         {
@@ -1342,5 +1357,6 @@ std::string RotationLogType::get_rotation_print_html(const std::map<std::string,
     return build_print_html(meta_data.name, split_into_print_rows(steps, weapons),
                             Settings::PrintSheetColors,
                             Settings::PrintSheetFontSize,
-                            Settings::PrintSheetSpacing);
+                            Settings::PrintSheetSpacing,
+                            Settings::PrintSheetRowLines);
 }

@@ -18,8 +18,9 @@ An increase in the third number indicates bugfixes only.
 
 - Added a "Print" button in the keybind overview that opens a colour coded, printable rotation sheet. Its first row "PRE" is left empty for your own notes.
 - The icon overview can be printed too, and can now always be moved and resized.
-- Added a "Print Settings" button in both overview windows to pick the font size and entry spacing of that sheet and the color of each skill category, or no color. Engineer builds also get bomb, grenade and flamethrower colors.
+- Added a "Print Settings" button in both overview windows to pick the font size, entry spacing and row lines of that sheet and the color of each skill category, or no color. Engineer builds also get bomb, grenade and flamethrower colors.
 - On Weaver the rows of that sheet are named and split by both elements, like "Fire/Water".
+- On Chronomancer everything cast during a Continuum Split is framed in purple on that sheet.
 - The top of that sheet estimates how alike the loops of each weapon are, compared to the last and the second last one.
 
 ## 4.9.0

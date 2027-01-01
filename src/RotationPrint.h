@@ -44,6 +44,7 @@ struct PrintStep
     bool is_kit_auto_attack = false; // auto attack which keeps the color of its kit
     std::optional<ElementSkill> element{}; // Weaver weapon skill
     int dual_attunement = -1;              // element of a "Dual X Attunement" swap
+    bool in_split = false;                 // cast during a Chronomancer Continuum Split
 };
 
 struct PrintRow
@@ -148,7 +149,8 @@ inline std::string build_print_html(const std::string &title,
                                     const std::vector<PrintRow> &rows,
                                     const PrintColors &colors = DEFAULT_PRINT_COLORS,
                                     const int font_size = DEFAULT_PRINT_FONT_SIZE,
-                                    const int spacing = DEFAULT_PRINT_SPACING)
+                                    const int spacing = DEFAULT_PRINT_SPACING,
+                                    const bool row_lines = true)
 {
     auto html = std::string{"<!DOCTYPE html>\n<html><head><meta charset=\"utf-8\"><title>"} + escape_html(title) +
                 "</title><style>\n"
@@ -161,10 +163,17 @@ inline std::string build_print_html(const std::string &title,
                 "align-self:flex-start;padding:2px}\n"
                 ".steps,.legend{display:flex;flex-wrap:wrap;gap:" +
                 std::to_string(spacing) +
-                "px;flex:1}.legend{font-size:.67em}.legend span{text-align:left;white-space:normal}\n"
+                "px;flex:1;align-items:center}.legend{font-size:.67em}.legend span{text-align:left;white-space:normal}\n"
                 "img{height:1.8em;width:1.8em;vertical-align:middle}\n"
-                ".pre{min-height:16mm;border-bottom:1px solid #999}\n"
-                "span{min-width:.7em;padding:2px 3px;text-align:center;border-radius:4px;white-space:nowrap}\n"
+                ".sheet{display:inline-block;min-width:50%}\n"
+                ".split{display:flex;flex-wrap:wrap;gap:" +
+                std::to_string(spacing) +
+                "px;align-items:center;border:3px solid #8e44ad;border-radius:8px;background:#f1e4fa;padding:2px}\n"
+                ".label:empty{border:0}.lines .row{border-bottom:1px solid #999;padding-bottom:6px}\n"
+                ".pre{min-height:1.4em}.sheet:not(.lines) .pre{border-bottom:1px solid #999}\n"
+                "span{padding:2px 3px;text-align:center;border-radius:4px;white-space:nowrap}\n"
+                // without a box the padding would only add to the spacing
+                ".steps span:not([style]){padding:2px 0}\n"
                 "</style></head><body>\n<h1>" +
                 escape_html(title) + "</h1>\n<p class=\"legend\">";
 
@@ -180,15 +189,22 @@ inline std::string build_print_html(const std::string &title,
             html += std::format("<span style=\"background:#{:06x}\">{}</span>", colors[i], PRINT_CATEGORY_NAMES[i]);
     }
     html += "</p>\n" + build_loop_estimate(rows);
+    html += std::string{"<div class=\"sheet"} + (row_lines ? " lines" : "") + "\">\n";
     // left empty to note precasts with a pen
     html += "<div class=\"row\"><div class=\"label\">PRE</div><div class=\"steps pre\"></div></div>\n";
 
     for (const auto &row : rows)
     {
         html += "<div class=\"row\"><div class=\"label\">" + escape_html(row.label) + "</div><div class=\"steps\">";
+        auto in_split = false;
         for (size_t i = 0; i < row.steps.size();)
         {
             const auto &step = row.steps[i];
+            if (step.in_split != in_split)
+            {
+                in_split = step.in_split;
+                html += in_split ? "<div class=\"split\">" : "</div>";
+            }
             auto count = size_t{1};
             const auto is_auto_attack = [](const PrintStep &s) {
                 return s.is_kit_auto_attack || s.category == PrintCategory::AUTO_ATTACK;
@@ -197,7 +213,7 @@ inline std::string build_print_html(const std::string &title,
             if (is_aa)
             {
                 while (i + count < row.steps.size() && is_auto_attack(row.steps[i + count]) &&
-                       row.steps[i + count].category == step.category)
+                       row.steps[i + count].category == step.category && row.steps[i + count].in_split == step.in_split)
                     ++count;
             }
 
@@ -211,10 +227,12 @@ inline std::string build_print_html(const std::string &title,
             html += "<span" + style + ">" + content + "</span>";
             i += count;
         }
+        if (in_split)
+            html += "</div>";
         html += "</div></div>\n";
     }
 
-    return html + "</body></html>\n";
+    return html + "</div></body></html>\n";
 }
 
 // Which elements a Weaver has in the main and off hand, -1 if not known yet.
@@ -290,6 +308,14 @@ inline std::vector<PrintRow> split_into_print_rows(const std::vector<PrintStep> 
             row.label = weaver.label();
         if (row.label.empty())
             row.label = kit;
+        // some logs only have a "Weapon Swap" into a kit, its skills still tell which one
+        for (const auto &step : row.steps)
+        {
+            if (row.label.empty() && step.category >= PrintCategory::BOMB)
+                row.label = step.category == PrintCategory::FLAMETHROWER
+                                ? "Flamethrower"
+                                : std::string{PRINT_CATEGORY_NAMES[static_cast<size_t>(step.category)]} + " Kit";
+        }
         rows.push_back(row);
         row = PrintRow{};
     };

@@ -29,6 +29,7 @@ const char *SHOW_CANCELLED_SKILLS = "ShowCancelledSkills";
 const char *PRINT_SHEET_COLORS = "PrintSheetColors";
 const char *PRINT_SHEET_FONT_SIZE = "PrintSheetFontSize";
 const char *PRINT_SHEET_SPACING = "PrintSheetSpacing";
+const char *PRINT_SHEET_ROW_LINES = "PrintSheetRowLines";
 
 namespace Settings
 {
@@ -112,6 +113,8 @@ void Load(std::filesystem::path aPath)
         Settings[PRINT_SHEET_FONT_SIZE].get_to<int>(PrintSheetFontSize);
     if (!Settings[PRINT_SHEET_SPACING].is_null())
         Settings[PRINT_SHEET_SPACING].get_to<int>(PrintSheetSpacing);
+    if (!Settings[PRINT_SHEET_ROW_LINES].is_null())
+        Settings[PRINT_SHEET_ROW_LINES].get_to<bool>(PrintSheetRowLines);
 }
 
 void Save(std::filesystem::path aPath)
@@ -139,6 +142,7 @@ void Save(std::filesystem::path aPath)
         Settings[PRINT_SHEET_COLORS] = PrintSheetColors;
         Settings[PRINT_SHEET_FONT_SIZE] = PrintSheetFontSize;
         Settings[PRINT_SHEET_SPACING] = PrintSheetSpacing;
+        Settings[PRINT_SHEET_ROW_LINES] = PrintSheetRowLines;
 
         std::ofstream file(aPath);
         file << Settings.dump(1, '\t') << std::endl;
@@ -179,4 +183,5 @@ bool ShowCancelledSkills = false;
 PrintColors PrintSheetColors = DEFAULT_PRINT_COLORS;
 int PrintSheetFontSize = DEFAULT_PRINT_FONT_SIZE;
 int PrintSheetSpacing = DEFAULT_PRINT_SPACING;
+bool PrintSheetRowLines = true;
 } // namespace Settings

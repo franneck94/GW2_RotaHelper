@@ -38,6 +38,7 @@ extern const char *SHOW_CANCELLED_SKILLS;
 extern const char *PRINT_SHEET_COLORS;
 extern const char *PRINT_SHEET_FONT_SIZE;
 extern const char *PRINT_SHEET_SPACING;
+extern const char *PRINT_SHEET_ROW_LINES;
 
 namespace Settings
 {
@@ -72,6 +73,7 @@ extern bool ShowCancelledSkills;
 extern PrintColors PrintSheetColors;
 extern int PrintSheetFontSize;
 extern int PrintSheetSpacing;
+extern bool PrintSheetRowLines;
 } // namespace Settings
 
 #endif
