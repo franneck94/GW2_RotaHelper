@@ -56,6 +56,9 @@ public:
     std::string get_keybind_str(const RotationStep &rotation_step, const std::map<std::string, KeybindInfo> &keybinds);
     void get_rotation_icons();
     void get_rotation_text(const std::map<std::string, KeybindInfo> &keybinds);
+    std::string get_rotation_print_html(const std::map<std::string, KeybindInfo> &keybinds,
+                                        const std::filesystem::path &img_path,
+                                        const bool use_icons);
 
     std::list<std::future<void>> futures;
     LogSkillInfoMap log_skill_info_map;

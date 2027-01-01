@@ -26,6 +26,9 @@ const char *CUSTOM_GREY_SKILLS = "CustomGreySkills";
 const char *USE_RTAPI_EVENTS = "UseRtapiEvents";
 const char *TRACK_SKILL_CASTS = "TrackSkillCasts";
 const char *SHOW_CANCELLED_SKILLS = "ShowCancelledSkills";
+const char *PRINT_SHEET_COLORS = "PrintSheetColors";
+const char *PRINT_SHEET_FONT_SIZE = "PrintSheetFontSize";
+const char *PRINT_SHEET_SPACING = "PrintSheetSpacing";
 
 namespace Settings
 {
@@ -98,6 +101,12 @@ void Load(std::filesystem::path aPath)
         Settings[TRACK_SKILL_CASTS].get_to<bool>(TrackSkillCasts);
     if (!Settings[SHOW_CANCELLED_SKILLS].is_null())
         Settings[SHOW_CANCELLED_SKILLS].get_to<bool>(ShowCancelledSkills);
+    if (Settings[PRINT_SHEET_COLORS].is_array() && Settings[PRINT_SHEET_COLORS].size() == PrintSheetColors.size())
+        Settings[PRINT_SHEET_COLORS].get_to(PrintSheetColors);
+    if (!Settings[PRINT_SHEET_FONT_SIZE].is_null())
+        Settings[PRINT_SHEET_FONT_SIZE].get_to<int>(PrintSheetFontSize);
+    if (!Settings[PRINT_SHEET_SPACING].is_null())
+        Settings[PRINT_SHEET_SPACING].get_to<int>(PrintSheetSpacing);
 }
 
 void Save(std::filesystem::path aPath)
@@ -122,6 +131,9 @@ void Save(std::filesystem::path aPath)
         Settings[USE_RTAPI_EVENTS] = UseRtapiEvents;
         Settings[TRACK_SKILL_CASTS] = TrackSkillCasts;
         Settings[SHOW_CANCELLED_SKILLS] = ShowCancelledSkills;
+        Settings[PRINT_SHEET_COLORS] = PrintSheetColors;
+        Settings[PRINT_SHEET_FONT_SIZE] = PrintSheetFontSize;
+        Settings[PRINT_SHEET_SPACING] = PrintSheetSpacing;
 
         std::ofstream file(aPath);
         file << Settings.dump(1, '\t') << std::endl;
@@ -159,4 +171,7 @@ std::map<std::string, std::map<std::string, uint32_t>> UtilitySkillSlots;
 std::set<uint32_t> CustomGreySkills;
 bool TrackSkillCasts = false;
 bool ShowCancelledSkills = false;
+PrintColors PrintSheetColors = DEFAULT_PRINT_COLORS;
+int PrintSheetFontSize = DEFAULT_PRINT_FONT_SIZE;
+int PrintSheetSpacing = DEFAULT_PRINT_SPACING;
 } // namespace Settings

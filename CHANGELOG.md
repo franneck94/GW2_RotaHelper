@@ -12,6 +12,14 @@ An increase in the first number indicates an big update of the rotation logs/bui
 An increase of the second number indicates changes in only the code logic.  
 An increase in the third number indicates bugfixes only.
 
+## 4.10.0 - 2027-01-01
+
+## Notes
+
+- Added a "Print" button in the keybind overview that opens a colour coded, printable rotation sheet. Its first row "PRE" is left empty for your own notes.
+- The icon overview can be printed too, and can now always be moved and resized.
+- Added a "Print Settings" button in both overview windows to pick the font size and entry spacing of that sheet and the color of each skill category, or no color.
+
 ## 4.9.0
 
 ## Notes

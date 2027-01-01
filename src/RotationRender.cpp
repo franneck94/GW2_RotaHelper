@@ -192,6 +192,76 @@ void DrawKeybind(const std::string &keybind_str)
 }
 } // namespace
 
+// Print and its settings, shared by both overview windows.
+static void render_print_buttons(const bool use_icons)
+{
+    if (ImGui::Button("Print"))
+    {
+        const auto file_name = use_icons ? "rotation_print_icons.html" : "rotation_print.html";
+        const auto path = Globals::SettingsPath.parent_path() / file_name;
+        auto file = std::ofstream{path, std::ios::binary};
+        file << Globals::RotationRun.get_rotation_print_html(Globals::RenderData.keybinds,
+                                                             Globals::RenderData.img_path,
+                                                             use_icons);
+        file.close();
+        if (file)
+            ShellExecuteW(nullptr, L"open", path.c_str(), nullptr, nullptr, SW_SHOWNORMAL);
+        else
+            (void)Globals::APIDefs->Log(LOGL_WARNING, "GW2RotaHelper", "Could not write the print sheet");
+    }
+    if (ImGui::IsItemHovered())
+        ImGui::SetTooltip("Opens a printable sheet in your browser, print it with Ctrl+P.");
+
+    ImGui::SameLine();
+    if (ImGui::Button("Print Settings"))
+        ImGui::OpenPopup("##print_settings");
+
+    if (!ImGui::BeginPopup("##print_settings"))
+        return;
+
+    ImGui::SetNextItemWidth(160.0f);
+    ImGui::SliderInt("Font size (pt)", &Settings::PrintSheetFontSize, 10, 32);
+    if (ImGui::IsItemDeactivatedAfterEdit())
+        Settings::Save(Globals::SettingsPath);
+
+    ImGui::SetNextItemWidth(160.0f);
+    ImGui::SliderInt("Spacing (px)", &Settings::PrintSheetSpacing, 0, 20);
+    if (ImGui::IsItemDeactivatedAfterEdit())
+        Settings::Save(Globals::SettingsPath);
+
+    for (size_t i = 0; i < Settings::PrintSheetColors.size(); ++i)
+    {
+        auto &color = Settings::PrintSheetColors[i];
+        ImGui::PushID(static_cast<int>(i));
+
+        auto enabled = color >= 0;
+        if (ImGui::Checkbox(PRINT_CATEGORY_NAMES[i], &enabled))
+        {
+            const auto fallback = DEFAULT_PRINT_COLORS[i] >= 0 ? DEFAULT_PRINT_COLORS[i] : 0xfff2a8;
+            color = enabled ? fallback : -1;
+            Settings::Save(Globals::SettingsPath);
+        }
+
+        if (color >= 0)
+        {
+            float rgb[3] = {((color >> 16) & 0xff) / 255.0f, ((color >> 8) & 0xff) / 255.0f, (color & 0xff) / 255.0f};
+            ImGui::SameLine(160.0f);
+            if (ImGui::ColorEdit3("##color", rgb, ImGuiColorEditFlags_NoInputs))
+            {
+                color = (static_cast<int>(rgb[0] * 255.0f + 0.5f) << 16) |
+                        (static_cast<int>(rgb[1] * 255.0f + 0.5f) << 8) | static_cast<int>(rgb[2] * 255.0f + 0.5f);
+            }
+            // saving on every drag step would rewrite the file each frame
+            if (ImGui::IsItemDeactivatedAfterEdit())
+                Settings::Save(Globals::SettingsPath);
+        }
+
+        ImGui::PopID();
+    }
+
+    ImGui::EndPopup();
+}
+
 void RotationRenderType::render()
 {
     float window_width = 600.0f;
@@ -237,6 +307,8 @@ void RotationRenderType::render_rotation_keybinds(bool &show_rotation_keybinds)
     ImGui::SetNextWindowSize(ImVec2(400, 400), ImGuiCond_Once);
     if (ImGui::Begin("Rotation Keybinds", &show_rotation_keybinds))
     {
+        render_print_buttons(false);
+
         for (const auto &text : Globals::RotationRun.rotation_text)
             ImGui::TextWrapped("%s", text.c_str());
     }
@@ -256,15 +328,14 @@ void RotationRenderType::render_rotation_icons_overview(bool &show_rotation_icon
         Globals::RotationRun.all_rotation_steps.size() - Globals::RotationRun.missing_rotation_steps.size();
 
     auto curr_flags_rota = flags_rota_overview;
-    if (Globals::RenderData.is_not_ui_adjust_active)
-    {
-        curr_flags_rota &= ~ImGuiWindowFlags_NoMove;
-        curr_flags_rota &= ~ImGuiWindowFlags_NoResize;
-    }
+    // unlike the rotation bar, this window can always be moved by its title bar
+    curr_flags_rota &= ~(ImGuiWindowFlags_NoTitleBar | ImGuiWindowFlags_NoMove | ImGuiWindowFlags_NoResize);
 
     ImGui::SetNextWindowSize(ImVec2(400, 400), ImGuiCond_Once);
     if (ImGui::Begin("Rotation Icons Overview", &show_rotation_icons_overview, curr_flags_rota))
     {
+        render_print_buttons(true);
+
         auto should_break = false;
         auto icons_in_line = 0;
 

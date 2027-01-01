@@ -25,6 +25,7 @@
 #include "FileUtils.h"
 #include "LogData.h"
 #include "MumbleUtils.h"
+#include "RotationPrint.h"
 #include "Settings.h"
 #include "Shared.h"
 #include "SkillData.h"
@@ -1264,4 +1265,57 @@ void RotationLogType::get_rotation_text(const std::map<std::string, KeybindInfo>
     {
         rotation_text.push_back(line);
     }
+}
+
+std::string RotationLogType::get_rotation_print_html(const std::map<std::string, KeybindInfo> &keybinds,
+                                                       const std::filesystem::path &img_path,
+                                                       const bool use_icons)
+{
+    auto steps = std::vector<PrintStep>{};
+    auto weapons = std::vector<std::string>{};
+
+    for (const auto &rotation_step : all_rotation_steps_w_swap)
+    {
+        const auto &skill_data = rotation_step.skill_data;
+        const auto slot = skill_data.skill_slot;
+
+        auto step = PrintStep{};
+        step.is_swap = is_skill_in_set(skill_data.name, SkillRuleData::skill_rules.skills_match_weapon_swap_like);
+        step.text = step.is_swap || use_icons ? "" : get_keybind_str(rotation_step, keybinds);
+        if (step.text.empty())
+            step.text = skill_data.name;
+
+        if (skill_data.is_auto_attack || slot == SkillSlot::WEAPON_1)
+            step.category = PrintCategory::AUTO_ATTACK;
+        else if (slot == SkillSlot::HEAL)
+            step.category = PrintCategory::HEAL;
+        else if (slot >= SkillSlot::UTILITY_1 && slot <= SkillSlot::UTILITY_3)
+            step.category = PrintCategory::UTILITY;
+        else if (slot == SkillSlot::ELITE)
+            step.category = PrintCategory::ELITE;
+        else if (slot >= SkillSlot::PROFESSION_1)
+            step.category = PrintCategory::PROFESSION;
+
+        const auto info_it = log_skill_info_map.find(skill_data.icon_id);
+        if (use_icons && !step.is_swap && info_it != log_skill_info_map.end())
+        {
+            // same file name as the downloaded texture, see LoadAllSkillTextures
+            const auto fix_it = SkillRuleData::fix_skill_img_ids.find(skill_data.icon_id);
+            const auto icon_id =
+                fix_it != SkillRuleData::fix_skill_img_ids.end() ? fix_it->second : skill_data.icon_id;
+            const auto &url = info_it->second.icon_url;
+            const auto dot = url.find_last_of('.');
+            const auto file = std::to_string(icon_id) + (dot != std::string::npos ? url.substr(dot) : ".png");
+            if (std::filesystem::exists(img_path / file))
+                step.icon = "img/" + file;
+        }
+
+        steps.push_back(step);
+        weapons.push_back(weapon_type_to_string(skill_data.weapon_type));
+    }
+
+    return build_print_html(meta_data.name, split_into_print_rows(steps, weapons),
+                            Settings::PrintSheetColors,
+                            Settings::PrintSheetFontSize,
+                            Settings::PrintSheetSpacing);
 }

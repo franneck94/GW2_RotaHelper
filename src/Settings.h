@@ -15,6 +15,8 @@ using json = nlohmann::json;
 #include "nexus/Nexus.h"
 #include "rtapi/RTAPI.hpp"
 
+#include "RotationPrint.h"
+
 extern const char *SHOW_WINDOW;
 extern const char *FILTER_BUFFER;
 extern const char *SHOW_WEAPON_SWAP;
@@ -33,6 +35,9 @@ extern const char *CUSTOM_GREY_SKILLS;
 extern const char *USE_RTAPI_EVENTS;
 extern const char *TRACK_SKILL_CASTS;
 extern const char *SHOW_CANCELLED_SKILLS;
+extern const char *PRINT_SHEET_COLORS;
+extern const char *PRINT_SHEET_FONT_SIZE;
+extern const char *PRINT_SHEET_SPACING;
 
 namespace Settings
 {
@@ -64,6 +69,9 @@ extern std::map<std::string, std::map<std::string, uint32_t>> UtilitySkillSlots;
 extern std::set<uint32_t> CustomGreySkills;
 extern bool TrackSkillCasts;
 extern bool ShowCancelledSkills;
+extern PrintColors PrintSheetColors;
+extern int PrintSheetFontSize;
+extern int PrintSheetSpacing;
 } // namespace Settings
 
 #endif

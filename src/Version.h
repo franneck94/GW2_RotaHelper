@@ -2,7 +2,7 @@
 #define VERSION_H
 
 #define MAJOR 4
-#define MINOR 9
+#define MINOR 10
 #define BUILD 0
 #define REVISION 0
 
@@ -12,9 +12,9 @@
 #define VERSION_STRING TOSTRING(MAJOR) "." TOSTRING(MINOR) "." TOSTRING(BUILD) "." TOSTRING(REVISION)
 
 #define LOWER_VERSION_RANGE "4.4.0.0"
-#define UPPER_VERSION_RANGE "4.9.0.0"
+#define UPPER_VERSION_RANGE "4.10.0.0"
 
-#define BUILD_DATE "2026-12-25"
+#define BUILD_DATE "2027-01-01"
 #define BUILD_STR std::string{BUILD_DATE}
 
 #endif // VERSION_H
