@@ -44,6 +44,7 @@ struct PrintStep
     bool is_kit_auto_attack = false; // auto attack which keeps the color of its kit
     std::optional<ElementSkill> element{}; // Weaver weapon skill
     int dual_attunement = -1;              // element of a "Dual X Attunement" swap
+    int attunement = -1;                   // element of a Weaver "X Attunement" swap
     bool in_split = false;                 // cast during a Chronomancer Continuum Split
 };
 
@@ -88,26 +89,38 @@ inline std::string escape_html(const std::string &text)
     return out;
 }
 
+// Auto attacks are filler, missing or moving one matters half as much as any other skill.
+inline double step_weight(const PrintStep &step)
+{
+    return step.is_kit_auto_attack || step.category == PrintCategory::AUTO_ATTACK ? 0.5 : 1.0;
+}
+
 // 0 to 1, how much of two rows is the same presses in the same order.
 inline double row_similarity(const PrintRow &a, const PrintRow &b)
 {
-    if (a.steps.empty() && b.steps.empty())
+    auto total = 0.0;
+    for (const auto *row : {&a, &b})
+        for (const auto &step : row->steps)
+            total += step_weight(step);
+    if (total == 0.0)
         return 1.0;
 
-    // longest common subsequence, so one extra auto attack does not shift everything
-    auto common = std::vector<size_t>(b.steps.size() + 1, 0);
+    // heaviest common subsequence, so one extra auto attack does not shift everything
+    auto common = std::vector<double>(b.steps.size() + 1, 0.0);
     for (const auto &step : a.steps)
     {
-        auto diagonal = size_t{0};
+        auto diagonal = 0.0;
         for (size_t i = 1; i <= b.steps.size(); ++i)
         {
             const auto above = common[i];
-            common[i] = step.text == b.steps[i - 1].text ? diagonal + 1 : (std::max)(common[i], common[i - 1]);
+            common[i] = (std::max)(common[i], common[i - 1]);
+            if (step.text == b.steps[i - 1].text)
+                common[i] = (std::max)(common[i], diagonal + step_weight(step));
             diagonal = above;
         }
     }
 
-    return 2.0 * static_cast<double>(common.back()) / static_cast<double>(a.steps.size() + b.steps.size());
+    return 2.0 * common.back() / total;
 }
 
 // Average similarity of every loop of a weapon to the one "distance" loops before, -1 if there are too few.
@@ -121,6 +134,51 @@ inline double loop_similarity(const std::vector<const PrintRow *> &loops, const 
         sum += row_similarity(*loops[i - distance], *loops[i]);
 
     return sum / static_cast<double>(loops.size() - distance);
+}
+
+// The rows which are enough to play the whole rotation: the opener and one loop of each weapon, two if it
+// alternates. Empty if not every weapon repeats itself at least 90% alike.
+inline std::vector<size_t> find_loop_rows(const std::vector<PrintRow> &rows)
+{
+    // the opener is not part of any loop
+    auto weapons = std::map<std::string, std::vector<const PrintRow *>>{};
+    for (size_t i = 1; i < rows.size(); ++i)
+        weapons[rows[i].label].push_back(&rows[i]);
+    if (weapons.empty())
+        return {};
+
+    auto result = std::vector<size_t>{0};
+    for (const auto &[weapon, loops] : weapons)
+    {
+        auto period = size_t{1};
+        if (loop_similarity(loops, 1) < 0.9)
+            period = 2;
+        if (loop_similarity(loops, period) < 0.9)
+            return {};
+
+        // of the loops which take turns, the one most like the others
+        for (size_t turn = 0; turn < period; ++turn)
+        {
+            auto best = turn;
+            auto best_sum = -1.0;
+            for (auto i = turn; i < loops.size(); i += period)
+            {
+                auto sum = 0.0;
+                for (auto j = turn; j < loops.size(); j += period)
+                    sum += row_similarity(*loops[i], *loops[j]);
+                if (sum > best_sum)
+                {
+                    best = i;
+                    best_sum = sum;
+                }
+            }
+            result.push_back(static_cast<size_t>(loops[best] - rows.data()));
+        }
+    }
+
+    // in the order they are played
+    std::sort(result.begin(), result.end());
+    return result;
 }
 
 inline std::string build_loop_estimate(const std::vector<PrintRow> &rows)
@@ -150,7 +208,8 @@ inline std::string build_print_html(const std::string &title,
                                     const PrintColors &colors = DEFAULT_PRINT_COLORS,
                                     const int font_size = DEFAULT_PRINT_FONT_SIZE,
                                     const int spacing = DEFAULT_PRINT_SPACING,
-                                    const bool row_lines = true)
+                                    const bool row_lines = true,
+                                    const size_t cycles_per_line = 1)
 {
     auto html = std::string{"<!DOCTYPE html>\n<html><head><meta charset=\"utf-8\"><title>"} + escape_html(title) +
                 "</title><style>\n"
@@ -169,6 +228,7 @@ inline std::string build_print_html(const std::string &title,
                 ".split{display:flex;flex-wrap:wrap;gap:" +
                 std::to_string(spacing) +
                 "px;align-items:center;border:3px solid #8e44ad;border-radius:8px;background:#f1e4fa;padding:2px}\n"
+                ".tag{border:1px solid #333;font-size:.6em;margin-left:10px}\n"
                 ".label:empty{border:0}.lines .row{border-bottom:1px solid #999;padding-bottom:6px}\n"
                 ".pre{min-height:1.4em}.sheet:not(.lines) .pre{border-bottom:1px solid #999}\n"
                 "span{padding:2px 3px;text-align:center;border-radius:4px;white-space:nowrap}\n"
@@ -188,14 +248,22 @@ inline std::string build_print_html(const std::string &title,
         if (used && colors[i] >= 0)
             html += std::format("<span style=\"background:#{:06x}\">{}</span>", colors[i], PRINT_CATEGORY_NAMES[i]);
     }
-    html += "</p>\n" + build_loop_estimate(rows);
+    html += "</p>\n";
+#ifdef _DEBUG
+    html += build_loop_estimate(rows);
+#endif
     html += std::string{"<div class=\"sheet"} + (row_lines ? " lines" : "") + "\">\n";
     // left empty to note precasts with a pen
     html += "<div class=\"row\"><div class=\"label\">PRE</div><div class=\"steps pre\"></div></div>\n";
 
-    for (const auto &row : rows)
+    for (size_t index = 0; index < rows.size(); ++index)
     {
-        html += "<div class=\"row\"><div class=\"label\">" + escape_html(row.label) + "</div><div class=\"steps\">";
+        const auto &row = rows[index];
+        // a line starts with the label of its first cycle, the others get theirs in between
+        if (index % cycles_per_line == 0)
+            html += "<div class=\"row\"><div class=\"label\">" + escape_html(row.label) + "</div><div class=\"steps\">";
+        else if (!row.label.empty())
+            html += "<span class=\"tag\">" + escape_html(row.label) + "</span>";
         auto in_split = false;
         for (size_t i = 0; i < row.steps.size();)
         {
@@ -229,7 +297,8 @@ inline std::string build_print_html(const std::string &title,
         }
         if (in_split)
             html += "</div>";
-        html += "</div></div>\n";
+        if (index % cycles_per_line == cycles_per_line - 1 || index + 1 == rows.size())
+            html += "</div></div>\n";
     }
 
     return html + "</div></body></html>\n";
@@ -306,6 +375,10 @@ inline std::vector<PrintRow> split_into_print_rows(const std::vector<PrintStep> 
             return;
         if (!weaver.label().empty())
             row.label = weaver.label();
+        // an Elementalist cycle is named by its attunement, not by the weapon
+        // on Weaver the element alone says too little, its label with both hands stays
+        if (kit.ends_with(" Attunement") && weaver.label().empty())
+            row.label = kit.substr(0, kit.find(' '));
         if (row.label.empty())
             row.label = kit;
         // some logs only have a "Weapon Swap" into a kit, its skills still tell which one
@@ -327,6 +400,8 @@ inline std::vector<PrintRow> split_into_print_rows(const std::vector<PrintStep> 
             flush();
             if (const auto element = steps[i].dual_attunement; element >= 0)
                 weaver = {element, element};
+            else if (const auto main_hand = steps[i].attunement; main_hand >= 0)
+                weaver = {main_hand, weaver.primary}; // the old main hand element moves to the off hand
             // "Weapon Swap" and "Exit ..." do not name what comes next.
             const auto &name = steps[i].text;
             kit = (name == "Weapon Swap" || name.starts_with("Exit")) ? "" : name;

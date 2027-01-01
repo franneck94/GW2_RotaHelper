@@ -195,22 +195,35 @@ void DrawKeybind(const std::string &keybind_str)
 // Print and its settings, shared by both overview windows.
 static void render_print_buttons(const bool use_icons)
 {
-    if (ImGui::Button("Print"))
-    {
-        const auto file_name = use_icons ? "rotation_print_icons.html" : "rotation_print.html";
+    const auto print = [use_icons](const bool loop_only) {
+        const auto file_name = std::string{"rotation_print"} + (use_icons ? "_icons" : "") +
+                               (loop_only ? "_loop" : "") + ".html";
         const auto path = Globals::SettingsPath.parent_path() / file_name;
         auto file = std::ofstream{path, std::ios::binary};
         file << Globals::RotationRun.get_rotation_print_html(Globals::RenderData.keybinds,
                                                              Globals::RenderData.img_path,
-                                                             use_icons);
+                                                             use_icons,
+                                                             loop_only);
         file.close();
         if (file)
             ShellExecuteW(nullptr, L"open", path.c_str(), nullptr, nullptr, SW_SHOWNORMAL);
         else
             (void)Globals::APIDefs->Log(LOGL_WARNING, "GW2RotaHelper", "Could not write the print sheet");
-    }
+    };
+
+    if (ImGui::Button("Print"))
+        print(false);
     if (ImGui::IsItemHovered())
         ImGui::SetTooltip("Opens a printable sheet in your browser, print it with Ctrl+P.");
+
+    if (!Globals::RotationRun.loop_rows.empty())
+    {
+        ImGui::SameLine();
+        if (ImGui::Button("Print Loop"))
+            print(true);
+        if (ImGui::IsItemHovered())
+            ImGui::SetTooltip("This rotation repeats itself: prints only the opener and one loop of each weapon.");
+    }
 
     ImGui::SameLine();
     if (ImGui::Button("Print Settings"))

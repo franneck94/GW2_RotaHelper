@@ -946,6 +946,7 @@ void RotationLogType::load_data(const std::filesystem::path &json_path, const st
     log_skill_info_map.clear();
     all_rotation_steps.clear();
     auto_attack_indices.clear();
+    loop_rows.clear();
 
     auto jsons_skill_data = nlohmann::json{};
     const auto load_success = load_skill_data_map(json_path, jsons_skill_data);
@@ -975,6 +976,9 @@ void RotationLogType::load_data(const std::filesystem::path &json_path, const st
 
     if (!all_rotation_steps.empty())
         calculate_auto_attack_indices();
+
+    // only for loop_rows, the page is thrown away
+    (void)get_rotation_print_html({}, {}, true);
 
     futures = StartDownloadAllSkillIcons(log_skill_info_map, img_path);
     (void)Globals::APIDefs->Log(LOGL_DEBUG, "GW2RotaHelper", "Loaded Rotation");
@@ -1054,6 +1058,7 @@ void RotationLogType::reset_rotation()
     meta_data = MetaData{};
     auto_attack_indices.clear();
     rotation_skills.clear();
+    loop_rows.clear();
     (void)Globals::APIDefs->Log(LOGL_DEBUG, "GW2RotaHelper", "Resetted Rotation");
 }
 
@@ -1279,7 +1284,8 @@ void RotationLogType::get_rotation_text(const std::map<std::string, KeybindInfo>
 
 std::string RotationLogType::get_rotation_print_html(const std::map<std::string, KeybindInfo> &keybinds,
                                                        const std::filesystem::path &img_path,
-                                                       const bool use_icons)
+                                                       const bool use_icons,
+                                                       const bool loop_only)
 {
     auto steps = std::vector<PrintStep>{};
     auto weapons = std::vector<std::string>{};
@@ -1318,6 +1324,15 @@ std::string RotationLogType::get_rotation_print_html(const std::map<std::string,
         if (elite_spec_id == EliteSpecID::Weaver)
         {
             step.dual_attunement = skill_data.dual_attunement;
+            constexpr const char *ATTUNEMENTS[] = {"Fire Attunement",
+                                                   "Water Attunement",
+                                                   "Air Attunement",
+                                                   "Earth Attunement"};
+            for (auto element = 0; element < 4; ++element)
+            {
+                if (skill_data.name == ATTUNEMENTS[element])
+                    step.attunement = element;
+            }
             const auto element_it = element_skills().find(skill_data.name);
             if (element_it != element_skills().end())
                 step.element = element_it->second;
@@ -1354,9 +1369,31 @@ std::string RotationLogType::get_rotation_print_html(const std::map<std::string,
         weapons.push_back(weapon_type_to_string(skill_data.weapon_type));
     }
 
-    return build_print_html(meta_data.name, split_into_print_rows(steps, weapons),
+    auto rows = split_into_print_rows(steps, weapons);
+    // without keys every step is compared by its skill name, which is how load_data looks for the loop
+    if (keybinds.empty() && img_path.empty())
+        loop_rows = find_loop_rows(rows);
+
+    auto title = meta_data.name;
+    if (loop_only)
+    {
+        auto loop = std::vector<PrintRow>{};
+        for (const auto i : loop_rows)
+        {
+            if (i < rows.size())
+                loop.push_back(rows[i]);
+        }
+        rows = std::move(loop);
+        title += " (loop)";
+    }
+
+    return build_print_html(title,
+                            rows,
                             Settings::PrintSheetColors,
                             Settings::PrintSheetFontSize,
                             Settings::PrintSheetSpacing,
-                            Settings::PrintSheetRowLines);
+                            Settings::PrintSheetRowLines,
+                            elite_spec_id == EliteSpecID::Weaver         ? 4
+                            : profession_id == ProfessionID::ELEMENTALIST ? 2
+                                                                          : 1);
 }

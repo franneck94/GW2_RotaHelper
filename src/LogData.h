@@ -58,7 +58,10 @@ public:
     void get_rotation_text(const std::map<std::string, KeybindInfo> &keybinds);
     std::string get_rotation_print_html(const std::map<std::string, KeybindInfo> &keybinds,
                                         const std::filesystem::path &img_path,
-                                        const bool use_icons);
+                                        const bool use_icons,
+                                        const bool loop_only = false);
+    /* rows of the short print sheet, empty if the rotation does not loop */
+    std::vector<size_t> loop_rows;
 
     std::list<std::future<void>> futures;
     LogSkillInfoMap log_skill_info_map;
