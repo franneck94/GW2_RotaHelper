@@ -285,11 +285,11 @@ inline std::string build_print_html(const std::string &title,
                     ++count;
             }
 
-            const auto content =
-                step.icon.empty()
-                    ? escape_html(is_aa ? std::to_string(count) + "xAA" : step.text)
-                    : (is_aa ? std::to_string(count) + "x " : std::string{}) + "<img src=\"" + escape_html(step.icon) +
-                          "\" alt=\"" + escape_html(step.text) + "\">";
+            const auto times = is_aa && count > 1 ? "x" + std::to_string(count) : std::string{};
+            const auto content = step.icon.empty()
+                                     ? escape_html(is_aa ? "AA" + times : step.text)
+                                     : "<img src=\"" +
+                                           escape_html(step.icon) + "\" alt=\"" + escape_html(step.text) + "\">" + times;
             const auto color = colors[static_cast<size_t>(step.category)];
             const auto style = color >= 0 ? std::format(" style=\"background:#{:06x}\"", color) : std::string{};
             html += "<span" + style + ">" + content + "</span>";

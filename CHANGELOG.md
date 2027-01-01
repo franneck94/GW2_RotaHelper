@@ -18,6 +18,8 @@ An increase in the third number indicates bugfixes only.
 
 - Added a "Print" button in the keybind overview that opens a colour coded, printable rotation sheet. Its first row "PRE" is left empty for your own notes.
 - If every weapon repeats itself at least 90% alike, "Print Loop" prints a short sheet with the opener and one loop.
+- Fixed Guardian spear skill 2 (Helio Rush) showing twice when it hits the target twice.
+- Fixed the Lesser Symbol of Blades proc showing as a Sword skill, and rows starting with an F skill being named "Utility".
 - The icon overview can be printed too, and can now always be moved and resized.
 - Added a "Print Settings" button in both overview windows to pick the font size, entry spacing and row lines of that sheet and the color of each skill category, or no color. Engineer builds also get bomb, grenade and flamethrower colors.
 - On Weaver the rows of that sheet are named and split by both elements, like "Fire/Water".

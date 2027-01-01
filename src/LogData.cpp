@@ -322,6 +322,11 @@ void get_rotation_info(const EliteSpecID elite_spec_id,
                 }
             }
 
+            // a trait proc which has the icon of the Sword skill Symbol of Blades
+            const auto log_info_it = log_skill_info_map.find(icon_id);
+            if (log_info_it != log_skill_info_map.end() && log_info_it->second.name == "Lesser Symbol of Blades")
+                continue;
+
             // Search for skill name in skill_data_map using icon_id
             auto skill_data = SkillData{};
             skill_data.recharge_time = -1;
@@ -464,6 +469,11 @@ void get_rotation_info(const EliteSpecID elite_spec_id,
                 }
             }
         }
+
+        // Helio Rush (Guardian spear 2) is logged twice if it hits the target twice
+        if (it->skill_data.skill_id == SkillID::HELIO_RUSH && it != all_rotation_steps.begin() &&
+            std::prev(it)->skill_data.skill_id == SkillID::HELIO_RUSH)
+            should_remove = true;
 
         if (should_remove)
             it = all_rotation_steps.erase(it);
@@ -1165,10 +1175,12 @@ void RotationLogType::get_rotation_text(const std::map<std::string, KeybindInfo>
     rotation_text.clear();
 
     bool first_in_line = true;
+    auto row_weapon = std::string{};
 
     const auto &rotation = Globals::RotationRun.all_rotation_steps_w_swap;
 
-    auto prev_was_aa = false;
+    auto aa_count = 0;
+    auto aa_start = size_t{0}; // where the running auto attacks start in the line
     for (const auto &rotation_step : rotation)
     {
         const auto skill_data = rotation_step.skill_data;
@@ -1181,7 +1193,9 @@ void RotationLogType::get_rotation_text(const std::map<std::string, KeybindInfo>
             if (line == "")
                 continue;
 
-            if (line.find(": ") == std::string::npos)
+            if (!row_weapon.empty())
+                line = row_weapon + ": " + line;
+            else
             {
                 // XXX: Hacky Solution
                 auto kit_name = std::string{"Utility"};
@@ -1217,67 +1231,48 @@ void RotationLogType::get_rotation_text(const std::map<std::string, KeybindInfo>
             line += "\n";
             rotation_text.push_back(line);
             line.clear();
+            row_weapon.clear();
             first_in_line = true;
-            prev_was_aa = false;
+            aa_count = 0;
         }
         else
         {
-            if (line == "" && weapon_type_str != "None")
+            // the row can start with an F or utility skill, so any weapon skill in it names it
+            const auto is_weapon_slot =
+                skill_data.skill_slot >= SkillSlot::WEAPON_1 && skill_data.skill_slot <= SkillSlot::WEAPON_5;
+            if (row_weapon.empty() && is_weapon_slot && weapon_type_str != "None")
+                row_weapon = weapon_type_str;
+
+            const auto curr_is_aa = skill_data.skill_slot == SkillSlot::WEAPON_1 && keybind_str != "";
+
+            if (curr_is_aa && aa_count > 0)
+                line.resize(aa_start);
+            else
             {
-                line = weapon_type_str + ": ";
+                if (!first_in_line)
+                    line += " - ";
+                aa_start = line.size();
             }
 
-            if (!first_in_line)
+            if (curr_is_aa)
             {
-                line += " - ";
+                ++aa_count;
+                line += aa_count > 1 ? "AAx" + std::to_string(aa_count) : std::string{"AA"};
+            }
+            else
+            {
+                aa_count = 0;
+                line += keybind_str;
             }
 
-            auto curr_is_aa = skill_data.skill_slot == SkillSlot::WEAPON_1;
-
-            if (keybind_str != "")
-            {
-                if (prev_was_aa && curr_is_aa)
-                {
-                    const auto search_str = std::string{"xAA"};
-                    const auto slcie_size = search_str.size() + 4;
-                    auto keep_slice = line.size() >= slcie_size ? line.substr(0, line.size() - slcie_size) : line;
-                    auto prev_counter =
-                        line.size() >= slcie_size ? line.substr(line.size() - slcie_size, slcie_size) : line;
-
-                    if (prev_counter.find(search_str) != std::string::npos)
-                    {
-                        auto found_idx = prev_counter.find("x");
-                        auto count_str = prev_counter.substr(0, found_idx);
-                        int count = 0;
-                        try
-                        {
-                            count = std::stoi(count_str);
-                        }
-                        catch (...)
-                        {
-                            count = 1;
-                        }
-                        count++;
-                        line = keep_slice + std::to_string(count) + "xAA";
-                    }
-                }
-                else if (curr_is_aa)
-                {
-                    line += "1xAA";
-                }
-                else
-                {
-                    line += keybind_str;
-                }
-            }
-
-            prev_was_aa = curr_is_aa;
             first_in_line = false;
         }
     }
 
     if (line != "")
     {
+        if (!row_weapon.empty())
+            line = row_weapon + ": " + line;
         rotation_text.push_back(line);
     }
 }
