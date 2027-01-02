@@ -17,6 +17,10 @@ Depending on which skill the user activates, the GUI will proceed onwards in the
 
 ## 🎯 User Guide
 
+#### Printing a Rotation
+
+The `Print` button in the keybind overview opens a colour coded rotation sheet to print. The icon overview can be printed too, and `Print Settings` in both windows changes font size, spacing, row lines and colors.
+
 #### Selecting a Rotation
 
 - The addon ships exported benchmark rotations from the Snow Crows [website](https://snowcrows.com/benchmarks).
@@ -158,6 +162,17 @@ In general, you can see in-game the state of a build.
 <div align="left" style="margin-left:50px;">
    <img src="./media/build_categories.png" alt="Example Screenshot" />
 </div>
+
+#### Updating the benchmarks
+
+Click on `Rescan Benchmarks` below the build selection to download the latest builds from [Snow Crows](https://snowcrows.com/benchmarks).
+Only builds with a new log are downloaded again, so the first time can take a few minutes.
+
+Notes:
+
+- Reload a build to see its new rotation.
+- The keys of your utility skills are not part of the log. They are kept if the new log still has the skill, new builds have none.
+- The next update of the benchmark files by the addon replaces the rescanned builds.
 
 #### Converting your own logs
 

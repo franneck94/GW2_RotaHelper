@@ -1555,8 +1555,18 @@ void OptionsRenderType::render_select_bench()
         show_import_window = !show_import_window;
     SetTooltip("Creates a build from your own dps.report or Wingman log.");
 
-    if (const auto status = LogImport::GetStatus();
-        status.state == LogImport::State::Finished && status.file != last_imported_file)
+    const auto status = LogImport::GetStatus();
+    if (status.state != LogImport::State::Running && ImGui::Button("Rescan Benchmarks", ImVec2(-1, 0)))
+    {
+        /* the next rescan has to refresh the list again */
+        last_imported_file.clear();
+        LogImport::StartRescan(Globals::RenderData.bench_path);
+    }
+    SetTooltip("Downloads the latest benchmark builds from Snow Crows.");
+    if (!show_import_window && !status.message.empty())
+        ImGui::TextWrapped("%s", status.message.c_str());
+
+    if (status.state == LogImport::State::Finished && status.file != last_imported_file)
     {
         last_imported_file = status.file;
         refresh_bench_files();
@@ -1620,7 +1630,8 @@ void OptionsRenderType::render_import_window()
     if (status.state == LogImport::State::Failed)
         ImGui::PopStyleColor();
 
-    if (status.state == LogImport::State::Finished && ImGui::Button("Load this build", ImVec2(-1, 0)))
+    if (status.state == LogImport::State::Finished && status.file.extension() == ".json" &&
+        ImGui::Button("Load this build", ImVec2(-1, 0)))
     {
         const auto &files = Globals::RenderData.benches_files;
         if (const auto file = std::ranges::find(files, status.file, &BenchFileInfo::full_path); file != files.end())

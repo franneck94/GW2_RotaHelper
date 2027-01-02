@@ -74,6 +74,8 @@ struct Status
 /* Downloads and converts the log in the background. */
 void Start(const Request &request, const std::filesystem::path &bench_path);
 [[nodiscard]] Status GetStatus();
-/* Cancels a running import. Call it before the addon is unloaded. */
+/* Downloads the benchmark builds of Snow Crows again in the background, shares the status with Start. */
+void StartRescan(const std::filesystem::path &bench_path);
+/* Cancels a running import or rescan. Call it before the addon is unloaded. */
 void Shutdown();
 } // namespace LogImport

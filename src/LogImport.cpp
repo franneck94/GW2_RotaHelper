@@ -94,7 +94,7 @@ std::string download_log(const LogImport::Log &log, const std::stop_token &stop_
                    &http_status,
                    &http_status_size,
                    nullptr);
-    if (http_status == HTTP_STATUS_FORBIDDEN || http_status == HTTP_STATUS_NOT_FOUND)
+    if (log.site != "Snow Crows" && (http_status == HTTP_STATUS_FORBIDDEN || http_status == HTTP_STATUS_NOT_FOUND))
         throw std::runtime_error(log.site + " does not know this log.");
     if (http_status != HTTP_STATUS_OK)
         throw std::runtime_error(log.site + " answered with the error " + std::to_string(http_status) + ".");
@@ -240,6 +240,61 @@ std::string find_profession(const std::string &spec)
     return "Unknown";
 }
 
+struct Rotation
+{
+    nlohmann::json casts;
+    nlohmann::json skill_map;
+};
+
+Rotation read_rotation(const nlohmann::json &log, const nlohmann::json &player)
+{
+    if (!player.contains("rotation"))
+        throw std::runtime_error("The log has no rotation.");
+
+    struct Cast
+    {
+        std::int64_t time_ms;
+        std::int64_t duration_ms;
+        int icon_id;
+    };
+    auto casts = std::vector<Cast>{};
+    auto skill_map = nlohmann::json::object();
+    for (const auto &entry : player.at("rotation"))
+    {
+        const auto skill = log.at("skillMap").find("s" + std::to_string(entry.at("id").get<std::int64_t>()));
+        if (skill == log.at("skillMap").end())
+            continue;
+        const auto icon_id = icon_id_of(*skill);
+        if (icon_id == 0)
+            continue;
+
+        const auto skill_name = skill->value("name", std::string{"Unknown"});
+        for (const auto &cast : entry.at("skills"))
+        {
+            const auto duration_ms = cast.at("duration").get<std::int64_t>();
+            if (is_dropped_cast(skill_name, duration_ms, cast.value("timeGained", std::int64_t{0})))
+                continue;
+
+            casts.push_back({cast.at("castTime").get<std::int64_t>(), duration_ms, icon_id});
+            const auto key = "s" + std::to_string(icon_id);
+            if (!skill_map.contains(key))
+                skill_map[key] = {{"name", skill_name},
+                                  {"icon", skill->at("icon")},
+                                  {"traitProc", false},
+                                  {"gearProc", false}};
+        }
+    }
+    if (casts.empty())
+        throw std::runtime_error("The log has no rotation.");
+    std::ranges::stable_sort(casts, {}, &Cast::time_ms);
+
+    auto rotation = nlohmann::json::array();
+    for (const auto &cast : casts)
+        rotation.push_back(
+            {static_cast<double>(cast.time_ms) / 1000.0, cast.icon_id, static_cast<double>(cast.duration_ms), 1, 1.0});
+    return {std::move(rotation), std::move(skill_map)};
+}
+
 /* Named like the benchmarks, for example condition_alacrity_evoker_pistol_warhorn. */
 std::string file_stem(const LogImport::Request &request, const std::string &damage_type, const std::string &spec)
 {
@@ -299,6 +354,206 @@ void import_log(const std::stop_token &stop_token,
         set_status(LogImport::State::Failed, error.what());
     }
 }
+/* The same as scripts/get_benchmarks.py does. */
+struct Benchmark
+{
+    std::string url_name;
+    std::filesystem::path file;
+    LogImport::Log log;
+    nlohmann::json metadata;
+};
+
+/* The page has the links to the logs, so the page of each build is not needed: Snow Crows blocks that many requests. */
+std::vector<Benchmark> find_benchmarks(const std::string &page, const std::string &benchmark_type)
+{
+    constexpr auto title_class = std::string_view{"class=\"font-medium line-clamp-1\""};
+    constexpr auto href = std::string_view{"href=\""};
+
+    auto builds = std::vector<Benchmark>{};
+    auto names = std::set<std::string>{};
+    for (auto title = page.find(title_class); title != std::string::npos; title = page.find(title_class, title + 1))
+    {
+        const auto tag = page.rfind("<a ", title);
+        const auto begin = page.find(href, tag);
+        if (tag == std::string::npos || begin == std::string::npos || begin > title)
+            continue;
+        const auto path =
+            page.substr(begin + href.size(), page.find('"', begin + href.size()) - begin - href.size());
+        const auto url_name = path.substr(path.find_last_of('/') + 1);
+        /* it becomes a file name */
+        const auto is_safe = [](const unsigned char c) { return c < 128 && (std::isalnum(c) || c == '-' || c == '_'); };
+        if (url_name.empty() || !std::ranges::all_of(url_name, is_safe) || !names.insert(url_name).second)
+            continue;
+
+        /* everything up to the next title belongs to this build */
+        const auto card = std::string_view{page}.substr(title, page.find(title_class, title + 1) - title);
+
+        auto log = std::optional<LogImport::Log>{};
+        if (const auto link = card.find("href=\"https://dps.report/"); link != std::string_view::npos)
+        {
+            const auto url = card.substr(link + href.size());
+            log = LogImport::FindLog(std::string{url.substr(0, url.find('"'))});
+        }
+        if (!log.has_value())
+            continue;
+
+        /* the best result, the other number is what most players reach */
+        auto dps = 0;
+        if (const auto icon = card.find("fa-angle-double-up"); icon != std::string_view::npos)
+        {
+            const auto text = card.find("</i>", icon);
+            for (auto i = text + 4; text != std::string_view::npos && i < card.size() && card[i] != '<'; ++i)
+            {
+                if (card[i] >= '0' && card[i] <= '9' && dps < 10'000'000)
+                    dps = dps * 10 + (card[i] - '0');
+            }
+        }
+
+        auto name = url_name;
+        auto stem = std::string{};
+        auto profession = std::string{"Unknown"};
+        auto spec = std::string{};
+        auto is_condition = false;
+        auto word = std::string{};
+        for (auto &c : name)
+        {
+            const auto is_start = &c == name.data() || c == '-' || *(&c - 1) == ' ';
+            stem += c == '-' ? '_' : static_cast<char>(std::tolower(static_cast<unsigned char>(c)));
+            if (c == '-')
+                c = ' ';
+            else if (is_start)
+                c = static_cast<char>(std::toupper(static_cast<unsigned char>(c)));
+        }
+        for (const auto c : stem + "_")
+        {
+            if (c != '_')
+            {
+                word += c;
+                continue;
+            }
+            is_condition = is_condition || word == "condition" || word == "condi";
+            if (const auto found = find_profession(word); found != "Unknown" && spec.empty())
+            {
+                profession = found;
+                spec = word == found ? "" : word;
+            }
+            word.clear();
+        }
+
+        const auto build_type = std::string{is_condition ? "condition" : "power"};
+        auto metadata = nlohmann::json{{"name", name},
+                                       {"profession", profession},
+                                       {"elite_spec", spec},
+                                       {"build_type", build_type},
+                                       {"benchmark_type", benchmark_type},
+                                       {"url", "https://snowcrows.com" + path},
+                                       {"dps_report_url", log->link},
+                                       {"overall_dps", nullptr}};
+        if (dps > 0)
+            metadata["overall_dps"] = dps;
+
+        builds.push_back({url_name,
+                          std::filesystem::path{benchmark_type} / build_type / (stem + "_v4.json"),
+                          *log,
+                          std::move(metadata)});
+    }
+    return builds;
+}
+
+/* True if the file of the build was written. */
+bool update_benchmark(const Benchmark &benchmark,
+                      const std::filesystem::path &bench_path,
+                      const std::stop_token &stop_token)
+{
+    const auto path = bench_path / benchmark.file;
+    auto old = nlohmann::json{};
+    if (auto file = std::ifstream{path, std::ios::binary})
+        old = nlohmann::json::parse(file, nullptr, false);
+
+    auto build = old;
+    /* the log is only downloaded again if the benchmark has a new one */
+    const auto has_same_log =
+        old.is_object() && old.contains("buildMetadata") &&
+        old["buildMetadata"].value("dps_report_url", std::string{}) == benchmark.log.link;
+    if (!has_same_log)
+    {
+        const auto log = LogImport::ParseLog(download_log(benchmark.log, stop_token));
+        auto [rotation, skill_map] = read_rotation(log, find_player(log));
+
+        /* the keys of the utility skills are not part of the log, keep the known ones */
+        auto keys = nlohmann::json::object();
+        for (const auto *slot : {"slot_6", "slot_7", "slot_8", "slot_9", "slot_0"})
+        {
+            auto icon_id = -1;
+            if (old.is_object() && old.contains("SkillKeyMapping"))
+                icon_id = old["SkillKeyMapping"].value(slot, -1);
+            keys[slot] = skill_map.contains("s" + std::to_string(icon_id)) ? icon_id : -1;
+        }
+        build = {{"rotation", nlohmann::json::array({std::move(rotation)})},
+                 {"skillMap", std::move(skill_map)},
+                 {"SkillKeyMapping", std::move(keys)}};
+    }
+    build["buildMetadata"] = benchmark.metadata;
+    if (build == old)
+        return false;
+
+    /* the old file stays if writing fails */
+    std::filesystem::create_directories(path.parent_path());
+    auto temp_path = path;
+    temp_path += ".tmp";
+    auto file = std::ofstream{temp_path, std::ios::binary};
+    file << build.dump(2);
+    file.close();
+    if (!file)
+        throw std::runtime_error("The build could not be saved.");
+    std::filesystem::rename(temp_path, path);
+    return true;
+}
+
+void rescan(const std::stop_token &stop_token, const std::filesystem::path &bench_path)
+{
+    try
+    {
+        auto benchmarks = std::vector<Benchmark>{};
+        for (const auto &[type, query] : {std::pair{"dps", "none"},
+                                          std::pair{"quick", "quickness"},
+                                          std::pair{"alac", "alacrity"}})
+        {
+            const auto page = download_log({.site = "Snow Crows",
+                                            .link = {},
+                                            .data_url = std::string{"https://snowcrows.com/benchmarks?b="} + query},
+                                           stop_token);
+            auto found = find_benchmarks(page, type);
+            if (found.empty())
+                throw std::runtime_error("No logs found, the page of Snow Crows was probably changed.");
+            std::ranges::move(found, std::back_inserter(benchmarks));
+        }
+
+        auto updated = 0;
+        auto failed = 0;
+        for (auto i = std::size_t{0}; i < benchmarks.size() && !stop_token.stop_requested(); ++i)
+        {
+            set_status(LogImport::State::Running,
+                       "Checking build " + std::to_string(i + 1) + " of " + std::to_string(benchmarks.size()) + "...");
+            try
+            {
+                updated += update_benchmark(benchmarks[i], bench_path, stop_token) ? 1 : 0;
+            }
+            catch (const std::exception &)
+            {
+                ++failed;
+            }
+        }
+
+        set_status(LogImport::State::Finished,
+                   std::to_string(updated) + " builds updated, " + std::to_string(failed) + " failed.",
+                   bench_path);
+    }
+    catch (const std::exception &error)
+    {
+        set_status(LogImport::State::Failed, error.what());
+    }
+}
 } // namespace
 
 std::optional<LogImport::Log> LogImport::FindLog(const std::string &url)
@@ -343,50 +598,7 @@ nlohmann::json LogImport::ParseLog(const std::string &text)
 LogImport::Build LogImport::Convert(const nlohmann::json &log, const Request &request, const std::string &log_link)
 {
     const auto &player = find_player(log);
-    if (!player.contains("rotation"))
-        throw std::runtime_error("The log has no rotation.");
-
-    struct Cast
-    {
-        std::int64_t time_ms;
-        std::int64_t duration_ms;
-        int icon_id;
-    };
-    auto casts = std::vector<Cast>{};
-    auto skill_map = nlohmann::json::object();
-    for (const auto &entry : player.at("rotation"))
-    {
-        const auto skill = log.at("skillMap").find("s" + std::to_string(entry.at("id").get<std::int64_t>()));
-        if (skill == log.at("skillMap").end())
-            continue;
-        const auto icon_id = icon_id_of(*skill);
-        if (icon_id == 0)
-            continue;
-
-        const auto skill_name = skill->value("name", std::string{"Unknown"});
-        for (const auto &cast : entry.at("skills"))
-        {
-            const auto duration_ms = cast.at("duration").get<std::int64_t>();
-            if (is_dropped_cast(skill_name, duration_ms, cast.value("timeGained", std::int64_t{0})))
-                continue;
-
-            casts.push_back({cast.at("castTime").get<std::int64_t>(), duration_ms, icon_id});
-            const auto key = "s" + std::to_string(icon_id);
-            if (!skill_map.contains(key))
-                skill_map[key] = {{"name", skill_name},
-                                  {"icon", skill->at("icon")},
-                                  {"traitProc", false},
-                                  {"gearProc", false}};
-        }
-    }
-    if (casts.empty())
-        throw std::runtime_error("The log has no rotation.");
-    std::ranges::stable_sort(casts, {}, &Cast::time_ms);
-
-    auto rotation = nlohmann::json::array();
-    for (const auto &cast : casts)
-        rotation.push_back(
-            {static_cast<double>(cast.time_ms) / 1000.0, cast.icon_id, static_cast<double>(cast.duration_ms), 1, 1.0});
+    auto [rotation, skill_map] = read_rotation(log, player);
 
     const auto &dps = player.at("dpsAll").at(0);
     const auto is_condition = request.damage_type == DamageType::Auto
@@ -438,6 +650,15 @@ void LogImport::Start(const Request &request, const std::filesystem::path &bench
     worker = std::jthread{[request, log = *log, bench_path](const std::stop_token &stop_token) {
         import_log(stop_token, request, log, bench_path);
     }};
+}
+
+void LogImport::StartRescan(const std::filesystem::path &bench_path)
+{
+    if (GetStatus().state == State::Running)
+        return;
+
+    set_status(State::Running, "Reading Snow Crows...");
+    worker = std::jthread{[bench_path](const std::stop_token &stop_token) { rescan(stop_token, bench_path); }};
 }
 
 LogImport::Status LogImport::GetStatus()

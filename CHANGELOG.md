@@ -12,10 +12,11 @@ An increase in the first number indicates an big update of the rotation logs/bui
 An increase of the second number indicates changes in only the code logic.  
 An increase in the third number indicates bugfixes only.
 
-## 4.10.0 - 2027-01-01
+## 4.10.0 - 2027-01-02
 
 ## Notes
 
+- Added a "Rescan Benchmarks" button that downloads the latest builds from Snow Crows in the game, without waiting for an addon update.
 - Added a "Print" button in the keybind overview that opens a colour coded, printable rotation sheet. Its first row "PRE" is left empty for your own notes.
 - If every weapon repeats itself at least 90% alike, "Print Loop" prints a short sheet with the opener and one loop.
 - Fixed Guardian spear skill 2 (Helio Rush) showing twice when it hits the target twice.
