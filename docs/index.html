@@ -470,7 +470,7 @@
             <p class="note">For detailed instructions, keybind setup, and troubleshooting, see the user guide below.</p>
           </div>
         </div>
-        <p class="note">ArcDPS detection is limited to combat events it reports; some non-damaging or delayed-damage skills may not advance the rotation automatically.</p>
+        <p class="note">ArcDPS detection is limited to combat events it reports. This callback limitation does not apply when RTAPI skill detection is selected.</p>
       </div>
     </section>
 
@@ -504,7 +504,7 @@
               <li><strong>Greyed icon:</strong> a skill that cannot currently be detected through the selected skill-detection method.</li>
             </ul>
             <p>The rotation begins at the first point where damage is dealt to the enemy. You can manually add pre-cast skills. The addon uses the public ArcDPS API and works best when Guild Wars 2 is set to English.</p>
-            <p>With ArcDPS detection, some non-damaging or delayed-damage skills are not forwarded and may not advance the rotation automatically. RTAPI detection can detect more skills; weapon swaps, dodges, and easy-mode skills may still appear greyed out.</p>
+            <p>These callback limitations apply only with ArcDPS skill detection: some non-damaging or delayed-damage skills are not forwarded and may not advance the rotation automatically. RTAPI uses its own reported skill events, so these ArcDPS callback rules do not apply. A skill that RTAPI has not reported yet is skipped; weapon swaps, dodges, and skills hidden by Easy Skill Mode remain greyed out.</p>
             <div class="guide-images">
               <figure><img src="media/CurrentSkillBorder.png" alt="White border identifies the current skill"><figcaption>Current skill</figcaption></figure>
               <figure><img src="media/AutoAttackBorder.png" alt="Orange border identifies auto-attacks"><figcaption>Auto-attack</figcaption></figure>
@@ -587,7 +587,7 @@
 
           <article class="guide-panel">
             <h3>Limitations and support</h3>
-            <p>ArcDPS's public combat API only forwards certain combat events. Skills that do not deal direct damage, or only deal delayed damage, may not trigger rotation advancement and can appear greyed out. This is a limitation of the events available to the addon. RTAPI offers an alternate detection method.</p>
+            <p>ArcDPS's public combat API only forwards certain combat events. When ArcDPS skill detection is selected, skills that do not deal direct damage or only deal delayed damage may not trigger rotation advancement and can appear greyed out. This callback-specific limitation does not apply when RTAPI skill detection is selected; RTAPI detection uses its own reported skill events instead.</p>
             <p>See <a href="https://github.com/franneck94/GW2_RotaHelper/blob/main/src/SkillData.cpp#L147">the skill data list</a> for skills affected by ArcDPS event limitations, or <a href="https://github.com/franneck94/GW2_RotaHelper/issues">browse and report issues on GitHub</a>.</p>
             <h4>If benchmark files fail to download or extract</h4>
             <ol>
