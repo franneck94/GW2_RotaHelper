@@ -26,7 +26,6 @@
 #include "RtapiEvents.h"
 #include "Settings.h"
 #include "Shared.h"
-#include "SkillCasts.h"
 #include "TEX_GW2RotaHelperHOVER_data.h"
 #include "TEX_GW2RotaHelperNORMAL_data.h"
 #include "Version.h"
@@ -205,7 +204,6 @@ void AddonLoad(AddonAPI_t *aApi)
 
     Globals::APIDefs->Events_Subscribe("EV_ARCDPS_COMBATEVENT_LOCAL_RAW", ArcEv::OnCombatLocal);
     RtapiEv::Initialize();
-    SkillCasts::Initialize();
 
     if (Globals::APIDefs && Globals::APIDefs->DataLink_Get)
     {
@@ -232,7 +230,6 @@ void AddonUnload()
     Globals::APIDefs->GUI_Deregister(AddonOptions);
     LogImport::Shutdown();
     RtapiEv::Shutdown();
-    SkillCasts::Shutdown();
 
     Globals::NexusLink = nullptr;
     Globals::RTAPIData = nullptr;
@@ -297,7 +294,6 @@ void AddonRender()
         return;
 
     RtapiEv::Update();
-    SkillCasts::Update();
     if (!Settings::ShowWindow)
         return;
 
@@ -311,7 +307,6 @@ void AddonRender()
 
     Globals::Render.set_show_window(Settings::ShowWindow);
     Globals::Render.render(pd3dDevice);
-    SkillCasts::Render();
 }
 
 void AddonOptions()

@@ -24,8 +24,6 @@ const char *PRECAST_SKILLS = "PrecastSkills";
 const char *UTILITY_SKILL_SLOTS = "UtilitySkillSlots";
 const char *CUSTOM_GREY_SKILLS = "CustomGreySkills";
 const char *USE_RTAPI_EVENTS = "UseRtapiEvents";
-const char *TRACK_SKILL_CASTS = "TrackSkillCasts";
-const char *SHOW_CANCELLED_SKILLS = "ShowCancelledSkills";
 const char *PRINT_SHEET_COLORS = "PrintSheetColors";
 const char *PRINT_SHEET_FONT_SIZE = "PrintSheetFontSize";
 const char *PRINT_SHEET_SPACING = "PrintSheetSpacing";
@@ -98,10 +96,6 @@ void Load(std::filesystem::path aPath)
         CustomGreySkills = Settings[CUSTOM_GREY_SKILLS].get<std::set<uint32_t>>();
     if (!Settings[USE_RTAPI_EVENTS].is_null())
         Settings[USE_RTAPI_EVENTS].get_to<bool>(UseRtapiEvents);
-    if (!Settings[TRACK_SKILL_CASTS].is_null())
-        Settings[TRACK_SKILL_CASTS].get_to<bool>(TrackSkillCasts);
-    if (!Settings[SHOW_CANCELLED_SKILLS].is_null())
-        Settings[SHOW_CANCELLED_SKILLS].get_to<bool>(ShowCancelledSkills);
     // an older file has less categories, the new ones keep their default
     if (Settings[PRINT_SHEET_COLORS].is_array())
     {
@@ -137,8 +131,6 @@ void Save(std::filesystem::path aPath)
         Settings[UTILITY_SKILL_SLOTS] = UtilitySkillSlots;
         Settings[CUSTOM_GREY_SKILLS] = CustomGreySkills;
         Settings[USE_RTAPI_EVENTS] = UseRtapiEvents;
-        Settings[TRACK_SKILL_CASTS] = TrackSkillCasts;
-        Settings[SHOW_CANCELLED_SKILLS] = ShowCancelledSkills;
         Settings[PRINT_SHEET_COLORS] = PrintSheetColors;
         Settings[PRINT_SHEET_FONT_SIZE] = PrintSheetFontSize;
         Settings[PRINT_SHEET_SPACING] = PrintSheetSpacing;
@@ -178,8 +170,6 @@ uint32_t WindowSizeRight = 7;
 std::map<std::string, std::vector<uint32_t>> PrecastSkills;
 std::map<std::string, std::map<std::string, uint32_t>> UtilitySkillSlots;
 std::set<uint32_t> CustomGreySkills;
-bool TrackSkillCasts = false;
-bool ShowCancelledSkills = false;
 PrintColors PrintSheetColors = DEFAULT_PRINT_COLORS;
 int PrintSheetFontSize = DEFAULT_PRINT_FONT_SIZE;
 int PrintSheetSpacing = DEFAULT_PRINT_SPACING;

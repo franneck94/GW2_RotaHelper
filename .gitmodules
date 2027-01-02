@@ -16,7 +16,3 @@
 [submodule "arcdps_unofficial_extras_releases"]
 	path = arcdps_unofficial_extras_releases
 	url = https://github.com/Krappa322/arcdps_unofficial_extras_releases
-[submodule "GW2_RE"]
-	path = GW2_RE
-	url = https://github.com/franneck94/GW2_RE
-	update = none
