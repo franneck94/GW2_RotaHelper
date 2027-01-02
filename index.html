@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Practice Guild Wars 2 rotations with an in-game visual guide based on Snow Crows benchmark logs.">
+  <meta name="theme-color" content="#10151d">
+  <title>GW2 Rotation Helper</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #10151d;
+      --surface: #19212c;
+      --surface-light: #202b38;
+      --text: #f3f6fa;
+      --muted: #b4c0ce;
+      --accent: #73d6c1;
+      --accent-dark: #143b39;
+      --border: #2c3948;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 75% 4%, rgba(52, 112, 115, .2), transparent 34rem),
+        var(--background);
+      color: var(--text);
+      font: 16px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .wrap {
+      width: min(1080px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 76px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      color: var(--text);
+      font-weight: 750;
+      letter-spacing: .02em;
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      gap: 24px;
+      color: var(--muted);
+      font-size: .94rem;
+    }
+
+    nav a,
+    .text-link {
+      text-decoration: none;
+    }
+
+    nav a:hover,
+    .text-link:hover {
+      color: var(--accent);
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      align-items: center;
+      gap: 52px;
+      padding: 78px 0 84px;
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--accent);
+      font-size: .82rem;
+      font-weight: 750;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    h1 {
+      max-width: 620px;
+      margin-bottom: 18px;
+      font-size: clamp(2.6rem, 6vw, 4.7rem);
+      letter-spacing: -.055em;
+      line-height: 1.03;
+    }
+
+    .hero-copy {
+      max-width: 570px;
+      color: var(--muted);
+      font-size: 1.12rem;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 10px 18px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--surface);
+      color: var(--text);
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform .15s ease, background .15s ease;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      background: var(--surface-light);
+    }
+
+    .button-primary {
+      border-color: var(--accent);
+      background: var(--accent);
+      color: #10201f;
+    }
+
+    .button-primary:hover {
+      background: #91e5d3;
+    }
+
+    .screenshot {
+      overflow: hidden;
+      padding: 10px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: rgba(25, 33, 44, .75);
+      box-shadow: 0 24px 80px rgba(0, 0, 0, .35);
+    }
+
+    .screenshot img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 7px;
+    }
+
+    .section {
+      padding: 66px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-heading {
+      max-width: 650px;
+      margin-bottom: 28px;
+    }
+
+    h2 {
+      margin-bottom: 8px;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      letter-spacing: -.035em;
+      line-height: 1.2;
+    }
+
+    .section-heading p,
+    .card p,
+    .note {
+      color: var(--muted);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .card {
+      padding: 22px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: linear-gradient(145deg, var(--surface), rgba(25, 33, 44, .55));
+    }
+
+    .card h3 {
+      margin-bottom: 8px;
+      font-size: 1.08rem;
+    }
+
+    .card p {
+      margin-bottom: 0;
+    }
+
+    .setup {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+
+    .setup-panel {
+      padding: 24px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+    }
+
+    .setup-panel h3 {
+      margin-bottom: 12px;
+    }
+
+    ol {
+      margin: 0;
+      padding-left: 22px;
+      color: var(--muted);
+    }
+
+    li + li {
+      margin-top: 8px;
+    }
+
+    .note {
+      margin: 18px 0 0;
+      font-size: .92rem;
+    }
+
+    .guide {
+      display: grid;
+      gap: 18px;
+    }
+
+    .guide-panel {
+      padding: 24px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+    }
+
+    .guide-panel h3 {
+      margin: 0 0 10px;
+      font-size: 1.2rem;
+    }
+
+    .guide-panel h4 {
+      margin: 22px 0 8px;
+      font-size: 1rem;
+    }
+
+    .guide-panel p,
+    .guide-panel ul,
+    .guide-panel ol {
+      color: var(--muted);
+    }
+
+    .guide-panel p:last-child,
+    .guide-panel ul:last-child,
+    .guide-panel ol:last-child {
+      margin-bottom: 0;
+    }
+
+    .guide-panel ul,
+    .guide-panel ol {
+      padding-left: 22px;
+    }
+
+    .guide-panel a {
+      color: var(--accent);
+    }
+
+    .guide-images {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      align-items: start;
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .guide-images figure {
+      margin: 0;
+    }
+
+    .guide-images img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      background: var(--background);
+    }
+
+    .guide-images figcaption {
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: .85rem;
+    }
+
+    code {
+      overflow-wrap: anywhere;
+      color: var(--accent);
+    }
+
+    footer {
+      padding: 26px 0 36px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    footer .wrap {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    @media (max-width: 760px) {
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding: 58px 0;
+      }
+
+      .screenshot {
+        max-width: 560px;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .setup {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .wrap {
+        width: min(100% - 28px, 1080px);
+      }
+
+      header {
+        align-items: flex-start;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+        padding: 12px 0;
+      }
+
+      nav {
+        flex-wrap: wrap;
+        gap: 8px 18px;
+      }
+
+      footer .wrap {
+        flex-direction: column;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="#top">GW2 Rotation Helper</a>
+    <nav aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#getting-started">Getting started</a>
+      <a href="#user-guide">User guide</a>
+      <a href="https://github.com/franneck94/GW2_RotaHelper">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">Practice with purpose</p>
+        <h1 id="page-title">Master your Guild Wars 2 rotation.</h1>
+        <p class="hero-copy">
+          GW2 Rotation Helper is an in-game ArcDPS addon that guides you through
+          rotations from Snow Crows benchmark reports, one skill at a time.
+        </p>
+        <div class="actions">
+          <a class="button button-primary" href="https://github.com/franneck94/GW2_RotaHelper/releases">Get the latest release</a>
+          <a class="button" href="#getting-started">Read the setup guide</a>
+        </div>
+      </div>
+      <figure class="screenshot">
+        <img src="media/example.png" alt="GW2 Rotation Helper displaying a rotation in game" width="550" height="600">
+      </figure>
+    </section>
+
+    <section class="section" id="features">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Built for practice</p>
+          <h2>Follow the flow of your build.</h2>
+          <p>See what you just used, what to cast now, and what comes next while you practice at the training golem.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <h3>Clear visual guidance</h3>
+            <p>Current, previous, and upcoming skills are shown together, with visual cues for auto-attacks and skills that cannot be detected automatically.</p>
+          </article>
+          <article class="card">
+            <h3>Benchmark rotations</h3>
+            <p>Browse exported Snow Crows builds, rescan for updated benchmark logs, and print a color-coded rotation sheet for practice.</p>
+          </article>
+          <article class="card">
+            <h3>Bring your own logs</h3>
+            <p>Import a dps.report or Wingman log to create a custom practice build from your own recorded rotation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="getting-started">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Getting started</p>
+          <h2>Set up the addon in a few steps.</h2>
+          <p>GW2 Rotation Helper runs in Guild Wars 2 through the Nexus addon ecosystem.</p>
+        </div>
+        <div class="setup">
+          <div class="setup-panel">
+            <h3>Install</h3>
+            <ol>
+              <li>Install the <a href="https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-supported-redistributable-version">latest Microsoft Visual C++ Redistributable</a>.</li>
+              <li>Install Nexus Addon Manager and ArcDPS.</li>
+              <li>Install GW2 Rotation Helper through the Nexus Addon Library.</li>
+            </ol>
+            <p class="note">The optional RealTime API (RTAPI) addon can provide an alternate method for detecting skills.</p>
+          </div>
+          <div class="setup-panel">
+            <h3>Practice</h3>
+            <ol>
+              <li>Open the build selection in game and choose a profession and build.</li>
+              <li>Start attacking the golem to begin following the rotation.</li>
+              <li>Adjust rotation and display options to fit your practice style.</li>
+            </ol>
+            <p class="note">For detailed instructions, keybind setup, and troubleshooting, see the user guide below.</p>
+          </div>
+        </div>
+        <p class="note">ArcDPS detection is limited to combat events it reports; some non-damaging or delayed-damage skills may not advance the rotation automatically.</p>
+      </div>
+    </section>
+
+    <section class="section" id="user-guide">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">User guide</p>
+          <h2>Make the rotation helper yours.</h2>
+          <p>Choose a build, tune the display, and use benchmark or personal logs to guide your practice.</p>
+        </div>
+        <div class="guide">
+          <article class="guide-panel">
+            <h3>Select a rotation</h3>
+            <ul>
+              <li>The addon includes exported benchmark rotations from the <a href="https://snowcrows.com/benchmarks">Snow Crows benchmarks</a>.</li>
+              <li>Choose a profession and enter filter text to narrow the build list. Leave the filter empty to see all builds for that profession.</li>
+              <li>Hover over a skill to see its name and cast time.</li>
+            </ul>
+            <div class="guide-images">
+              <figure><img src="media/Filter.png" alt="Filtering the build list"><figcaption>Filter builds</figcaption></figure>
+              <figure><img src="media/selection.png" alt="Selecting a rotation"><figcaption>Choose a rotation</figcaption></figure>
+              <figure><img src="media/NameAndTime.png" alt="Skill name and cast time tooltip"><figcaption>Skill details on hover</figcaption></figure>
+            </div>
+          </article>
+
+          <article class="guide-panel">
+            <h3>Read the visual cues</h3>
+            <ul>
+              <li><strong>White border:</strong> the current skill to cast.</li>
+              <li><strong>Orange border:</strong> an auto-attack skill.</li>
+              <li><strong>Greyed icon:</strong> a skill that cannot currently be detected through the selected skill-detection method.</li>
+            </ul>
+            <p>The rotation begins at the first point where damage is dealt to the enemy. You can manually add pre-cast skills. The addon uses the public ArcDPS API and works best when Guild Wars 2 is set to English.</p>
+            <p>With ArcDPS detection, some non-damaging or delayed-damage skills are not forwarded and may not advance the rotation automatically. RTAPI detection can detect more skills; weapon swaps, dodges, and easy-mode skills may still appear greyed out.</p>
+            <div class="guide-images">
+              <figure><img src="media/CurrentSkillBorder.png" alt="White border identifies the current skill"><figcaption>Current skill</figcaption></figure>
+              <figure><img src="media/AutoAttackBorder.png" alt="Orange border identifies auto-attacks"><figcaption>Auto-attack</figcaption></figure>
+              <figure><img src="media/GreyedOutSkill.png" alt="Greyed icon identifies a skill that is not detected"><figcaption>Skill not detected</figcaption></figure>
+            </div>
+          </article>
+
+          <article class="guide-panel">
+            <h3>Customize the display and keybinds</h3>
+            <p>Most settings have an in-game tooltip. Use the options panel to adjust the rotation display and behavior.</p>
+            <div class="guide-images">
+              <figure><img src="media/options.png" alt="Rotation Helper options"><figcaption>Options</figcaption></figure>
+            </div>
+            <h4>Move and resize the UI</h4>
+            <p>Enable the move-UI option to reposition and resize rotation icons. You can also Ctrl + double-click a rotation element to enable moving.</p>
+            <h4>Show your keybinds</h4>
+            <p>Export keybinds from the Guild Wars 2 keybind settings using the Export button. The addon can show default skill keybinds or load your custom keybind XML from <code>Documents\Guild Wars 2\InputBinds</code>. When keybinds are shown, the auto-attack chain step is shown too.</p>
+            <p>Keybinds are a visual reference only; they are not connected to skill detection.</p>
+            <div class="guide-images">
+              <figure><img src="media/default_keybinds.png" alt="Default skill keybinds displayed"><figcaption>Default keybinds</figcaption></figure>
+              <figure><img src="media/user_keybinds.png" alt="Custom skill keybinds displayed"><figcaption>Custom keybinds</figcaption></figure>
+              <figure><img src="media/aa_chain.png" alt="Auto-attack chain step shown with keybinds"><figcaption>Auto-attack chain</figcaption></figure>
+            </div>
+            <h4>Rotation overviews</h4>
+            <p>The keybind overview lists the rotation's skills and keybinds. The icon overview shows the skill icons. In both, a new line indicates a weapon swap. The overviews can be moved and resized.</p>
+            <p>Select <strong>Print</strong> in the keybind overview to open a color-coded rotation sheet. The icon overview can be printed as well. Use <strong>Print Settings</strong> in either window to adjust font size, spacing, row lines, and colors.</p>
+            <div class="guide-images">
+              <figure><img src="media/rotation_keybinds.png" alt="Condensed rotation keybind overview"><figcaption>Keybind overview</figcaption></figure>
+              <figure><img src="media/icon_overview.png" alt="Condensed rotation skill icon overview"><figcaption>Icon overview</figcaption></figure>
+            </div>
+            <h4>Build links and rotation settings</h4>
+            <p>SC Build Info lets you copy the Snow Crows build guide and dps.report links using your default browser.</p>
+            <ul>
+              <li><strong>Strict Rotation:</strong> requires every skill to match and does not allow swaps such as using skill 2 instead of skill 3. This is not recommended for most builds.</li>
+              <li><strong>Easy Skill Mode:</strong> hides some skills on supported builds and may help when learning a build.</li>
+            </ul>
+            <p>Easy Skill Mode is available for Power Tempest Sword/Dagger, Condition Weaver Scepter/Warhorn, Power Weaver Sword/Dagger, Power Luminary Spear/Greatsword, Power Scrapper Hammer, and Condition Mechanist One Kit Spear.</p>
+            <div class="guide-images">
+              <figure><img src="media/mech_with_f.png" alt="Mechanist rotation in regular mode"><figcaption>Regular mode</figcaption></figure>
+              <figure><img src="media/mech_without_f.png" alt="Mechanist rotation in easy skill mode"><figcaption>Easy Skill Mode</figcaption></figure>
+            </div>
+          </article>
+
+          <article class="guide-panel">
+            <h3>Understand build status</h3>
+            <p>The build list shows how well each build has been tested:</p>
+            <ul>
+              <li><strong>Green:</strong> works well.</li>
+              <li><strong>Yellow:</strong> works with some issues.</li>
+              <li><strong>Orange:</strong> works poorly.</li>
+              <li><strong>Question mark:</strong> not yet tested.</li>
+            </ul>
+            <p>Builds that work very poorly are hidden; this currently includes Mirage, Bladesworn, and Antiquary builds.</p>
+            <div class="guide-images">
+              <figure><img src="media/build_categories.png" alt="Build list showing tested status categories"><figcaption>Build status categories</figcaption></figure>
+            </div>
+          </article>
+
+          <article class="guide-panel">
+            <h3>Update benchmark rotations</h3>
+            <p>Select <strong>Rescan Benchmarks</strong> below the build selection to download current builds from <a href="https://snowcrows.com/benchmarks">Snow Crows</a>. Only builds with a new log are downloaded; the first scan may take a few minutes.</p>
+            <ul>
+              <li>Reload a build to see its updated rotation.</li>
+              <li>Utility skill keybinds are not included in the benchmark log. Existing keys are kept when the new log still contains that skill; new builds start without them.</li>
+              <li>A later benchmark-file update from the addon replaces rescanned builds.</li>
+            </ul>
+          </article>
+
+          <article class="guide-panel">
+            <h3>Practice with your own logs</h3>
+            <p>Create a custom build from a <a href="https://dps.report">dps.report</a> or <a href="https://gw2wingman.nevermindcreations.de">Wingman</a> log:</p>
+            <ol>
+              <li>Select <strong>Import Log</strong> below the build selection.</li>
+              <li>Paste the log link, enter a build name, and choose whether it is a DPS, quickness, or alacrity build.</li>
+              <li>Select <strong>Convert</strong>, then <strong>Load this build</strong>.</li>
+            </ol>
+            <p>The addon uses the player who recorded the log. Power or condition damage is detected automatically; if it is incorrect, select the right type under Damage.</p>
+            <p>Custom builds are stored in <code>GW2\addons\GW2RotaHelper\bench\custom</code> and remain when benchmarks update. Delete a build file there to remove it. Utility skill keybinds are not included in the log.</p>
+          </article>
+
+          <article class="guide-panel">
+            <h3>Limitations and support</h3>
+            <p>ArcDPS's public combat API only forwards certain combat events. Skills that do not deal direct damage, or only deal delayed damage, may not trigger rotation advancement and can appear greyed out. This is a limitation of the events available to the addon. RTAPI offers an alternate detection method.</p>
+            <p>See <a href="https://github.com/franneck94/GW2_RotaHelper/blob/main/src/SkillData.cpp#L147">the skill data list</a> for skills affected by ArcDPS event limitations, or <a href="https://github.com/franneck94/GW2_RotaHelper/issues">browse and report issues on GitHub</a>.</p>
+            <h4>If benchmark files fail to download or extract</h4>
+            <ol>
+              <li>Download the ZIP from the <a href="https://github.com/franneck94/GW2_RotaHelper/releases">releases page</a>.</li>
+              <li>Extract it into <code>GW2\addons</code>.</li>
+              <li>Open <code>GW2\addons\GW2RotaHelper\settings.json</code> in a text editor.</li>
+              <li>Set <code>VersionOfLastBenchFilesUpdate</code> to the latest version number.</li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>GW2 Rotation Helper is a community addon for Guild Wars 2.</span>
+      <span>
+        <a class="text-link" href="https://github.com/franneck94/GW2_RotaHelper/issues">Report an issue</a>
+        &nbsp;·&nbsp;
+        <a class="text-link" href="https://github.com/franneck94/GW2_RotaHelper">View source on GitHub</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>
